@@ -1,0 +1,206 @@
+[
+  {
+    "company": "微软",
+    "url": "https://news.microsoft.com/source/?s=earnings",
+    "status": 200,
+    "title": "earnings Results Page (382 results)",
+    "finance_terms": [
+      "revenue"
+    ],
+    "links": [
+      {
+        "title": "",
+        "url": "https://www.facebook.com/sharer/sharer.php?u=https://news.microsoft.com/source/search/earnings/"
+      },
+      {
+        "title": "",
+        "url": "https://www.x.com/share?url=https://news.microsoft.com/source/search/earnings/"
+      },
+      {
+        "title": "",
+        "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://news.microsoft.com/source/search/earnings/"
+      },
+      {
+        "title": "",
+        "url": "https://www.reddit.com/submit?url=https://news.microsoft.com/source/search/earnings/&title=earnings"
+      },
+      {
+        "title": "Just wrapped our earnings call. It was a fast start to our fiscal year. Microsoft Cloud revenue surpassed $63B, with growth accele",
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7521344259774660609/"
+      },
+      {
+        "title": "",
+        "url": "https://news.microsoft.com/source/2026/10/28/microsoft-earnings-press-release-available-on-investor-relations-website-31/"
+      },
+      {
+        "title": "",
+        "url": "https://news.microsoft.com/source/2026/10/07/microsoft-announces-quarterly-earnings-release-date-69/"
+      },
+      {
+        "title": "",
+        "url": "https://news.microsoft.com/source/2026/07/29/microsoft-earnings-press-release-available-on-investor-relations-website-30/"
+      },
+      {
+        "title": "Some more detail on the ROIC Intelligence App I built yesterday and mentioned on today’s earnings call. I took the PDF that Brian ",
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7488406960443183104/"
+      },
+      {
+        "title": "Just wrapped our earnings call. It was a very strong close to what was a record fiscal year for Microsoft. [Read more]",
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7488369807969370112/"
+      },
+      {
+        "title": "",
+        "url": "https://news.microsoft.com/source/2026/07/08/microsoft-announces-quarterly-earnings-release-date-68/"
+      },
+      {
+        "title": "",
+        "url": "https://www.linkedin.com/posts/satyanadella_just-wrapped-our-quarterly-earnings-call-activity-7455387581535637504-TbEx"
+      },
+      {
+        "title": "",
+        "url": "https://news.microsoft.com/source/2026/04/29/microsoft-earnings-press-release-available-on-investor-relations-website-29/"
+      },
+      {
+        "title": "",
+        "url": "https://news.microsoft.com/source/2026/04/08/microsoft-announces-quarterly-earnings-release-date-67/"
+      },
+      {
+        "title": "",
+        "url": "https://news.microsoft.com/source/2026/01/28/microsoft-earnings-press-release-available-on-investor-relations-website-28/"
+      },
+      {
+        "title": "",
+        "url": "https://news.microsoft.com/source/2026/01/07/microsoft-announces-quarterly-earnings-release-date-66/"
+      },
+      {
+        "title": "2",
+        "url": "https://news.microsoft.com/source/page/2/?s=earnings"
+      },
+      {
+        "title": "32",
+        "url": "https://news.microsoft.com/source/page/32/?s=earnings"
+      },
+      {
+        "title": "Manage cookies",
+        "url": "https://news.microsoft.com/source/?s=earnings"
+      }
+    ],
+    "error": ""
+  },
+  {
+    "company": "Meta",
+    "url": "https://about.fb.com/news/?s=earnings",
+    "status": 200,
+    "title": "Newsroom",
+    "finance_terms": [],
+    "links": [
+      {
+        "title": "Skip to content",
+        "url": "https://about.fb.com/news/?s=earnings#content"
+      },
+      {
+        "title": "Menu",
+        "url": "https://about.fb.com/news/?s=earnings"
+      },
+      {
+        "title": "see all results for earnings",
+        "url": "javascript:{}"
+      },
+      {
+        "title": "See More News",
+        "url": "https://about.fb.com/news/page/2/?s=earnings"
+      },
+      {
+        "title": "Skip footer menu",
+        "url": "https://about.fb.com/news/?s=earnings#footer-row-2"
+      }
+    ],
+    "error": ""
+  },
+  {
+    "company": "三星电子",
+    "url": "https://news.samsung.com/global/?s=third+quarter+2026+results",
+    "status": 403,
+    "title": "",
+    "finance_terms": [],
+    "links": [],
+    "error": ""
+  },
+  {
+    "company": "美光",
+    "url": "https://www.micron.com/about/press/news",
+    "status": 200,
+    "title": "Newsroom",
+    "finance_terms": [],
+    "links": [
+      {
+        "title": "Read article",
+        "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx"
+      },
+      {
+        "title": "Read article",
+        "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx"
+      },
+      {
+        "title": "Read article",
+        "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Fiscal-Fourth-Quarter-and-Full-Year-2026-Results/default.aspx"
+      },
+      {
+        "title": "Quarterly financial results",
+        "url": "https://investors.micron.com/financials/quarterly-results/default.aspx"
+      }
+    ],
+    "error": ""
+  },
+  {
+    "company": "希捷",
+    "url": "https://www.seagate.com/news/news-archive/seagate-technology-reports-fiscal-third-quarter-2025-financial-results-pr/",
+    "status": 200,
+    "title": "Seagate Technology Reports Fiscal Third Quarter 2025 Financial Results",
+    "finance_terms": [],
+    "links": [
+      {
+        "title": "",
+        "url": "https://www.seagate.com/stories/articles/seagate-technology-reports-fiscal-third-quarter-2025-financial-results-pr/"
+      },
+      {
+        "title": "Seagate Technology Reports Fiscal First Quarter 2027 Financial Results",
+        "url": "https://investors.seagate.com/Q1FY27PR"
+      },
+      {
+        "title": "",
+        "url": "https://www.seagate.com/stories/articles/seagate-technology-to-report-fiscal-first-quarter-2027-financial-results-on-october-27-2026-pr/"
+      }
+    ],
+    "error": ""
+  },
+  {
+    "company": "台积电",
+    "url": "https://pr.tsmc.com/english/news",
+    "status": 404,
+    "title": "",
+    "finance_terms": [],
+    "links": [],
+    "error": ""
+  },
+  {
+    "company": "中芯国际",
+    "url": "https://www.smics.com/site/news_read/3728",
+    "status": 200,
+    "title": "中芯国际-中芯国际发布2026Q3财报 ，单季销售收入达31.9亿美元",
+    "finance_terms": [
+      "毛利率"
+    ],
+    "links": [],
+    "error": ""
+  },
+  {
+    "company": "铠侠",
+    "url": "https://www.kioxia.com/en-jp/about/news.html",
+    "status": 200,
+    "title": "news | KIOXIA - Japan (English)",
+    "finance_terms": [],
+    "links": [],
+    "error": ""
+  }
+]

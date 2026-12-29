@@ -1,0 +1,95 @@
+{
+  "calendar": [
+    {
+      "company": "谷歌",
+      "url": "https://abc.xyz/investor/events/default.aspx",
+      "status": "官方日历/活动页可访问，包含财务发布日期信息"
+    },
+    {
+      "company": "亚马逊",
+      "url": "https://ir.aboutamazon.com/events/default.aspx",
+      "status": "官方日历/活动页可访问，包含财务发布日期信息"
+    },
+    {
+      "company": "Anthropic",
+      "url": "https://investor.anthropic.com/news-and-events/events-and-presentations/default.aspx",
+      "status": "官方活动页可访问，未确认财报日期"
+    },
+    {
+      "company": "SpaceX",
+      "url": "https://ir.spacex.com/events/default.aspx",
+      "status": "官方日历/活动页可访问，包含财务发布日期信息"
+    },
+    {
+      "company": "英伟达",
+      "url": "https://investor.nvidia.com/events-and-presentations/events-and-presentations/default.aspx",
+      "status": "官方日历/活动页可访问，包含财务发布日期信息"
+    },
+    {
+      "company": "AMD",
+      "url": "https://ir.amd.com/news-events/ir-calendar",
+      "status": "官方日历/活动页可访问，包含财务发布日期信息"
+    },
+    {
+      "company": "Marvell",
+      "url": "https://investor.marvell.com/news-events/ir-calendar",
+      "status": "官方日历/活动页可访问，包含财务发布日期信息"
+    },
+    {
+      "company": "美光",
+      "url": "https://investors.micron.com/events-and-presentations/",
+      "status": "官方日历/活动页可访问，包含财务发布日期信息"
+    },
+    {
+      "company": "三星电子",
+      "url": "https://www.samsung.com/global/ir/ir-events-presentations/events/",
+      "status": "官方日历/活动页可访问，包含财务发布日期信息"
+    },
+    {
+      "company": "铠侠",
+      "url": "https://www.kioxia-holdings.com/en-jp/ir/calendar.html",
+      "status": "官方日历/活动页可访问，包含财务发布日期信息"
+    },
+    {
+      "company": "南亚科",
+      "url": "https://www.nanya.com/en/IR/13/Investor%20Calendar",
+      "status": "官方活动页可访问，未确认财报日期"
+    },
+    {
+      "company": "希捷",
+      "url": "https://investors.seagate.com/events/default.aspx",
+      "status": "官方日历/活动页可访问，包含财务发布日期信息"
+    },
+    {
+      "company": "英特尔",
+      "url": "https://www.intc.com/news-events/ir-calendar",
+      "status": "官方日历/活动页可访问，包含财务发布日期信息"
+    }
+  ],
+  "prospectus": [
+    {
+      "company": "MiniMax",
+      "title": "GLOBAL OFFERING",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1231/2025123100025.pdf",
+      "status": "HKEX announcement record found"
+    },
+    {
+      "company": "MiniMax",
+      "title": "GLOBAL OFFERING",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1231/2025123100003.pdf",
+      "status": "HKEX announcement record found"
+    },
+    {
+      "company": "智谱 Z.ai",
+      "title": "GLOBAL OFFERING",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1230/2025123000017.pdf",
+      "status": "HKEX announcement record found"
+    },
+    {
+      "company": "智谱 Z.ai",
+      "title": "GLOBAL OFFERING",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1230/2025123000009.pdf",
+      "status": "HKEX announcement record found"
+    }
+  ]
+}

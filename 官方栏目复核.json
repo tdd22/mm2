@@ -1,0 +1,1683 @@
+[
+  {
+    "company": "微软",
+    "pages_checked": [
+      {
+        "url": "https://investors.microsoft.com",
+        "error": "ConnectionError",
+        "detail": "('Connection aborted.', ConnectionAbortedError(10053, '你的主机中的软件中止了一个已建立的连接。', None, 10053, None))"
+      }
+    ],
+    "source_pages": {}
+  },
+  {
+    "company": "Meta",
+    "pages_checked": [
+      {
+        "url": "https://investor.atmeta.com",
+        "final_url": "https://investor.atmeta.com/home/default.aspx",
+        "http_status": 200
+      }
+    ],
+    "source_pages": {
+      "②": [
+        {
+          "type": "②",
+          "source_page": "https://investor.atmeta.com/financials/default.aspx",
+          "label": "Financials",
+          "found_on": "https://investor.atmeta.com/home/default.aspx"
+        },
+        {
+          "type": "②",
+          "source_page": "https://investor.atmeta.com/financials?section=quarterlyearnings",
+          "label": "Quarterly Earnings",
+          "found_on": "https://investor.atmeta.com/home/default.aspx"
+        },
+        {
+          "type": "②",
+          "source_page": "https://investor.atmeta.com/financials?section=annualreports",
+          "label": "Annual Reports",
+          "found_on": "https://investor.atmeta.com/home/default.aspx"
+        },
+        {
+          "type": "②",
+          "source_page": "https://investor.atmeta.com/financials?section=secfilings",
+          "label": "SEC Filings",
+          "found_on": "https://investor.atmeta.com/home/default.aspx"
+        }
+      ],
+      "③": [
+        {
+          "type": "③",
+          "source_page": "https://investor.atmeta.com/investor-events/default.aspx",
+          "label": "Investor Events",
+          "found_on": "https://investor.atmeta.com/home/default.aspx"
+        },
+        {
+          "type": "③",
+          "source_page": "https://investor.atmeta.com/investor-events?section=upcomingevents",
+          "label": "Upcoming Events",
+          "found_on": "https://investor.atmeta.com/home/default.aspx"
+        },
+        {
+          "type": "③",
+          "source_page": "https://investor.atmeta.com/investor-events?section=pastevents",
+          "label": "Past Events",
+          "found_on": "https://investor.atmeta.com/home/default.aspx"
+        },
+        {
+          "type": "③",
+          "source_page": "https://events.q4inc.com/attendee/132342320",
+          "label": "Webcast",
+          "found_on": "https://investor.atmeta.com/home/default.aspx"
+        }
+      ]
+    }
+  },
+  {
+    "company": "谷歌",
+    "pages_checked": [
+      {
+        "url": "https://abc.xyz/investor",
+        "final_url": "https://abc.xyz/investor/",
+        "http_status": 200
+      }
+    ],
+    "source_pages": {
+      "③": [
+        {
+          "type": "③",
+          "source_page": "https://abc.xyz/investor/events/default.aspx",
+          "label": "Events",
+          "found_on": "https://abc.xyz/investor/"
+        }
+      ],
+      "④": [
+        {
+          "type": "④",
+          "source_page": "https://abc.xyz/investor/events/default.aspx",
+          "label": "Events",
+          "found_on": "https://abc.xyz/investor/"
+        }
+      ],
+      "⑪": [
+        {
+          "type": "⑪",
+          "source_page": "https://abc.xyz/investor/events/default.aspx",
+          "label": "Events",
+          "found_on": "https://abc.xyz/investor/"
+        }
+      ]
+    }
+  },
+  {
+    "company": "亚马逊",
+    "pages_checked": [
+      {
+        "url": "https://ir.aboutamazon.com",
+        "final_url": "https://ir.aboutamazon.com/overview/default.aspx",
+        "http_status": 200
+      }
+    ],
+    "source_pages": {
+      "③": [
+        {
+          "type": "③",
+          "source_page": "https://ir.aboutamazon.com/quarterly-results/default.aspx",
+          "label": "Quarterly results",
+          "found_on": "https://ir.aboutamazon.com/overview/default.aspx"
+        },
+        {
+          "type": "③",
+          "source_page": "https://ir.aboutamazon.com/events/default.aspx",
+          "label": "Events",
+          "found_on": "https://ir.aboutamazon.com/overview/default.aspx"
+        }
+      ],
+      "④": [
+        {
+          "type": "④",
+          "source_page": "https://ir.aboutamazon.com/events/default.aspx",
+          "label": "Events",
+          "found_on": "https://ir.aboutamazon.com/overview/default.aspx"
+        }
+      ],
+      "⑪": [
+        {
+          "type": "⑪",
+          "source_page": "https://ir.aboutamazon.com/events/default.aspx",
+          "label": "Events",
+          "found_on": "https://ir.aboutamazon.com/overview/default.aspx"
+        }
+      ]
+    }
+  },
+  {
+    "company": "Anthropic",
+    "pages_checked": [
+      {
+        "url": "https://investor.anthropic.com",
+        "final_url": "https://investor.anthropic.com/overview/default.aspx",
+        "http_status": 200
+      }
+    ],
+    "source_pages": {
+      "③": [
+        {
+          "type": "③",
+          "source_page": "https://investor.anthropic.com/news-and-events/default.aspx",
+          "label": "News and Events",
+          "found_on": "https://investor.anthropic.com/overview/default.aspx"
+        },
+        {
+          "type": "③",
+          "source_page": "https://investor.anthropic.com/news-and-events/news/default.aspx",
+          "label": "News",
+          "found_on": "https://investor.anthropic.com/overview/default.aspx"
+        },
+        {
+          "type": "③",
+          "source_page": "https://investor.anthropic.com/news-and-events/events-and-presentations/default.aspx",
+          "label": "Events and Presentations",
+          "found_on": "https://investor.anthropic.com/overview/default.aspx"
+        }
+      ],
+      "④": [
+        {
+          "type": "④",
+          "source_page": "https://investor.anthropic.com/news-and-events/default.aspx",
+          "label": "News and Events",
+          "found_on": "https://investor.anthropic.com/overview/default.aspx"
+        },
+        {
+          "type": "④",
+          "source_page": "https://investor.anthropic.com/news-and-events/news/default.aspx",
+          "label": "News",
+          "found_on": "https://investor.anthropic.com/overview/default.aspx"
+        },
+        {
+          "type": "④",
+          "source_page": "https://investor.anthropic.com/news-and-events/events-and-presentations/default.aspx",
+          "label": "Events and Presentations",
+          "found_on": "https://investor.anthropic.com/overview/default.aspx"
+        }
+      ],
+      "⑪": [
+        {
+          "type": "⑪",
+          "source_page": "https://investor.anthropic.com/news-and-events/default.aspx",
+          "label": "News and Events",
+          "found_on": "https://investor.anthropic.com/overview/default.aspx"
+        },
+        {
+          "type": "⑪",
+          "source_page": "https://investor.anthropic.com/news-and-events/news/default.aspx",
+          "label": "News",
+          "found_on": "https://investor.anthropic.com/overview/default.aspx"
+        },
+        {
+          "type": "⑪",
+          "source_page": "https://investor.anthropic.com/news-and-events/events-and-presentations/default.aspx",
+          "label": "Events and Presentations",
+          "found_on": "https://investor.anthropic.com/overview/default.aspx"
+        }
+      ],
+      "②": [
+        {
+          "type": "②",
+          "source_page": "https://investor.anthropic.com/news-and-events/events-and-presentations/default.aspx",
+          "label": "Events and Presentations",
+          "found_on": "https://investor.anthropic.com/overview/default.aspx"
+        }
+      ],
+      "⑥": [
+        {
+          "type": "⑥",
+          "source_page": "https://investor.anthropic.com/sec-filings/default.aspx",
+          "label": "SEC Filings",
+          "found_on": "https://investor.anthropic.com/overview/default.aspx"
+        }
+      ]
+    }
+  },
+  {
+    "company": "SpaceX",
+    "pages_checked": [
+      {
+        "url": "https://ir.spacex.com/investors/default.aspx",
+        "final_url": "https://ir.spacex.com/investors/default.aspx",
+        "http_status": 200
+      }
+    ],
+    "source_pages": {
+      "②": [
+        {
+          "type": "②",
+          "source_page": "https://ir.spacex.com/financials/default.aspx",
+          "label": "Financials",
+          "found_on": "https://ir.spacex.com/investors/default.aspx"
+        },
+        {
+          "type": "②",
+          "source_page": "https://ir.spacex.com/financials",
+          "label": "View All Financials",
+          "found_on": "https://ir.spacex.com/investors/default.aspx"
+        }
+      ],
+      "③": [
+        {
+          "type": "③",
+          "source_page": "https://ir.spacex.com/events/default.aspx",
+          "label": "Events",
+          "found_on": "https://ir.spacex.com/investors/default.aspx"
+        }
+      ],
+      "⑪": [
+        {
+          "type": "⑪",
+          "source_page": "https://ir.spacex.com/events/default.aspx",
+          "label": "Events",
+          "found_on": "https://ir.spacex.com/investors/default.aspx"
+        }
+      ]
+    }
+  },
+  {
+    "company": "MiniMax",
+    "pages_checked": [
+      {
+        "url": "https://ir.minimax.io",
+        "final_url": "https://ir.minimax.io/",
+        "http_status": 200
+      }
+    ],
+    "source_pages": {
+      "②": [
+        {
+          "type": "②",
+          "source_page": "https://ir.minimax.io/corporate-filings/quarterly-results",
+          "label": "Company Performance",
+          "found_on": "https://ir.minimax.io/"
+        }
+      ],
+      "③": [
+        {
+          "type": "③",
+          "source_page": "https://ir.minimax.io/corporate-filings/quarterly-results",
+          "label": "Company Performance",
+          "found_on": "https://ir.minimax.io/"
+        },
+        {
+          "type": "③",
+          "source_page": "https://ir.minimax.io/news-events/new-releases",
+          "label": "New Releases",
+          "found_on": "https://ir.minimax.io/"
+        },
+        {
+          "type": "③",
+          "source_page": "https://ir.minimax.io/news-events/event-calendar",
+          "label": "Event Calendar",
+          "found_on": "https://ir.minimax.io/"
+        }
+      ],
+      "④": [
+        {
+          "type": "④",
+          "source_page": "https://ir.minimax.io/news-events/new-releases",
+          "label": "New Releases",
+          "found_on": "https://ir.minimax.io/"
+        },
+        {
+          "type": "④",
+          "source_page": "https://ir.minimax.io/news-events/event-calendar",
+          "label": "Event Calendar",
+          "found_on": "https://ir.minimax.io/"
+        }
+      ]
+    }
+  },
+  {
+    "company": "智谱 Z.ai",
+    "pages_checked": [
+      {
+        "url": "https://www.zhipuai.cn/investor_relations",
+        "final_url": "https://www.zhipuai.cn/investor_relations",
+        "http_status": 200
+      }
+    ],
+    "source_pages": {}
+  },
+  {
+    "company": "英伟达",
+    "pages_checked": [
+      {
+        "url": "https://investor.nvidia.com",
+        "final_url": "https://investor.nvidia.com/home/default.aspx",
+        "http_status": 200
+      }
+    ],
+    "source_pages": {
+      "③": [
+        {
+          "type": "③",
+          "source_page": "https://investor.nvidia.com/events-and-presentations/events-and-presentations/default.aspx",
+          "label": "Events & Presentations",
+          "found_on": "https://investor.nvidia.com/home/default.aspx"
+        },
+        {
+          "type": "③",
+          "source_page": "https://investor.nvidia.com/events-and-presentations/presentations/default.aspx",
+          "label": "Presentations",
+          "found_on": "https://investor.nvidia.com/home/default.aspx"
+        },
+        {
+          "type": "③",
+          "source_page": "https://investor.nvidia.com/financial-info/quarterly-results/default.aspx",
+          "label": "Quarterly Results",
+          "found_on": "https://investor.nvidia.com/home/default.aspx"
+        }
+      ],
+      "⑪": [
+        {
+          "type": "⑪",
+          "source_page": "https://investor.nvidia.com/events-and-presentations/events-and-presentations/default.aspx",
+          "label": "Events & Presentations",
+          "found_on": "https://investor.nvidia.com/home/default.aspx"
+        },
+        {
+          "type": "⑪",
+          "source_page": "https://investor.nvidia.com/events-and-presentations/presentations/default.aspx",
+          "label": "Presentations",
+          "found_on": "https://investor.nvidia.com/home/default.aspx"
+        }
+      ]
+    }
+  },
+  {
+    "company": "AMD",
+    "pages_checked": [
+      {
+        "url": "https://ir.amd.com",
+        "final_url": "https://ir.amd.com/",
+        "http_status": 200
+      }
+    ],
+    "source_pages": {
+      "③": [
+        {
+          "type": "③",
+          "source_page": "https://ir.amd.com/news-events",
+          "label": "News & Events",
+          "found_on": "https://ir.amd.com/"
+        },
+        {
+          "type": "③",
+          "source_page": "https://ir.amd.com/news-events/press-releases",
+          "label": "Press Releases",
+          "found_on": "https://ir.amd.com/"
+        },
+        {
+          "type": "③",
+          "source_page": "https://ir.amd.com/news-events/ir-calendar",
+          "label": "IR Calendar",
+          "found_on": "https://ir.amd.com/"
+        },
+        {
+          "type": "③",
+          "source_page": "https://ir.amd.com/news-events/financial-analyst-day",
+          "label": "Financial Analyst Day",
+          "found_on": "https://ir.amd.com/"
+        },
+        {
+          "type": "③",
+          "source_page": "https://ir.amd.com/news-events/annual-meeting-of-stockholders",
+          "label": "Annual Meeting of Stockholders",
+          "found_on": "https://ir.amd.com/"
+        },
+        {
+          "type": "③",
+          "source_page": "https://ir.amd.com/news-events/press-releases/detail/1309/amd-announces-executive-appointments-and-leadership-transitions-to-support-next-phase-of-growth",
+          "label": "AMD Announces Executive Appointments and Leadership Transitions to Support Next Phase of Growth",
+          "found_on": "https://ir.amd.com/"
+        },
+        {
+          "type": "③",
+          "source_page": "https://ir.amd.com/news-events/press-releases/detail/1308/amd-and-hpe-accelerate-ai-deployment-and-enterprise-modernization-for-customers",
+          "label": "AMD and HPE Accelerate AI Deployment and Enterprise Modernization for Customers",
+          "found_on": "https://ir.amd.com/"
+        },
+        {
+          "type": "③",
+          "source_page": "https://ir.amd.com/news-events/press-releases/detail/1307/amd-powered-lux-supercomputer-opens-to-scientific-users-at-oak-ridge-becoming-first-ai-factory-for-does-genesis-mission",
+          "label": "AMD-Powered Lux Supercomputer Opens to Scientific Users at Oak Ridge, Becoming First AI Factory for ",
+          "found_on": "https://ir.amd.com/"
+        }
+      ],
+      "④": [
+        {
+          "type": "④",
+          "source_page": "https://ir.amd.com/news-events",
+          "label": "News & Events",
+          "found_on": "https://ir.amd.com/"
+        },
+        {
+          "type": "④",
+          "source_page": "https://ir.amd.com/news-events/press-releases",
+          "label": "Press Releases",
+          "found_on": "https://ir.amd.com/"
+        },
+        {
+          "type": "④",
+          "source_page": "https://ir.amd.com/news-events/ir-calendar",
+          "label": "IR Calendar",
+          "found_on": "https://ir.amd.com/"
+        },
+        {
+          "type": "④",
+          "source_page": "https://ir.amd.com/news-events/financial-analyst-day",
+          "label": "Financial Analyst Day",
+          "found_on": "https://ir.amd.com/"
+        },
+        {
+          "type": "④",
+          "source_page": "https://ir.amd.com/news-events/annual-meeting-of-stockholders",
+          "label": "Annual Meeting of Stockholders",
+          "found_on": "https://ir.amd.com/"
+        },
+        {
+          "type": "④",
+          "source_page": "https://ir.amd.com/news-events/press-releases/detail/1309/amd-announces-executive-appointments-and-leadership-transitions-to-support-next-phase-of-growth",
+          "label": "AMD Announces Executive Appointments and Leadership Transitions to Support Next Phase of Growth",
+          "found_on": "https://ir.amd.com/"
+        },
+        {
+          "type": "④",
+          "source_page": "https://ir.amd.com/news-events/press-releases/detail/1308/amd-and-hpe-accelerate-ai-deployment-and-enterprise-modernization-for-customers",
+          "label": "AMD and HPE Accelerate AI Deployment and Enterprise Modernization for Customers",
+          "found_on": "https://ir.amd.com/"
+        },
+        {
+          "type": "④",
+          "source_page": "https://ir.amd.com/news-events/press-releases/detail/1307/amd-powered-lux-supercomputer-opens-to-scientific-users-at-oak-ridge-becoming-first-ai-factory-for-does-genesis-mission",
+          "label": "AMD-Powered Lux Supercomputer Opens to Scientific Users at Oak Ridge, Becoming First AI Factory for ",
+          "found_on": "https://ir.amd.com/"
+        }
+      ],
+      "⑪": [
+        {
+          "type": "⑪",
+          "source_page": "https://ir.amd.com/news-events",
+          "label": "News & Events",
+          "found_on": "https://ir.amd.com/"
+        },
+        {
+          "type": "⑪",
+          "source_page": "https://ir.amd.com/news-events/press-releases",
+          "label": "Press Releases",
+          "found_on": "https://ir.amd.com/"
+        },
+        {
+          "type": "⑪",
+          "source_page": "https://ir.amd.com/news-events/ir-calendar",
+          "label": "IR Calendar",
+          "found_on": "https://ir.amd.com/"
+        },
+        {
+          "type": "⑪",
+          "source_page": "https://ir.amd.com/news-events/financial-analyst-day",
+          "label": "Financial Analyst Day",
+          "found_on": "https://ir.amd.com/"
+        },
+        {
+          "type": "⑪",
+          "source_page": "https://ir.amd.com/news-events/annual-meeting-of-stockholders",
+          "label": "Annual Meeting of Stockholders",
+          "found_on": "https://ir.amd.com/"
+        },
+        {
+          "type": "⑪",
+          "source_page": "https://ir.amd.com/news-events/press-releases/detail/1309/amd-announces-executive-appointments-and-leadership-transitions-to-support-next-phase-of-growth",
+          "label": "AMD Announces Executive Appointments and Leadership Transitions to Support Next Phase of Growth",
+          "found_on": "https://ir.amd.com/"
+        },
+        {
+          "type": "⑪",
+          "source_page": "https://ir.amd.com/news-events/press-releases/detail/1308/amd-and-hpe-accelerate-ai-deployment-and-enterprise-modernization-for-customers",
+          "label": "AMD and HPE Accelerate AI Deployment and Enterprise Modernization for Customers",
+          "found_on": "https://ir.amd.com/"
+        },
+        {
+          "type": "⑪",
+          "source_page": "https://ir.amd.com/news-events/press-releases/detail/1307/amd-powered-lux-supercomputer-opens-to-scientific-users-at-oak-ridge-becoming-first-ai-factory-for-does-genesis-mission",
+          "label": "AMD-Powered Lux Supercomputer Opens to Scientific Users at Oak Ridge, Becoming First AI Factory for ",
+          "found_on": "https://ir.amd.com/"
+        }
+      ]
+    }
+  },
+  {
+    "company": "博通",
+    "pages_checked": [
+      {
+        "url": "https://investors.broadcom.com",
+        "final_url": "https://investors.broadcom.com/",
+        "http_status": 403
+      }
+    ],
+    "source_pages": {}
+  },
+  {
+    "company": "Marvell",
+    "pages_checked": [
+      {
+        "url": "https://investor.marvell.com",
+        "final_url": "https://investor.marvell.com/",
+        "http_status": 200
+      }
+    ],
+    "source_pages": {
+      "③": [
+        {
+          "type": "③",
+          "source_page": "https://www.marvell.com/company/events.html",
+          "label": "Events",
+          "found_on": "https://investor.marvell.com/"
+        },
+        {
+          "type": "③",
+          "source_page": "https://investor.marvell.com/news-events",
+          "label": "News & Events",
+          "found_on": "https://investor.marvell.com/"
+        },
+        {
+          "type": "③",
+          "source_page": "https://investor.marvell.com/news-events/press-releases",
+          "label": "Press Releases",
+          "found_on": "https://investor.marvell.com/"
+        },
+        {
+          "type": "③",
+          "source_page": "https://investor.marvell.com/news-events/ir-calendar",
+          "label": "IR Calendar",
+          "found_on": "https://investor.marvell.com/"
+        },
+        {
+          "type": "③",
+          "source_page": "https://investor.marvell.com/news-events/email-alerts",
+          "label": "Email Alerts",
+          "found_on": "https://investor.marvell.com/"
+        },
+        {
+          "type": "③",
+          "source_page": "https://investor.marvell.com/news-events/press-releases/detail/1040/marvell-and-lumentum-to-combine-creating-a-category-leader-in-ai-connectivity",
+          "label": "Learn more",
+          "found_on": "https://investor.marvell.com/"
+        },
+        {
+          "type": "③",
+          "source_page": "https://investor.marvell.com/news-events/press-releases/detail/1048/marvell-liquidsecurity-2-hardware-security-module-receives-nist-certification-for-post-quantum-cryptography-algorithms",
+          "label": "Marvell LiquidSecurity 2 Hardware Security Module Receives NIST Certification for Post-quantum Crypt",
+          "found_on": "https://investor.marvell.com/"
+        },
+        {
+          "type": "③",
+          "source_page": "https://investor.marvell.com/news-events/press-releases/detail/1047/marvell-technology-inc-declares-quarterly-dividend-payment",
+          "label": "Marvell Technology, Inc. Declares Quarterly Dividend Payment Read Press Release",
+          "found_on": "https://investor.marvell.com/"
+        }
+      ],
+      "④": [
+        {
+          "type": "④",
+          "source_page": "https://www.marvell.com/company/events.html",
+          "label": "Events",
+          "found_on": "https://investor.marvell.com/"
+        },
+        {
+          "type": "④",
+          "source_page": "https://investor.marvell.com/news-events",
+          "label": "News & Events",
+          "found_on": "https://investor.marvell.com/"
+        },
+        {
+          "type": "④",
+          "source_page": "https://investor.marvell.com/news-events/press-releases",
+          "label": "Press Releases",
+          "found_on": "https://investor.marvell.com/"
+        },
+        {
+          "type": "④",
+          "source_page": "https://investor.marvell.com/news-events/ir-calendar",
+          "label": "IR Calendar",
+          "found_on": "https://investor.marvell.com/"
+        },
+        {
+          "type": "④",
+          "source_page": "https://investor.marvell.com/news-events/email-alerts",
+          "label": "Email Alerts",
+          "found_on": "https://investor.marvell.com/"
+        },
+        {
+          "type": "④",
+          "source_page": "https://event.on24.com/wcc/r/5554083/8603BC1114C20EA87F24A96E14700326",
+          "label": "Webcast",
+          "found_on": "https://investor.marvell.com/"
+        },
+        {
+          "type": "④",
+          "source_page": "https://investor.marvell.com/news-events/press-releases/detail/1040/marvell-and-lumentum-to-combine-creating-a-category-leader-in-ai-connectivity",
+          "label": "Learn more",
+          "found_on": "https://investor.marvell.com/"
+        },
+        {
+          "type": "④",
+          "source_page": "https://investor.marvell.com/news-events/press-releases/detail/1048/marvell-liquidsecurity-2-hardware-security-module-receives-nist-certification-for-post-quantum-cryptography-algorithms",
+          "label": "Marvell LiquidSecurity 2 Hardware Security Module Receives NIST Certification for Post-quantum Crypt",
+          "found_on": "https://investor.marvell.com/"
+        }
+      ],
+      "⑪": [
+        {
+          "type": "⑪",
+          "source_page": "https://www.marvell.com/company/events.html",
+          "label": "Events",
+          "found_on": "https://investor.marvell.com/"
+        },
+        {
+          "type": "⑪",
+          "source_page": "https://investor.marvell.com/news-events",
+          "label": "News & Events",
+          "found_on": "https://investor.marvell.com/"
+        },
+        {
+          "type": "⑪",
+          "source_page": "https://investor.marvell.com/news-events/press-releases",
+          "label": "Press Releases",
+          "found_on": "https://investor.marvell.com/"
+        },
+        {
+          "type": "⑪",
+          "source_page": "https://investor.marvell.com/news-events/ir-calendar",
+          "label": "IR Calendar",
+          "found_on": "https://investor.marvell.com/"
+        },
+        {
+          "type": "⑪",
+          "source_page": "https://investor.marvell.com/news-events/email-alerts",
+          "label": "Email Alerts",
+          "found_on": "https://investor.marvell.com/"
+        },
+        {
+          "type": "⑪",
+          "source_page": "https://investor.marvell.com/news-events/press-releases/detail/1040/marvell-and-lumentum-to-combine-creating-a-category-leader-in-ai-connectivity",
+          "label": "Learn more",
+          "found_on": "https://investor.marvell.com/"
+        },
+        {
+          "type": "⑪",
+          "source_page": "https://investor.marvell.com/news-events/press-releases/detail/1048/marvell-liquidsecurity-2-hardware-security-module-receives-nist-certification-for-post-quantum-cryptography-algorithms",
+          "label": "Marvell LiquidSecurity 2 Hardware Security Module Receives NIST Certification for Post-quantum Crypt",
+          "found_on": "https://investor.marvell.com/"
+        },
+        {
+          "type": "⑪",
+          "source_page": "https://investor.marvell.com/news-events/press-releases/detail/1047/marvell-technology-inc-declares-quarterly-dividend-payment",
+          "label": "Marvell Technology, Inc. Declares Quarterly Dividend Payment Read Press Release",
+          "found_on": "https://investor.marvell.com/"
+        }
+      ],
+      "②": [
+        {
+          "type": "②",
+          "source_page": "https://investor.marvell.com/financial-information/financial-results",
+          "label": "Financial Results",
+          "found_on": "https://investor.marvell.com/"
+        },
+        {
+          "type": "②",
+          "source_page": "https://investor.marvell.com/news-events/press-releases/detail/1045/marvell-technology-inc-reports-third-quarter-of-fiscal-year-2027-financial-results-and-provides-update-on-lumentum-transaction",
+          "label": "Earnings Release HTML",
+          "found_on": "https://investor.marvell.com/"
+        }
+      ]
+    }
+  },
+  {
+    "company": "美光",
+    "pages_checked": [
+      {
+        "url": "https://investors.micron.com",
+        "final_url": "https://investors.micron.com/overview/default.aspx",
+        "http_status": 200
+      },
+      {
+        "url": "https://investors.micron.com/events-and-presentations/default.aspx",
+        "final_url": "https://investors.micron.com/events-and-presentations/default.aspx",
+        "http_status": 200
+      }
+    ],
+    "source_pages": {
+      "④": [
+        {
+          "type": "④",
+          "source_page": "https://www.micron.com/about/events",
+          "label": "",
+          "found_on": "https://investors.micron.com/overview/default.aspx"
+        },
+        {
+          "type": "④",
+          "source_page": "https://investors.micron.com/events-and-presentations",
+          "label": "",
+          "found_on": "https://investors.micron.com/overview/default.aspx"
+        },
+        {
+          "type": "④",
+          "source_page": "http://investors.micron.com/events-and-presentations/default.aspx",
+          "label": "View All Events",
+          "found_on": "https://investors.micron.com/overview/default.aspx"
+        },
+        {
+          "type": "④",
+          "source_page": "https://investors.micron.com/events-and-presentations/event-details/2026/Technology-and-product-webinar/default.aspx",
+          "label": "Technology and product webinar",
+          "found_on": "https://investors.micron.com/overview/default.aspx"
+        },
+        {
+          "type": "④",
+          "source_page": "https://investors.micron.com/events-and-presentations/default.aspx",
+          "label": "Events and presentations (opens in new window)",
+          "found_on": "https://investors.micron.com/overview/default.aspx"
+        }
+      ],
+      "⑤": [
+        {
+          "type": "⑤",
+          "source_page": "https://www.micron.com/about/events",
+          "label": "",
+          "found_on": "https://investors.micron.com/overview/default.aspx"
+        },
+        {
+          "type": "⑤",
+          "source_page": "https://investors.micron.com/events-and-presentations",
+          "label": "",
+          "found_on": "https://investors.micron.com/overview/default.aspx"
+        },
+        {
+          "type": "⑤",
+          "source_page": "http://investors.micron.com/events-and-presentations/default.aspx",
+          "label": "View All Events",
+          "found_on": "https://investors.micron.com/overview/default.aspx"
+        },
+        {
+          "type": "⑤",
+          "source_page": "https://investors.micron.com/events-and-presentations/event-details/2026/Technology-and-product-webinar/default.aspx",
+          "label": "Technology and product webinar",
+          "found_on": "https://investors.micron.com/overview/default.aspx"
+        },
+        {
+          "type": "⑤",
+          "source_page": "https://investors.micron.com/events-and-presentations/default.aspx",
+          "label": "Events and presentations (opens in new window)",
+          "found_on": "https://investors.micron.com/overview/default.aspx"
+        }
+      ],
+      "⑪": [
+        {
+          "type": "⑪",
+          "source_page": "https://www.micron.com/about/events",
+          "label": "",
+          "found_on": "https://investors.micron.com/overview/default.aspx"
+        },
+        {
+          "type": "⑪",
+          "source_page": "https://investors.micron.com/events-and-presentations",
+          "label": "",
+          "found_on": "https://investors.micron.com/overview/default.aspx"
+        },
+        {
+          "type": "⑪",
+          "source_page": "http://investors.micron.com/events-and-presentations/default.aspx",
+          "label": "View All Events",
+          "found_on": "https://investors.micron.com/overview/default.aspx"
+        },
+        {
+          "type": "⑪",
+          "source_page": "https://investors.micron.com/events-and-presentations/event-details/2026/Technology-and-product-webinar/default.aspx",
+          "label": "Technology and product webinar",
+          "found_on": "https://investors.micron.com/overview/default.aspx"
+        },
+        {
+          "type": "⑪",
+          "source_page": "https://investors.micron.com/events-and-presentations/default.aspx",
+          "label": "Events and presentations (opens in new window)",
+          "found_on": "https://investors.micron.com/overview/default.aspx"
+        }
+      ]
+    }
+  },
+  {
+    "company": "SK海力士",
+    "pages_checked": [
+      {
+        "url": "https://news.skhynix.com",
+        "final_url": "https://news.skhynix.com/en/",
+        "http_status": 200
+      }
+    ],
+    "source_pages": {
+      "④": [
+        {
+          "type": "④",
+          "source_page": "https://news.skhynix.com/en/q3-2026-earnings-conference-call/",
+          "label": "Q3 2026 Earnings Conference Call Access Details Oct 28, 2026",
+          "found_on": "https://news.skhynix.com/en/"
+        }
+      ],
+      "①": [
+        {
+          "type": "①",
+          "source_page": "https://news.skhynix.com/en/tag/financial-results/",
+          "label": "financial results",
+          "found_on": "https://news.skhynix.com/en/"
+        },
+        {
+          "type": "①",
+          "source_page": "https://news.skhynix.com/en/q3-2026-business-results/",
+          "label": "SK hynix Announces 3Q26 Financial Results Oct 28, 2026",
+          "found_on": "https://news.skhynix.com/en/"
+        }
+      ],
+      "②": [
+        {
+          "type": "②",
+          "source_page": "https://news.skhynix.com/en/tag/financial-results/",
+          "label": "financial results",
+          "found_on": "https://news.skhynix.com/en/"
+        },
+        {
+          "type": "②",
+          "source_page": "https://news.skhynix.com/en/q3-2026-business-results/",
+          "label": "SK hynix Announces 3Q26 Financial Results Oct 28, 2026",
+          "found_on": "https://news.skhynix.com/en/"
+        }
+      ]
+    }
+  },
+  {
+    "company": "SanDisk",
+    "pages_checked": [
+      {
+        "url": "https://investors.sandisk.com",
+        "error": "SSLError",
+        "detail": "HTTPSConnectionPool(host='investors.sandisk.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLEOF"
+      }
+    ],
+    "source_pages": {}
+  },
+  {
+    "company": "三星电子",
+    "pages_checked": [
+      {
+        "url": "https://www.samsung.com/sec-ir",
+        "final_url": "https://www.samsung.com/sec-ir/",
+        "http_status": 404
+      },
+      {
+        "url": "https://www.samsung.com/global/ir/financial-information/earnings-release/",
+        "final_url": "https://www.samsung.com/global/ir/financial-information/earnings-release/",
+        "http_status": 200
+      },
+      {
+        "url": "https://www.samsung.com/global/ir/ir-events-presentations/events/",
+        "final_url": "https://www.samsung.com/global/ir/ir-events-presentations/events/",
+        "http_status": 200
+      }
+    ],
+    "source_pages": {
+      "①": [
+        {
+          "type": "①",
+          "source_page": "https://www.samsung.com/global/ir/financial-information/financial-valuation-snapshot/",
+          "label": "Financial\r\n                                    Highlights",
+          "found_on": "https://www.samsung.com/global/ir/financial-information/earnings-release/"
+        },
+        {
+          "type": "①",
+          "source_page": "https://www.samsung.com/global/ir/financial-information/audited-financial-statements/",
+          "label": "Financial\r\n                                    Statements",
+          "found_on": "https://www.samsung.com/global/ir/financial-information/earnings-release/"
+        },
+        {
+          "type": "①",
+          "source_page": "https://www.samsung.com/global/ir/financial-information/earnings-release/",
+          "label": "Earnings\r\n                                    Releases",
+          "found_on": "https://www.samsung.com/global/ir/financial-information/earnings-release/"
+        }
+      ],
+      "⑧": [
+        {
+          "type": "⑧",
+          "source_page": "https://www.samsung.com/global/ir/financial-information/earnings-release/",
+          "label": "Earnings\r\n                                    Releases",
+          "found_on": "https://www.samsung.com/global/ir/financial-information/earnings-release/"
+        }
+      ],
+      "②": [
+        {
+          "type": "②",
+          "source_page": "https://www.samsung.com/global/ir/ir-events-presentations/events/",
+          "label": "Events",
+          "found_on": "https://www.samsung.com/global/ir/financial-information/earnings-release/"
+        },
+        {
+          "type": "②",
+          "source_page": "https://www.samsung.com/global/ir/ir-events-presentations/business-introduction/",
+          "label": "Presentations",
+          "found_on": "https://www.samsung.com/global/ir/financial-information/earnings-release/"
+        }
+      ],
+      "③": [
+        {
+          "type": "③",
+          "source_page": "https://www.samsung.com/global/ir/ir-events-presentations/events/",
+          "label": "Events",
+          "found_on": "https://www.samsung.com/global/ir/financial-information/earnings-release/"
+        },
+        {
+          "type": "③",
+          "source_page": "https://www.samsung.com/global/ir/ir-events-presentations/business-introduction/",
+          "label": "Presentations",
+          "found_on": "https://www.samsung.com/global/ir/financial-information/earnings-release/"
+        }
+      ],
+      "④": [
+        {
+          "type": "④",
+          "source_page": "https://www.samsung.com/global/ir/ir-events-presentations/events/",
+          "label": "Events",
+          "found_on": "https://www.samsung.com/global/ir/financial-information/earnings-release/"
+        },
+        {
+          "type": "④",
+          "source_page": "https://www.samsung.com/global/ir/ir-events-presentations/business-introduction/",
+          "label": "Presentations",
+          "found_on": "https://www.samsung.com/global/ir/financial-information/earnings-release/"
+        },
+        {
+          "type": "④",
+          "source_page": "https://irsvc.teletogether.com/sec/2026Q1/eng/eng.php",
+          "label": "Webcast",
+          "found_on": "https://www.samsung.com/global/ir/financial-information/earnings-release/"
+        },
+        {
+          "type": "④",
+          "source_page": "https://irsvc.teletogether.com/sec/2026Q2/eng/eng.php",
+          "label": "Webcast",
+          "found_on": "https://www.samsung.com/global/ir/financial-information/earnings-release/"
+        },
+        {
+          "type": "④",
+          "source_page": "https://irsvc.teletogether.com/sec/2026Q3/eng/eng.php",
+          "label": "Webcast",
+          "found_on": "https://www.samsung.com/global/ir/financial-information/earnings-release/"
+        },
+        {
+          "type": "④",
+          "source_page": "https://irsvc.teletogether.com/sec/2025Q1/eng/eng.php",
+          "label": "Webcast",
+          "found_on": "https://www.samsung.com/global/ir/financial-information/earnings-release/"
+        },
+        {
+          "type": "④",
+          "source_page": "https://irsvc.teletogether.com/sec/2025Q2/eng/eng.php",
+          "label": "Webcast",
+          "found_on": "https://www.samsung.com/global/ir/financial-information/earnings-release/"
+        },
+        {
+          "type": "④",
+          "source_page": "https://irsvc.teletogether.com/sec/2025Q3/eng/eng.php",
+          "label": "Webcast",
+          "found_on": "https://www.samsung.com/global/ir/financial-information/earnings-release/"
+        }
+      ],
+      "⑪": [
+        {
+          "type": "⑪",
+          "source_page": "https://www.samsung.com/global/ir/ir-events-presentations/events/",
+          "label": "Events",
+          "found_on": "https://www.samsung.com/global/ir/financial-information/earnings-release/"
+        },
+        {
+          "type": "⑪",
+          "source_page": "https://www.samsung.com/global/ir/ir-events-presentations/business-introduction/",
+          "label": "Presentations",
+          "found_on": "https://www.samsung.com/global/ir/financial-information/earnings-release/"
+        }
+      ]
+    }
+  },
+  {
+    "company": "铠侠",
+    "pages_checked": [
+      {
+        "url": "https://www.kioxia-holdings.com/en-jp/ir.html",
+        "final_url": "https://www.kioxia-holdings.com/en-jp/ir.html",
+        "http_status": 200
+      },
+      {
+        "url": "https://www.kioxia-holdings.com/en-jp/ir/library/presentation.html",
+        "final_url": "https://www.kioxia-holdings.com/en-jp/ir/library/presentation.html",
+        "http_status": 200
+      },
+      {
+        "url": "https://www.kioxia-holdings.com/en-jp/ir/calendar.html",
+        "final_url": "https://www.kioxia-holdings.com/en-jp/ir/calendar.html",
+        "http_status": 200
+      }
+    ],
+    "source_pages": {
+      "②": [
+        {
+          "type": "②",
+          "source_page": "https://www.kioxia-holdings.com/en-jp/ir/library/presentation.html",
+          "label": "Earnings Presentations",
+          "found_on": "https://www.kioxia-holdings.com/en-jp/ir.html"
+        }
+      ],
+      "③": [
+        {
+          "type": "③",
+          "source_page": "https://www.kioxia-holdings.com/en-jp/ir/library/event.html",
+          "label": "IR Events",
+          "found_on": "https://www.kioxia-holdings.com/en-jp/ir.html"
+        }
+      ],
+      "④": [
+        {
+          "type": "④",
+          "source_page": "https://www.kioxia-holdings.com/en-jp/ir/library/event.html",
+          "label": "IR Events",
+          "found_on": "https://www.kioxia-holdings.com/en-jp/ir.html"
+        }
+      ],
+      "⑪": [
+        {
+          "type": "⑪",
+          "source_page": "https://www.kioxia-holdings.com/en-jp/ir/library/event.html",
+          "label": "IR Events",
+          "found_on": "https://www.kioxia-holdings.com/en-jp/ir.html"
+        },
+        {
+          "type": "⑪",
+          "source_page": "https://www.kioxia-holdings.com/en-jp/ir/calendar.html",
+          "label": "IR Calendar",
+          "found_on": "https://www.kioxia-holdings.com/en-jp/ir.html"
+        }
+      ]
+    }
+  },
+  {
+    "company": "南亚科",
+    "pages_checked": [
+      {
+        "url": "https://www.nanya.com",
+        "final_url": "https://www.nanya.com/en/",
+        "http_status": 200
+      },
+      {
+        "url": "https://www.nanya.com/en/IR/39",
+        "final_url": "https://www.nanya.com/en/IR/39/Financial%20Reports",
+        "http_status": 200
+      },
+      {
+        "url": "https://www.nanya.com/en/IR/13",
+        "final_url": "https://www.nanya.com/en/IR/13/Investor%20Calendar",
+        "http_status": 200
+      }
+    ],
+    "source_pages": {
+      "⑪": [
+        {
+          "type": "⑪",
+          "source_page": "https://www.nanya.com/en/IR/13",
+          "label": "Investor Calendar",
+          "found_on": "https://www.nanya.com/en/"
+        },
+        {
+          "type": "⑪",
+          "source_page": "https://www.nanya.com/en/IR/13/Investor%20Calendar",
+          "label": "Standard DRAM",
+          "found_on": "https://www.nanya.com/en/IR/13/Investor%20Calendar"
+        },
+        {
+          "type": "⑪",
+          "source_page": "https://www.nanya.com/en/IR/13/Investor%20Calendar?Year=2027",
+          "label": "2027",
+          "found_on": "https://www.nanya.com/en/IR/13/Investor%20Calendar"
+        },
+        {
+          "type": "⑪",
+          "source_page": "https://www.nanya.com/en/IR/13/Investor%20Calendar?Year=2026",
+          "label": "2026",
+          "found_on": "https://www.nanya.com/en/IR/13/Investor%20Calendar"
+        },
+        {
+          "type": "⑪",
+          "source_page": "https://www.nanya.com/en/IR/13/Investor%20Calendar?Year=2025",
+          "label": "2025",
+          "found_on": "https://www.nanya.com/en/IR/13/Investor%20Calendar"
+        },
+        {
+          "type": "⑪",
+          "source_page": "https://www.nanya.com/en/IR/13/Investor%20Calendar?Year=2024",
+          "label": "2024",
+          "found_on": "https://www.nanya.com/en/IR/13/Investor%20Calendar"
+        },
+        {
+          "type": "⑪",
+          "source_page": "https://www.nanya.com/en/IR/13/Investor%20Calendar?Year=2023",
+          "label": "2023",
+          "found_on": "https://www.nanya.com/en/IR/13/Investor%20Calendar"
+        },
+        {
+          "type": "⑪",
+          "source_page": "https://www.nanya.com/en/IR/13/Investor%20Calendar?Year=2022",
+          "label": "2022",
+          "found_on": "https://www.nanya.com/en/IR/13/Investor%20Calendar"
+        }
+      ],
+      "②": [
+        {
+          "type": "②",
+          "source_page": "https://www.nanya.com/en/",
+          "label": "Financials",
+          "found_on": "https://www.nanya.com/en/"
+        },
+        {
+          "type": "②",
+          "source_page": "https://www.nanya.com/en/IR/39/Financial%20Reports",
+          "label": "Financials",
+          "found_on": "https://www.nanya.com/en/IR/39/Financial%20Reports"
+        },
+        {
+          "type": "②",
+          "source_page": "https://www.nanya.com/en/IR/13/Investor%20Calendar",
+          "label": "Financials",
+          "found_on": "https://www.nanya.com/en/IR/13/Investor%20Calendar"
+        }
+      ],
+      "①": [
+        {
+          "type": "①",
+          "source_page": "https://www.nanya.com/en/IR/15",
+          "label": "Press Releases",
+          "found_on": "https://www.nanya.com/en/"
+        }
+      ]
+    }
+  },
+  {
+    "company": "西部数据",
+    "pages_checked": [
+      {
+        "url": "https://investor.wdc.com",
+        "final_url": "https://investor.wdc.com/",
+        "http_status": 403
+      }
+    ],
+    "source_pages": {}
+  },
+  {
+    "company": "希捷",
+    "pages_checked": [
+      {
+        "url": "https://investors.seagate.com",
+        "final_url": "https://investors.seagate.com/overview/default.aspx",
+        "http_status": 200
+      }
+    ],
+    "source_pages": {
+      "③": [
+        {
+          "type": "③",
+          "source_page": "https://investors.seagate.com/events/default.aspx",
+          "label": "Events",
+          "found_on": "https://investors.seagate.com/overview/default.aspx"
+        },
+        {
+          "type": "③",
+          "source_page": "https://investors.seagate.com/financials/quarterly-results/default.aspx",
+          "label": "Financials",
+          "found_on": "https://investors.seagate.com/overview/default.aspx"
+        },
+        {
+          "type": "③",
+          "source_page": "https://investors.seagate.com/events/event-details/2025/Seagate-2025-Investor-and-Analyst-Event-2025-5KmmN1PxbM/",
+          "label": "Learn More",
+          "found_on": "https://investors.seagate.com/overview/default.aspx"
+        }
+      ],
+      "⑪": [
+        {
+          "type": "⑪",
+          "source_page": "https://investors.seagate.com/events/default.aspx",
+          "label": "Events",
+          "found_on": "https://investors.seagate.com/overview/default.aspx"
+        },
+        {
+          "type": "⑪",
+          "source_page": "https://investors.seagate.com/events/event-details/2025/Seagate-2025-Investor-and-Analyst-Event-2025-5KmmN1PxbM/",
+          "label": "Learn More",
+          "found_on": "https://investors.seagate.com/overview/default.aspx"
+        }
+      ],
+      "②": [
+        {
+          "type": "②",
+          "source_page": "https://investors.seagate.com/financials/quarterly-results/default.aspx",
+          "label": "Financials",
+          "found_on": "https://investors.seagate.com/overview/default.aspx"
+        },
+        {
+          "type": "②",
+          "source_page": "https://investors.seagate.com/financials/sec-filings/default.aspx",
+          "label": "SEC Filings",
+          "found_on": "https://investors.seagate.com/overview/default.aspx"
+        }
+      ]
+    }
+  },
+  {
+    "company": "台积电",
+    "pages_checked": [
+      {
+        "url": "https://investor.tsmc.com",
+        "final_url": "https://investor.tsmc.com/english",
+        "http_status": 200
+      },
+      {
+        "url": "https://investor.tsmc.com/english/quarterly-results",
+        "final_url": "https://investor.tsmc.com/english/quarterly-results/2026/q4",
+        "http_status": 200
+      },
+      {
+        "url": "https://investor.tsmc.com/english/financial-calendar",
+        "final_url": "https://investor.tsmc.com/english/financial-calendar",
+        "http_status": 200
+      }
+    ],
+    "source_pages": {
+      "①": [
+        {
+          "type": "①",
+          "source_page": "https://investor.tsmc.com/english/quarterly-results",
+          "label": "Quarterly Results",
+          "found_on": "https://investor.tsmc.com/english"
+        },
+        {
+          "type": "①",
+          "source_page": "https://investor.tsmc.com/english/annual-reports",
+          "label": "Financial Results",
+          "found_on": "https://investor.tsmc.com/english"
+        },
+        {
+          "type": "①",
+          "source_page": "https://investor.tsmc.com/english/historical-information",
+          "label": "excellent financial results",
+          "found_on": "https://investor.tsmc.com/english"
+        },
+        {
+          "type": "①",
+          "source_page": "https://investor.tsmc.com/quarterly-results",
+          "label": "Quarterly Results",
+          "found_on": "https://investor.tsmc.com/english"
+        },
+        {
+          "type": "①",
+          "source_page": "https://pr.tsmc.com/english/latest-news",
+          "label": "Press Releases",
+          "found_on": "https://investor.tsmc.com/english"
+        },
+        {
+          "type": "①",
+          "source_page": "https://investor.tsmc.com/english/quarterly-results/2026/q4",
+          "label": "Skip to main content",
+          "found_on": "https://investor.tsmc.com/english/quarterly-results/2026/q4"
+        },
+        {
+          "type": "①",
+          "source_page": "https://investor.tsmc.com/chinese/quarterly-results/2026/q4",
+          "label": "繁中",
+          "found_on": "https://investor.tsmc.com/english/quarterly-results/2026/q4"
+        },
+        {
+          "type": "①",
+          "source_page": "https://investor.tsmc.com/schinese/quarterly-results/2026/q4",
+          "label": "简中",
+          "found_on": "https://investor.tsmc.com/english/quarterly-results/2026/q4"
+        }
+      ],
+      "②": [
+        {
+          "type": "②",
+          "source_page": "https://investor.tsmc.com/english/quarterly-results",
+          "label": "Quarterly Results",
+          "found_on": "https://investor.tsmc.com/english"
+        },
+        {
+          "type": "②",
+          "source_page": "https://investor.tsmc.com/english/annual-reports",
+          "label": "Financial Results",
+          "found_on": "https://investor.tsmc.com/english"
+        },
+        {
+          "type": "②",
+          "source_page": "https://investor.tsmc.com/english/historical-information",
+          "label": "excellent financial results",
+          "found_on": "https://investor.tsmc.com/english"
+        },
+        {
+          "type": "②",
+          "source_page": "https://investor.tsmc.com/english/fundamentals",
+          "label": "Financials",
+          "found_on": "https://investor.tsmc.com/english"
+        },
+        {
+          "type": "②",
+          "source_page": "https://investor.tsmc.com/quarterly-results",
+          "label": "Quarterly Results",
+          "found_on": "https://investor.tsmc.com/english"
+        },
+        {
+          "type": "②",
+          "source_page": "https://investor.tsmc.com/english/quarterly-results/2026/q4",
+          "label": "Skip to main content",
+          "found_on": "https://investor.tsmc.com/english/quarterly-results/2026/q4"
+        },
+        {
+          "type": "②",
+          "source_page": "https://investor.tsmc.com/chinese/quarterly-results/2026/q4",
+          "label": "繁中",
+          "found_on": "https://investor.tsmc.com/english/quarterly-results/2026/q4"
+        },
+        {
+          "type": "②",
+          "source_page": "https://investor.tsmc.com/schinese/quarterly-results/2026/q4",
+          "label": "简中",
+          "found_on": "https://investor.tsmc.com/english/quarterly-results/2026/q4"
+        }
+      ],
+      "③": [
+        {
+          "type": "③",
+          "source_page": "https://investor.tsmc.com/english/quarterly-results",
+          "label": "Quarterly Results",
+          "found_on": "https://investor.tsmc.com/english"
+        },
+        {
+          "type": "③",
+          "source_page": "https://pr.tsmc.com/english/events",
+          "label": "All Events",
+          "found_on": "https://investor.tsmc.com/english"
+        },
+        {
+          "type": "③",
+          "source_page": "https://pr.tsmc.com/english/events/investor-meetings",
+          "label": "Investor Meetings",
+          "found_on": "https://investor.tsmc.com/english"
+        },
+        {
+          "type": "③",
+          "source_page": "https://pr.tsmc.com/english/events/tsmc-events",
+          "label": "TSMC Events",
+          "found_on": "https://investor.tsmc.com/english"
+        },
+        {
+          "type": "③",
+          "source_page": "https://pr.tsmc.com/english/events/industry-events",
+          "label": "Industry Events",
+          "found_on": "https://investor.tsmc.com/english"
+        },
+        {
+          "type": "③",
+          "source_page": "https://research.tsmc.com/english/collaborations/events/event-1.html",
+          "label": "Events",
+          "found_on": "https://investor.tsmc.com/english"
+        },
+        {
+          "type": "③",
+          "source_page": "https://investor.tsmc.com/english/financial-calendar",
+          "label": "RECENT FINANCIAL EVENTS",
+          "found_on": "https://investor.tsmc.com/english"
+        },
+        {
+          "type": "③",
+          "source_page": "https://investor.tsmc.com/quarterly-results",
+          "label": "Quarterly Results",
+          "found_on": "https://investor.tsmc.com/english"
+        }
+      ],
+      "④": [
+        {
+          "type": "④",
+          "source_page": "https://pr.tsmc.com/english/events",
+          "label": "All Events",
+          "found_on": "https://investor.tsmc.com/english"
+        },
+        {
+          "type": "④",
+          "source_page": "https://pr.tsmc.com/english/events/investor-meetings",
+          "label": "Investor Meetings",
+          "found_on": "https://investor.tsmc.com/english"
+        },
+        {
+          "type": "④",
+          "source_page": "https://pr.tsmc.com/english/events/tsmc-events",
+          "label": "TSMC Events",
+          "found_on": "https://investor.tsmc.com/english"
+        },
+        {
+          "type": "④",
+          "source_page": "https://pr.tsmc.com/english/events/industry-events",
+          "label": "Industry Events",
+          "found_on": "https://investor.tsmc.com/english"
+        },
+        {
+          "type": "④",
+          "source_page": "https://research.tsmc.com/english/collaborations/events/event-1.html",
+          "label": "Events",
+          "found_on": "https://investor.tsmc.com/english"
+        },
+        {
+          "type": "④",
+          "source_page": "https://investor.tsmc.com/english/financial-calendar",
+          "label": "RECENT FINANCIAL EVENTS",
+          "found_on": "https://investor.tsmc.com/english"
+        },
+        {
+          "type": "④",
+          "source_page": "https://investor.tsmc.com/english/quarterly-results",
+          "label": "TSMC 4Q'26 Earnings Conference and Conference Call (2027/1/14)",
+          "found_on": "https://investor.tsmc.com/english"
+        },
+        {
+          "type": "④",
+          "source_page": "https://investor.tsmc.com/english/form/qr-audio-webcast-registration",
+          "label": "Video webcast",
+          "found_on": "https://investor.tsmc.com/english/quarterly-results/2026/q4"
+        }
+      ]
+    }
+  },
+  {
+    "company": "英特尔",
+    "pages_checked": [
+      {
+        "url": "https://www.intc.com",
+        "final_url": "https://www.intc.com/",
+        "http_status": 200
+      }
+    ],
+    "source_pages": {
+      "④": [
+        {
+          "type": "④",
+          "source_page": "https://www.intc.com/news-events",
+          "label": "News & Events",
+          "found_on": "https://www.intc.com/"
+        },
+        {
+          "type": "④",
+          "source_page": "https://www.intc.com/news-events/press-releases",
+          "label": "Press Releases",
+          "found_on": "https://www.intc.com/"
+        },
+        {
+          "type": "④",
+          "source_page": "https://www.intc.com/news-events/ir-calendar",
+          "label": "IR Calendar",
+          "found_on": "https://www.intc.com/"
+        },
+        {
+          "type": "④",
+          "source_page": "https://www.intc.com/news-events/annual-stockholders-meeting",
+          "label": "Annual Stockholders’ Meeting",
+          "found_on": "https://www.intc.com/"
+        },
+        {
+          "type": "④",
+          "source_page": "https://www.intc.com/news-events/investor-meeting",
+          "label": "Investor Meeting",
+          "found_on": "https://www.intc.com/"
+        },
+        {
+          "type": "④",
+          "source_page": "https://www.intc.com/news-events/email-alerts",
+          "label": "Email Alerts",
+          "found_on": "https://www.intc.com/"
+        },
+        {
+          "type": "④",
+          "source_page": "https://www.intc.com/news-events/presentations",
+          "label": "Presentations",
+          "found_on": "https://www.intc.com/"
+        },
+        {
+          "type": "④",
+          "source_page": "https://www.intc.com/news-events/press-releases/detail/1788/intel-corporation-to-participate-in-upcoming-investor",
+          "label": "Intel Corporation to Participate in Upcoming Investor Conferences",
+          "found_on": "https://www.intc.com/"
+        }
+      ],
+      "⑪": [
+        {
+          "type": "⑪",
+          "source_page": "https://www.intc.com/news-events",
+          "label": "News & Events",
+          "found_on": "https://www.intc.com/"
+        },
+        {
+          "type": "⑪",
+          "source_page": "https://www.intc.com/news-events/press-releases",
+          "label": "Press Releases",
+          "found_on": "https://www.intc.com/"
+        },
+        {
+          "type": "⑪",
+          "source_page": "https://www.intc.com/news-events/ir-calendar",
+          "label": "IR Calendar",
+          "found_on": "https://www.intc.com/"
+        },
+        {
+          "type": "⑪",
+          "source_page": "https://www.intc.com/news-events/annual-stockholders-meeting",
+          "label": "Annual Stockholders’ Meeting",
+          "found_on": "https://www.intc.com/"
+        },
+        {
+          "type": "⑪",
+          "source_page": "https://www.intc.com/news-events/investor-meeting",
+          "label": "Investor Meeting",
+          "found_on": "https://www.intc.com/"
+        },
+        {
+          "type": "⑪",
+          "source_page": "https://www.intc.com/news-events/email-alerts",
+          "label": "Email Alerts",
+          "found_on": "https://www.intc.com/"
+        },
+        {
+          "type": "⑪",
+          "source_page": "https://www.intc.com/news-events/presentations",
+          "label": "Presentations",
+          "found_on": "https://www.intc.com/"
+        },
+        {
+          "type": "⑪",
+          "source_page": "https://www.intc.com/news-events/press-releases/detail/1788/intel-corporation-to-participate-in-upcoming-investor",
+          "label": "Intel Corporation to Participate in Upcoming Investor Conferences",
+          "found_on": "https://www.intc.com/"
+        }
+      ]
+    }
+  },
+  {
+    "company": "日月光",
+    "pages_checked": [
+      {
+        "url": "https://ir.aseglobal.com",
+        "final_url": "https://ir.aseglobal.com/",
+        "http_status": 403
+      }
+    ],
+    "source_pages": {}
+  },
+  {
+    "company": "中芯国际",
+    "pages_checked": [
+      {
+        "url": "https://www.smics.com",
+        "final_url": "https://www.smics.com/",
+        "http_status": 200
+      }
+    ],
+    "source_pages": {
+      "②": [
+        {
+          "type": "②",
+          "source_page": "https://www.smics.com/site/company_financialSummary",
+          "label": "财务摘要",
+          "found_on": "https://www.smics.com/"
+        },
+        {
+          "type": "②",
+          "source_page": "https://www.smics.com/site/news_read/3714",
+          "label": "中芯国际发布2025年报， 经营业绩再上新台阶",
+          "found_on": "https://www.smics.com/"
+        }
+      ]
+    }
+  },
+  {
+    "company": "华虹",
+    "pages_checked": [
+      {
+        "url": "https://www.huahonggrace.com",
+        "final_url": "https://www.huahonggrace.com/",
+        "http_status": 403
+      }
+    ],
+    "source_pages": {}
+  },
+  {
+    "company": "ASML",
+    "pages_checked": [
+      {
+        "url": "https://www.asml.com/en/investors",
+        "final_url": "https://investor.asml.com/",
+        "http_status": 403
+      }
+    ],
+    "source_pages": {}
+  }
+]

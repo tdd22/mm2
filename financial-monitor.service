@@ -1,0 +1,18 @@
+[Unit]
+Description=Financial document monitor
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=financialmonitor
+WorkingDirectory=/opt/financial-monitor
+EnvironmentFile=/etc/financial-monitor.env
+StateDirectory=financial-monitor
+Environment=MONITOR_DATA_DIR=/var/lib/financial-monitor
+ExecStart=/opt/financial-monitor/.venv/bin/python /opt/financial-monitor/monitor.py serve --host 127.0.0.1 --port 8765
+Restart=on-failure
+RestartSec=30
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,632 @@
+{
+  "source": "数据收集需求清单_20261215.xlsx",
+  "companies": [
+    {
+      "name": "微软",
+      "display_code": "MSFT",
+      "market": "NASDAQ",
+      "ir_url": "https://investors.microsoft.com",
+      "required_types": [
+        "①",
+        "②",
+        "③",
+        "④",
+        "⑥",
+        "⑩",
+        "⑪"
+      ],
+      "sec_symbol": "MSFT",
+      "dart_corp_code": null,
+      "cninfo": null,
+      "twse_code": null,
+      "hkex_code": null,
+      "official_site_urls": [
+        "https://www.microsoft.com",
+        "https://news.microsoft.com/source/"
+      ],
+      "official_news_sitemap": "https://news.microsoft.com/sitemap.xml"
+    },
+    {
+      "name": "Meta",
+      "display_code": "META",
+      "market": "NASDAQ",
+      "ir_url": "https://investor.atmeta.com",
+      "required_types": [
+        "①",
+        "②",
+        "③",
+        "④",
+        "⑥",
+        "⑩",
+        "⑪"
+      ],
+      "sec_symbol": "META",
+      "dart_corp_code": null,
+      "cninfo": null,
+      "twse_code": null,
+      "hkex_code": null,
+      "official_site_urls": [
+        "https://www.meta.com",
+        "https://about.fb.com/news/"
+      ]
+    },
+    {
+      "name": "谷歌",
+      "display_code": "GOOGL",
+      "market": "NASDAQ",
+      "ir_url": "https://abc.xyz/investor",
+      "required_types": [
+        "①",
+        "②",
+        "③",
+        "④",
+        "⑥",
+        "⑩",
+        "⑪"
+      ],
+      "sec_symbol": "GOOGL",
+      "dart_corp_code": null,
+      "cninfo": null,
+      "twse_code": null,
+      "hkex_code": null,
+      "official_site_urls": [
+        "https://abc.xyz",
+        "https://blog.google/"
+      ]
+    },
+    {
+      "name": "亚马逊",
+      "display_code": "AMZN",
+      "market": "NASDAQ",
+      "ir_url": "https://ir.aboutamazon.com",
+      "required_types": [
+        "①",
+        "②",
+        "③",
+        "④",
+        "⑥",
+        "⑩",
+        "⑪"
+      ],
+      "sec_symbol": "AMZN",
+      "dart_corp_code": null,
+      "cninfo": null,
+      "twse_code": null,
+      "hkex_code": null,
+      "official_site_urls": [
+        "https://www.amazon.com",
+        "https://www.aboutamazon.com/news"
+      ],
+      "official_news_sitemap": "https://www.aboutamazon.com/sitemap.xml"
+    },
+    {
+      "name": "Anthropic",
+      "display_code": "待补（公司名标识）",
+      "market": "待补（IR页核对）",
+      "ir_url": "https://investor.anthropic.com",
+      "required_types": [
+        "①",
+        "②",
+        "③",
+        "④",
+        "⑥",
+        "⑨",
+        "⑪"
+      ],
+      "sec_symbol": "ANT",
+      "dart_corp_code": null,
+      "cninfo": null,
+      "twse_code": null,
+      "hkex_code": null,
+      "official_site_urls": [
+        "https://www.anthropic.com",
+        "https://www.anthropic.com/news"
+      ]
+    },
+    {
+      "name": "SpaceX",
+      "display_code": "待补（公司名标识）",
+      "market": "待补（IR页核对）",
+      "ir_url": "https://ir.spacex.com/investors/default.aspx",
+      "required_types": [
+        "①",
+        "②",
+        "③",
+        "④",
+        "⑥",
+        "⑨",
+        "⑪"
+      ],
+      "sec_symbol": "SPCX",
+      "dart_corp_code": null,
+      "cninfo": null,
+      "twse_code": null,
+      "hkex_code": null,
+      "official_site_urls": [
+        "https://www.spacex.com",
+        "https://www.spacex.com/updates/"
+      ]
+    },
+    {
+      "name": "MiniMax",
+      "display_code": "待补（公司名标识）",
+      "market": "待补（IR页核对）",
+      "ir_url": "https://ir.minimax.io",
+      "required_types": [
+        "①",
+        "②",
+        "③",
+        "④",
+        "⑥",
+        "⑨",
+        "⑪"
+      ],
+      "sec_symbol": null,
+      "dart_corp_code": null,
+      "cninfo": null,
+      "twse_code": null,
+      "hkex_code": null,
+      "official_site_urls": [
+        "https://www.minimax.io"
+      ]
+    },
+    {
+      "name": "智谱 Z.ai",
+      "display_code": "02513.HK",
+      "market": "港交所",
+      "ir_url": "https://www.zhipuai.cn/investor_relations",
+      "required_types": [
+        "①",
+        "②",
+        "③",
+        "④",
+        "⑥",
+        "⑨",
+        "⑪"
+      ],
+      "sec_symbol": null,
+      "dart_corp_code": null,
+      "cninfo": null,
+      "twse_code": null,
+      "hkex_code": "02513",
+      "official_site_urls": [
+        "https://www.zhipuai.cn"
+      ]
+    },
+    {
+      "name": "英伟达",
+      "display_code": "NVDA",
+      "market": "NASDAQ",
+      "ir_url": "https://investor.nvidia.com",
+      "required_types": [
+        "①",
+        "②",
+        "③",
+        "④",
+        "⑥",
+        "⑩",
+        "⑪"
+      ],
+      "sec_symbol": "NVDA",
+      "dart_corp_code": null,
+      "cninfo": null,
+      "twse_code": null,
+      "hkex_code": null,
+      "official_site_urls": [
+        "https://www.nvidia.com",
+        "https://nvidianews.nvidia.com/news"
+      ],
+      "official_news_sitemap": "https://nvidianews.nvidia.com/sitemap.xml"
+    },
+    {
+      "name": "AMD",
+      "display_code": "AMD",
+      "market": "NASDAQ",
+      "ir_url": "https://ir.amd.com",
+      "required_types": [
+        "①",
+        "②",
+        "③",
+        "④",
+        "⑥",
+        "⑩",
+        "⑪"
+      ],
+      "sec_symbol": "AMD",
+      "dart_corp_code": null,
+      "cninfo": null,
+      "twse_code": null,
+      "hkex_code": null,
+      "official_site_urls": [
+        "https://www.amd.com",
+        "https://newsroom.amd.com/all-news/"
+      ],
+      "official_news_sitemap": "https://newsroom.amd.com/sitemap.xml"
+    },
+    {
+      "name": "博通",
+      "display_code": "AVGO",
+      "market": "NASDAQ",
+      "ir_url": "https://investors.broadcom.com",
+      "required_types": [
+        "①",
+        "②",
+        "③",
+        "④",
+        "⑥",
+        "⑪"
+      ],
+      "sec_symbol": "AVGO",
+      "dart_corp_code": null,
+      "cninfo": null,
+      "twse_code": null,
+      "hkex_code": null,
+      "official_site_urls": [
+        "https://www.broadcom.com",
+        "https://www.broadcom.com/company/news"
+      ]
+    },
+    {
+      "name": "Marvell",
+      "display_code": "MRVL",
+      "market": "NASDAQ",
+      "ir_url": "https://investor.marvell.com",
+      "required_types": [
+        "①",
+        "②",
+        "③",
+        "④",
+        "⑥",
+        "⑪"
+      ],
+      "sec_symbol": "MRVL",
+      "dart_corp_code": null,
+      "cninfo": null,
+      "twse_code": null,
+      "hkex_code": null,
+      "official_site_urls": [
+        "https://www.marvell.com",
+        "https://www.marvell.com/company/newsroom.html"
+      ]
+    },
+    {
+      "name": "美光",
+      "display_code": "MU",
+      "market": "NASDAQ",
+      "ir_url": "https://investors.micron.com",
+      "required_types": [
+        "①",
+        "②",
+        "③",
+        "④",
+        "⑤",
+        "⑥",
+        "⑪"
+      ],
+      "sec_symbol": "MU",
+      "dart_corp_code": null,
+      "cninfo": null,
+      "twse_code": null,
+      "hkex_code": null,
+      "official_site_urls": [
+        "https://www.micron.com",
+        "https://www.micron.com/about/press/news"
+      ]
+    },
+    {
+      "name": "SK海力士",
+      "display_code": "000660.KS（原表标识SKHY）",
+      "market": "KRX",
+      "ir_url": "https://news.skhynix.com",
+      "required_types": [
+        "①",
+        "②",
+        "③",
+        "④",
+        "⑥",
+        "⑪"
+      ],
+      "sec_symbol": null,
+      "dart_corp_code": "00164779",
+      "cninfo": null,
+      "twse_code": null,
+      "hkex_code": null,
+      "official_site_urls": [
+        "https://www.skhynix.com",
+        "https://news.skhynix.com"
+      ],
+      "official_news_sitemap": "https://news.skhynix.com/sitemap.xml"
+    },
+    {
+      "name": "SanDisk",
+      "display_code": "SNDK",
+      "market": "NASDAQ",
+      "ir_url": "https://investors.sandisk.com",
+      "required_types": [
+        "①",
+        "②",
+        "③",
+        "④",
+        "⑥",
+        "⑩",
+        "⑪"
+      ],
+      "sec_symbol": "SNDK",
+      "dart_corp_code": null,
+      "cninfo": null,
+      "twse_code": null,
+      "hkex_code": null,
+      "official_site_urls": [
+        "https://www.sandisk.com",
+        "https://www.sandisk.com/company/newsroom"
+      ],
+      "official_news_sitemap": "https://www.sandisk.com/sitemap.xml"
+    },
+    {
+      "name": "三星电子",
+      "display_code": "005930.KS",
+      "market": "KRX",
+      "ir_url": "https://www.samsung.com/sec-ir",
+      "required_types": [
+        "①",
+        "②",
+        "③",
+        "④",
+        "⑥",
+        "⑧",
+        "⑪"
+      ],
+      "sec_symbol": null,
+      "dart_corp_code": "00126380",
+      "cninfo": null,
+      "twse_code": null,
+      "hkex_code": null,
+      "official_site_urls": [
+        "https://www.samsung.com",
+        "https://news.samsung.com/global"
+      ]
+    },
+    {
+      "name": "铠侠",
+      "display_code": "285A.T",
+      "market": "东证",
+      "ir_url": "https://www.kioxia-holdings.com/en-jp/ir.html",
+      "required_types": [
+        "①",
+        "②",
+        "③",
+        "④",
+        "⑥",
+        "⑪"
+      ],
+      "sec_symbol": null,
+      "dart_corp_code": null,
+      "cninfo": null,
+      "twse_code": null,
+      "hkex_code": null,
+      "official_site_urls": [
+        "https://www.kioxia.com",
+        "https://www.kioxia.com/en-jp/about/news.html"
+      ]
+    },
+    {
+      "name": "南亚科",
+      "display_code": "2408.TW",
+      "market": "台交所",
+      "ir_url": "https://www.nanya.com",
+      "required_types": [
+        "①",
+        "②",
+        "③",
+        "④",
+        "⑥",
+        "⑦",
+        "⑪"
+      ],
+      "sec_symbol": null,
+      "dart_corp_code": null,
+      "cninfo": null,
+      "twse_code": "2408",
+      "hkex_code": null,
+      "official_site_urls": [
+        "https://www.nanya.com"
+      ]
+    },
+    {
+      "name": "西部数据",
+      "display_code": "WDC",
+      "market": "NASDAQ",
+      "ir_url": "https://investor.wdc.com",
+      "required_types": [
+        "①",
+        "②",
+        "③",
+        "④",
+        "⑥",
+        "⑩",
+        "⑪"
+      ],
+      "sec_symbol": "WDC",
+      "dart_corp_code": null,
+      "cninfo": null,
+      "twse_code": null,
+      "hkex_code": null,
+      "official_site_urls": [
+        "https://www.westerndigital.com",
+        "https://www.westerndigital.com/company/newsroom"
+      ],
+      "official_news_sitemap": "https://www.westerndigital.com/sitemap.xml"
+    },
+    {
+      "name": "希捷",
+      "display_code": "STX",
+      "market": "NASDAQ",
+      "ir_url": "https://investors.seagate.com",
+      "required_types": [
+        "①",
+        "②",
+        "③",
+        "④",
+        "⑥",
+        "⑩",
+        "⑪"
+      ],
+      "sec_symbol": "STX",
+      "dart_corp_code": null,
+      "cninfo": null,
+      "twse_code": null,
+      "hkex_code": null,
+      "official_site_urls": [
+        "https://www.seagate.com",
+        "https://www.seagate.com/stories/"
+      ],
+      "official_news_sitemap": "https://www.seagate.com/sitemap.xml"
+    },
+    {
+      "name": "台积电",
+      "display_code": "TSM / 2330.TW",
+      "market": "NYSE ADR+台交所",
+      "ir_url": "https://investor.tsmc.com",
+      "required_types": [
+        "①",
+        "②",
+        "③",
+        "④",
+        "⑥",
+        "⑦",
+        "⑪"
+      ],
+      "sec_symbol": "TSM",
+      "dart_corp_code": null,
+      "cninfo": null,
+      "twse_code": "2330",
+      "hkex_code": null,
+      "official_site_urls": [
+        "https://www.tsmc.com",
+        "https://pr.tsmc.com/english"
+      ]
+    },
+    {
+      "name": "英特尔",
+      "display_code": "INTC",
+      "market": "NASDAQ",
+      "ir_url": "https://www.intc.com",
+      "required_types": [
+        "①",
+        "②",
+        "③",
+        "④",
+        "⑥",
+        "⑩",
+        "⑪"
+      ],
+      "sec_symbol": "INTC",
+      "dart_corp_code": null,
+      "cninfo": null,
+      "twse_code": null,
+      "hkex_code": null,
+      "official_site_urls": [
+        "https://www.intel.com",
+        "https://newsroom.intel.com"
+      ]
+    },
+    {
+      "name": "日月光",
+      "display_code": "3711.TW / ASX",
+      "market": "台交所+NYSE ADR",
+      "ir_url": "https://ir.aseglobal.com",
+      "required_types": [
+        "①",
+        "②",
+        "③",
+        "④",
+        "⑥",
+        "⑦",
+        "⑪"
+      ],
+      "sec_symbol": "ASX",
+      "dart_corp_code": null,
+      "cninfo": null,
+      "twse_code": "3711",
+      "hkex_code": null,
+      "official_site_urls": [
+        "https://www.aseglobal.com"
+      ]
+    },
+    {
+      "name": "中芯国际",
+      "display_code": "00981.HK / 688981.SH",
+      "market": "港交所+A股",
+      "ir_url": "https://www.smics.com",
+      "required_types": [
+        "①",
+        "②",
+        "③",
+        "④",
+        "⑥",
+        "⑦",
+        "⑪"
+      ],
+      "sec_symbol": null,
+      "dart_corp_code": null,
+      "cninfo": {
+        "code": "688981",
+        "org_id": "gshk0000981"
+      },
+      "twse_code": null,
+      "hkex_code": "00981",
+      "official_site_urls": [
+        "https://www.smics.com"
+      ]
+    },
+    {
+      "name": "华虹",
+      "display_code": "01347.HK / 688347.SH",
+      "market": "港交所+A股",
+      "ir_url": "https://www.huahonggrace.com",
+      "required_types": [
+        "①",
+        "②",
+        "③",
+        "④",
+        "⑥",
+        "⑦",
+        "⑪"
+      ],
+      "sec_symbol": null,
+      "dart_corp_code": null,
+      "cninfo": {
+        "code": "688347",
+        "org_id": "9900029531"
+      },
+      "twse_code": null,
+      "hkex_code": "01347",
+      "official_site_urls": [
+        "https://www.huahonggrace.com"
+      ]
+    },
+    {
+      "name": "ASML",
+      "display_code": "ASML",
+      "market": "Euronext Amsterdam（ADR NASDAQ）",
+      "ir_url": "https://www.asml.com/en/investors",
+      "required_types": [
+        "①",
+        "②",
+        "③",
+        "④",
+        "⑥",
+        "⑪"
+      ],
+      "sec_symbol": "ASML",
+      "dart_corp_code": null,
+      "cninfo": null,
+      "twse_code": null,
+      "hkex_code": null,
+      "official_site_urls": [
+        "https://www.asml.com",
+        "https://www.asml.com/en/news"
+      ]
+    }
+  ]
+}

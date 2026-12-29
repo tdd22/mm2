@@ -1,0 +1,2062 @@
+[
+  {
+    "company": "微软",
+    "pages": [
+      {
+        "url": "https://www.microsoft.com",
+        "status": 200,
+        "final_url": "https://www.microsoft.com/zh-cn",
+        "title": "Microsoft——AI、云、生产力、计算、游戏和应用",
+        "links": [
+          {
+            "label": "投资人",
+            "url": "https://www.microsoft.com/investor/default.aspx"
+          }
+        ],
+        "error": ""
+      },
+      {
+        "url": "https://news.microsoft.com/source/",
+        "status": 200,
+        "final_url": "https://news.microsoft.com/source/",
+        "title": "Microsoft Source",
+        "links": [
+          {
+            "label": "",
+            "url": "https://news.microsoft.com/source/features/innovation/why-blockchain-could-soon-make-financial-services-faster-and-give-investors-more-choice/"
+          },
+          {
+            "label": "Category: Company News",
+            "url": "https://news.microsoft.com/source/topics/company-news/"
+          },
+          {
+            "label": "Follow our top news",
+            "url": "https://www.linkedin.com/showcase/microsoft-news-and-stories/posts/?feedView=all"
+          },
+          {
+            "label": "The Monthly Tech-In",
+            "url": "https://www.linkedin.com/newsletters/the-monthly-tech-in-7056663228474425344"
+          },
+          {
+            "label": "Press releases",
+            "url": "https://news.microsoft.com/source/tag/press-releases/"
+          },
+          {
+            "label": "Investor Relations",
+            "url": "http://www.microsoft.com/investor/default.aspx"
+          },
+          {
+            "label": "Company news",
+            "url": "https://news.microsoft.com/source/?icid=DSM_Footer_Company_CompanyNews"
+          },
+          {
+            "label": "Investors",
+            "url": "https://www.microsoft.com/investor/default.aspx"
+          }
+        ],
+        "error": ""
+      }
+    ]
+  },
+  {
+    "company": "Meta",
+    "pages": [
+      {
+        "url": "https://www.meta.com",
+        "status": 200,
+        "final_url": "https://www.meta.com/",
+        "title": "Meta: Shop AI Glasses, Meta Glasses & Quest Headsets",
+        "links": [],
+        "error": ""
+      },
+      {
+        "url": "https://about.fb.com/news/",
+        "status": 200,
+        "final_url": "https://about.fb.com/news/",
+        "title": "Newsroom | Meta Newsroom",
+        "links": [
+          {
+            "label": "Skip to content",
+            "url": "https://about.fb.com/news/#content"
+          },
+          {
+            "label": "Menu",
+            "url": "https://about.fb.com/news/"
+          },
+          {
+            "label": "Investors",
+            "url": "https://investor.fb.com/home/default.aspx"
+          },
+          {
+            "label": "Product News",
+            "url": "https://about.fb.com/news/category/product-news/"
+          },
+          {
+            "label": "Innovation",
+            "url": "https://about.fb.com/news/category/technology-and-innovation/"
+          },
+          {
+            "label": "Public Policy",
+            "url": "https://about.fb.com/news/category/public-policy/"
+          },
+          {
+            "label": "Youth Well-Being",
+            "url": "https://about.fb.com/news/tag/well-being/"
+          },
+          {
+            "label": "Privacy",
+            "url": "https://about.fb.com/news/category/data-and-privacy/"
+          },
+          {
+            "label": "Security",
+            "url": "https://about.fb.com/news/tag/security/"
+          },
+          {
+            "label": "AI",
+            "url": "https://about.fb.com/news/tag/ai/"
+          },
+          {
+            "label": "Facebook",
+            "url": "https://about.fb.com/news/category/technologies/facebook-app/"
+          },
+          {
+            "label": "Instagram",
+            "url": "https://about.fb.com/news/category/technologies/instagram/"
+          },
+          {
+            "label": "Messenger",
+            "url": "https://about.fb.com/news/category/technologies/messenger/"
+          },
+          {
+            "label": "Meta Quest",
+            "url": "https://about.fb.com/news/category/technologies/oculus/"
+          },
+          {
+            "label": "Threads",
+            "url": "https://about.fb.com/news/category/technologies/threads/"
+          },
+          {
+            "label": "WhatsApp",
+            "url": "https://about.fb.com/news/category/technologies/whatsapp/"
+          },
+          {
+            "label": "AI Glasses",
+            "url": "https://about.fb.com/news/tag/ray-ban-meta-glasses/"
+          },
+          {
+            "label": "",
+            "url": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/"
+          },
+          {
+            "label": "Meta",
+            "url": "https://about.fb.com/news/category/technologies/meta/"
+          },
+          {
+            "label": "",
+            "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"
+          },
+          {
+            "label": "",
+            "url": "https://about.fb.com/news/2026/12/introducing-strongest-standard-teens-instagram-and-facebook/"
+          },
+          {
+            "label": "",
+            "url": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/"
+          },
+          {
+            "label": "",
+            "url": "https://about.fb.com/news/2026/12/disrupting-the-connectivity-behind-myanmar-based-scam-center/"
+          },
+          {
+            "label": "",
+            "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"
+          },
+          {
+            "label": "",
+            "url": "https://about.fb.com/news/2026/12/muse-is-now-in-india-and-connects-people-with-the-brands-they-love-and-use-daily/"
+          }
+        ],
+        "error": ""
+      }
+    ]
+  },
+  {
+    "company": "谷歌",
+    "pages": [
+      {
+        "url": "https://abc.xyz",
+        "status": 200,
+        "final_url": "https://abc.xyz/",
+        "title": "Alphabet Investor Relations - Home",
+        "links": [
+          {
+            "label": "Investors",
+            "url": "https://abc.xyz/investor/default.aspx"
+          },
+          {
+            "label": "Results & Financials",
+            "url": "https://abc.xyz/investor/Earnings/default.aspx"
+          },
+          {
+            "label": "SEC Filings",
+            "url": "https://abc.xyz/investor/sec-filings/default.aspx"
+          },
+          {
+            "label": "Updates",
+            "url": "https://abc.xyz/investor/news/default.aspx"
+          },
+          {
+            "label": "Events",
+            "url": "https://abc.xyz/investor/events/default.aspx"
+          },
+          {
+            "label": "Governance",
+            "url": "https://abc.xyz/investor/board-and-governance/default.aspx"
+          },
+          {
+            "label": "Annual Meeting",
+            "url": "https://abc.xyz/investor/annual-meeting/default.aspx"
+          },
+          {
+            "label": "Founders’ Letters",
+            "url": "https://abc.xyz/investor/founders-letters/default.aspx"
+          },
+          {
+            "label": "Other",
+            "url": "https://abc.xyz/investor/faqs-and-general-information/default.aspx"
+          },
+          {
+            "label": "FAQs",
+            "url": "https://abc.xyz/investor/faqs-and-general-information/"
+          },
+          {
+            "label": "Additional Information",
+            "url": "https://abc.xyz/investor/additional-information/"
+          },
+          {
+            "label": "Email Alerts",
+            "url": "https://abc.xyz/investor/subscriptions/"
+          },
+          {
+            "label": "",
+            "url": "https://abc.xyz/investor"
+          }
+        ],
+        "error": ""
+      },
+      {
+        "url": "https://blog.google/",
+        "status": 200,
+        "final_url": "https://blog.google/",
+        "title": "News from Google | Google Product and Technology News and Stories",
+        "links": [
+          {
+            "label": "Creating opportunity",
+            "url": "https://blog.google/company-news/outreach-and-initiatives/creating-opportunity/"
+          },
+          {
+            "label": "Google.org",
+            "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/"
+          },
+          {
+            "label": "Public policy",
+            "url": "https://blog.google/company-news/outreach-and-initiatives/public-policy/"
+          },
+          {
+            "label": "Sustainability",
+            "url": "https://blog.google/company-news/outreach-and-initiatives/sustainability/"
+          },
+          {
+            "label": "See all",
+            "url": "https://blog.google/company-news/outreach-and-initiatives/"
+          },
+          {
+            "label": "Around the globe",
+            "url": "https://blog.google/company-news/inside-google/around-the-globe/"
+          },
+          {
+            "label": "Life at Google",
+            "url": "https://blog.google/company-news/inside-google/life-at-google/"
+          },
+          {
+            "label": "See all",
+            "url": "https://blog.google/company-news/inside-google/"
+          },
+          {
+            "label": "Blue Origin",
+            "url": "https://www.blueorigin.com/news/google-selects-new-glenn-for-project-suncatcher"
+          }
+        ],
+        "error": ""
+      }
+    ]
+  },
+  {
+    "company": "亚马逊",
+    "pages": [
+      {
+        "url": "https://www.amazon.com",
+        "status": 200,
+        "final_url": "https://www.amazon.com/",
+        "title": "Amazon.com",
+        "links": [],
+        "error": ""
+      },
+      {
+        "url": "https://www.aboutamazon.com/news",
+        "status": 200,
+        "final_url": "https://www.aboutamazon.com/news",
+        "title": "Amazon News",
+        "links": [
+          {
+            "label": "News",
+            "url": "https://www.aboutamazon.com/amazon-news-today"
+          },
+          {
+            "label": "Stores and Shopping",
+            "url": "https://www.aboutamazon.com/stores-amazon-shopping-news"
+          },
+          {
+            "label": "AWS",
+            "url": "https://www.aboutamazon.com/amazon-aws-news"
+          },
+          {
+            "label": "Devices",
+            "url": "https://www.aboutamazon.com/amazon-news-devices-kindle-alexa"
+          },
+          {
+            "label": "Entertainment",
+            "url": "https://www.aboutamazon.com/entertainment-news"
+          },
+          {
+            "label": "Artificial Intelligence",
+            "url": "https://www.aboutamazon.com/artificial-intelligence-ai-news"
+          },
+          {
+            "label": "Amazon's Custom Chips",
+            "url": "https://www.aboutamazon.com/amazon-custom-chips-news"
+          },
+          {
+            "label": "Sustainability",
+            "url": "https://www.aboutamazon.com/sustainability-company-reports-news-updates"
+          },
+          {
+            "label": "Community",
+            "url": "https://www.aboutamazon.com/amazon-relief-fund-news-community"
+          },
+          {
+            "label": "International",
+            "url": "https://www.aboutamazon.com/international-news"
+          },
+          {
+            "label": "Holiday",
+            "url": "https://www.aboutamazon.com/news/tag/holiday"
+          },
+          {
+            "label": "",
+            "url": "https://www.aboutamazon.com/news/company-news/amazon-news-today-top-stories-company"
+          },
+          {
+            "label": "Company news",
+            "url": "https://www.aboutamazon.com/news/company-news"
+          },
+          {
+            "label": "",
+            "url": "https://www.aboutamazon.com/news/entertainment/one-night-in-idaho-documentary-amazon-prime-video"
+          },
+          {
+            "label": "Entertainment",
+            "url": "https://www.aboutamazon.com/news/entertainment"
+          },
+          {
+            "label": "",
+            "url": "https://www.aboutamazon.com/news/entertainment/prime-video-top-10-movies-shows"
+          },
+          {
+            "label": "",
+            "url": "https://www.aboutamazon.com/news/company-news/amazon-data-center-investment-us-economy"
+          },
+          {
+            "label": "",
+            "url": "https://www.aboutamazon.com/news/entertainment/american-gladiators-prime-video-watch"
+          },
+          {
+            "label": "",
+            "url": "https://www.aboutamazon.com/news/entertainment/love-me-love-me-2-sequel-prime-video"
+          },
+          {
+            "label": "",
+            "url": "https://www.aboutamazon.com/news/workplace/nlrb-complaint-teamsters-blocking-amazon-facilities"
+          },
+          {
+            "label": "Workplace",
+            "url": "https://www.aboutamazon.com/news/workplace"
+          },
+          {
+            "label": "",
+            "url": "https://www.aboutamazon.com/news/entertainment/prime-video-amazon-mgm-studios-ai"
+          },
+          {
+            "label": "",
+            "url": "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping"
+          },
+          {
+            "label": "Retail",
+            "url": "https://www.aboutamazon.com/news/retail"
+          },
+          {
+            "label": "",
+            "url": "https://www.aboutamazon.com/news/sustainability/amazon-renewable-energy-updates"
+          }
+        ],
+        "error": ""
+      }
+    ]
+  },
+  {
+    "company": "Anthropic",
+    "pages": [
+      {
+        "url": "https://www.anthropic.com",
+        "status": 200,
+        "final_url": "https://www.anthropic.com/",
+        "title": "Home \\ Anthropic",
+        "links": [
+          {
+            "label": "News",
+            "url": "https://www.anthropic.com/news"
+          },
+          {
+            "label": "Announcements",
+            "url": "https://www.anthropic.com/news/announcements"
+          },
+          {
+            "label": "Policy",
+            "url": "https://www.anthropic.com/news/policy"
+          },
+          {
+            "label": "Core views on AI safety Why we believe AI safety research is critical, and how we approach it at Anthropic.",
+            "url": "https://www.anthropic.com/news/core-views-on-ai-safety"
+          }
+        ],
+        "error": ""
+      },
+      {
+        "url": "https://www.anthropic.com/news",
+        "status": 200,
+        "final_url": "https://www.anthropic.com/news",
+        "title": "Newsroom \\ Anthropic",
+        "links": [
+          {
+            "label": "Skip to main content",
+            "url": "https://www.anthropic.com/news#main-content"
+          },
+          {
+            "label": "News",
+            "url": "https://www.anthropic.com/news"
+          },
+          {
+            "label": "Announcements",
+            "url": "https://www.anthropic.com/news/announcements"
+          },
+          {
+            "label": "Joint statement from Anthropic and OpenAI on recent advances in cryptography We're publishing a joint statement with OpenAI on recent advanc",
+            "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+          },
+          {
+            "label": "Policy",
+            "url": "https://www.anthropic.com/news/policy"
+          },
+          {
+            "label": "",
+            "url": "https://www.anthropic.com/news/updating-claudes-constitution"
+          },
+          {
+            "label": "Features",
+            "url": "https://www.anthropic.com/news/features"
+          },
+          {
+            "label": "Piloting a speed limit on AI self-improvement",
+            "url": "https://www.anthropic.com/news/piloting-a-speed-limit"
+          },
+          {
+            "label": "Expanding our safeguards on AI research",
+            "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+          },
+          {
+            "label": "Safeguards",
+            "url": "https://www.anthropic.com/news/safeguards"
+          },
+          {
+            "label": "Advancing the Model Hardware Standard with Arm",
+            "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
+          },
+          {
+            "label": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+            "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+          },
+          {
+            "label": "Security",
+            "url": "https://www.anthropic.com/news/security"
+          },
+          {
+            "label": "Policy principles for embedding independent evaluators in frontier AI companies",
+            "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
+          },
+          {
+            "label": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+            "url": "https://www.anthropic.com/news/risk-report-updates"
+          },
+          {
+            "label": "Joint statement on transition to post-quantum cryptography",
+            "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+          },
+          {
+            "label": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and c",
+            "url": "https://www.anthropic.com/news/ipo-close"
+          },
+          {
+            "label": "Anthropic prices initial public offering",
+            "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering"
+          },
+          {
+            "label": "Anthropic launches roadshow for proposed initial public offering",
+            "url": "https://www.anthropic.com/news/roadshow-launch"
+          },
+          {
+            "label": "AI for Science expands to foundations and research institutions",
+            "url": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions"
+          },
+          {
+            "label": "Expanding our partnership with GSA to bring Claude to all levels of government",
+            "url": "https://www.anthropic.com/news/expanding-partnership-gsa"
+          },
+          {
+            "label": "Partnerships",
+            "url": "https://www.anthropic.com/news/partnerships"
+          },
+          {
+            "label": "Anthropic files S-1 with the SEC for proposed initial public offering",
+            "url": "https://www.anthropic.com/news/s1-sec"
+          },
+          {
+            "label": "Donating Agent Skills to the Agentic AI Foundation",
+            "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation"
+          },
+          {
+            "label": "Product",
+            "url": "https://www.anthropic.com/news/product"
+          }
+        ],
+        "error": ""
+      }
+    ]
+  },
+  {
+    "company": "SpaceX",
+    "pages": [
+      {
+        "url": "https://www.spacex.com",
+        "status": 200,
+        "final_url": "https://www.spacex.com/",
+        "title": "SpaceX",
+        "links": [],
+        "error": ""
+      },
+      {
+        "url": "https://www.spacex.com/updates/",
+        "status": 200,
+        "final_url": "https://www.spacex.com/updates/",
+        "title": "SpaceX",
+        "links": [],
+        "error": ""
+      }
+    ]
+  },
+  {
+    "company": "MiniMax",
+    "pages": [
+      {
+        "url": "https://www.minimax.io",
+        "status": 200,
+        "final_url": "https://www.minimax.io/",
+        "title": "MiniMax",
+        "links": [
+          {
+            "label": "MiniMax Speech 2.8",
+            "url": "https://www.minimax.io/news/minimax-speech-28"
+          },
+          {
+            "label": "News",
+            "url": "https://www.minimax.io/news"
+          },
+          {
+            "label": "Investor Relations",
+            "url": "https://ir.minimax.io/"
+          },
+          {
+            "label": "Turn ideas into results. MiniMax M4",
+            "url": "https://code.minimax.io/"
+          }
+        ],
+        "error": ""
+      }
+    ]
+  },
+  {
+    "company": "智谱 Z.ai",
+    "pages": [
+      {
+        "url": "https://www.zhipuai.cn",
+        "status": 200,
+        "final_url": "https://www.zhipuai.cn/zh",
+        "title": "Z.ai - Inspiring AGI to Benefit Humanity",
+        "links": [
+          {
+            "label": "发现安全问题？ 向 ZSRC 报告漏洞 →",
+            "url": "https://www.zhipuai.cn/zh/zsrc"
+          },
+          {
+            "label": "投资者关系",
+            "url": "https://zhipuai.cn/investor_relations"
+          }
+        ],
+        "error": ""
+      }
+    ]
+  },
+  {
+    "company": "英伟达",
+    "pages": [
+      {
+        "url": "https://www.nvidia.com",
+        "status": 200,
+        "final_url": "https://www.nvidia.com/location-selector/",
+        "title": "Location and Regional Selector | NVIDIA",
+        "links": [
+          {
+            "label": "Financial Services",
+            "url": "https://www.nvidia.com/en-us/industries/finance/"
+          }
+        ],
+        "error": ""
+      },
+      {
+        "url": "https://nvidianews.nvidia.com/news",
+        "status": 200,
+        "final_url": "https://nvidianews.nvidia.com/news",
+        "title": "News Archive | NVIDIA Newsroom",
+        "links": [
+          {
+            "label": "",
+            "url": "https://nvidianews.nvidia.com/news"
+          },
+          {
+            "label": "Newsroom",
+            "url": "https://nvidianews.nvidia.com/"
+          },
+          {
+            "label": "In the News",
+            "url": "https://nvidianews.nvidia.com/in-the-news"
+          },
+          {
+            "label": "Press Contacts",
+            "url": "https://nvidianews.nvidia.com/contacts"
+          },
+          {
+            "label": "Online Press Kits",
+            "url": "https://nvidianews.nvidia.com/online-press-kit"
+          },
+          {
+            "label": "",
+            "url": "https://nvidianews.nvidia.com/news#searchContext"
+          },
+          {
+            "label": "1",
+            "url": "https://nvidianews.nvidia.com/news?page=1"
+          },
+          {
+            "label": "2",
+            "url": "https://nvidianews.nvidia.com/news?page=2"
+          },
+          {
+            "label": "3",
+            "url": "https://nvidianews.nvidia.com/news?page=3"
+          },
+          {
+            "label": "4",
+            "url": "https://nvidianews.nvidia.com/news?page=4"
+          },
+          {
+            "label": "5",
+            "url": "https://nvidianews.nvidia.com/news?page=5"
+          },
+          {
+            "label": "6",
+            "url": "https://nvidianews.nvidia.com/news?page=6"
+          },
+          {
+            "label": "521",
+            "url": "https://nvidianews.nvidia.com/news?page=521"
+          },
+          {
+            "label": "Investors",
+            "url": "https://investor.nvidia.com/home/default.aspx"
+          }
+        ],
+        "error": ""
+      }
+    ]
+  },
+  {
+    "company": "AMD",
+    "pages": [
+      {
+        "url": "https://www.amd.com",
+        "status": 200,
+        "final_url": "https://www.amd.com/en.html",
+        "title": "AMD ׀ together we advance_AI",
+        "links": [
+          {
+            "label": "Financial Services",
+            "url": "https://www.amd.com/en/solutions/financial-services.html"
+          },
+          {
+            "label": "Read News Release",
+            "url": "https://newsroom.amd.com/news/powered-by-amd-the-lux-supercomputer-accelerates-us-science-and-sovereign-ai/"
+          },
+          {
+            "label": "Read News Release",
+            "url": "https://newsroom.amd.com/news/amd-hyperloom-expands-to-select-radeon-gpus-and-ryzen-ai-max/"
+          },
+          {
+            "label": "Read News Release",
+            "url": "https://newsroom.amd.com/news/6th-gen-epyc-lead-ai-enterprise-computing/"
+          },
+          {
+            "label": "Newsroom",
+            "url": "https://newsroom.amd.com/"
+          },
+          {
+            "label": "Lux Opens in Support of Genesis Mission (Livestream)",
+            "url": "https://newsroom.amd.com/news/lux-supercomputer-opens-livestream-replay/"
+          },
+          {
+            "label": "AMD Announces Executive Appointments, Leadership Transitions",
+            "url": "https://newsroom.amd.com/news/amd-executive-appointments-leadership-transitions/"
+          },
+          {
+            "label": "Creative Strategies’ Studies Support AMD Full-Stack Strategy",
+            "url": "https://newsroom.amd.com/news/creative-strategies-research-supports-amd-full-stack-strategy/"
+          },
+          {
+            "label": "AMD Acquires Robotec.ai to Advance Physical AI and Robotics",
+            "url": "https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/"
+          },
+          {
+            "label": "AMD-TSMC: Building Future of Advanced Computing in America",
+            "url": "https://newsroom.amd.com/news/amd-tsmc-build-future-advanced-computing-america/"
+          },
+          {
+            "label": "AMD Appoints Jeff Wittich to Lead Data Center GPU Business",
+            "url": "https://newsroom.amd.com/news/amd-appoints-jeff-wittich-lead-data-center-gpu-business/"
+          },
+          {
+            "label": "Subscribe to the latest news from AMD",
+            "url": "https://www.amd.com/en/preferences/sign-up.html"
+          },
+          {
+            "label": "News & Events",
+            "url": "https://www.amd.com/en.html#!"
+          },
+          {
+            "label": "Media Library",
+            "url": "https://www.amd.com/en/newsroom/media-library.html"
+          },
+          {
+            "label": "Investor Relations",
+            "url": "https://ir.amd.com/"
+          },
+          {
+            "label": "Financial Information",
+            "url": "https://ir.amd.com/financial-information"
+          },
+          {
+            "label": "SEC Filings",
+            "url": "https://ir.amd.com/sec-filings"
+          }
+        ],
+        "error": ""
+      },
+      {
+        "url": "https://newsroom.amd.com/all-news/",
+        "status": 200,
+        "final_url": "https://newsroom.amd.com/all-news/",
+        "title": "All News - AMD Newsroom",
+        "links": [
+          {
+            "label": "Newsroom",
+            "url": "https://newsroom.amd.com/"
+          },
+          {
+            "label": "News",
+            "url": "https://newsroom.amd.com/news-types/news/"
+          },
+          {
+            "label": "News Blogs",
+            "url": "https://newsroom.amd.com/news-types/news-blogs/"
+          },
+          {
+            "label": "Press Kits",
+            "url": "https://newsroom.amd.com/news-types/press-kits/"
+          },
+          {
+            "label": "All News",
+            "url": "https://newsroom.amd.com/all-news/"
+          },
+          {
+            "label": "List",
+            "url": "https://newsroom.amd.com/all-news/?view=list"
+          },
+          {
+            "label": "2-up",
+            "url": "https://newsroom.amd.com/all-news/?cols=2"
+          },
+          {
+            "label": "4-up",
+            "url": "https://newsroom.amd.com/all-news/?cols=4"
+          },
+          {
+            "label": "Data Center December 18, 2026 Lux Supercomputer Opens in Support of Genesis Mission (Event Replay) Watch as AMD CEO Dr. Lisa Su joins high-t",
+            "url": "https://newsroom.amd.com/news/lux-supercomputer-opens-livestream-replay/"
+          },
+          {
+            "label": "Data Center December 18, 2026 Powered by AMD, the Lux Supercomputer Accelerates US Science and Sovereign AI Lux is the first dedicated AI su",
+            "url": "https://newsroom.amd.com/news/powered-by-amd-the-lux-supercomputer-accelerates-us-science-and-sovereign-ai/"
+          },
+          {
+            "label": "Software December 15, 2026 AMD Hyperloom Expands to Select Radeon GPUs and Ryzen AI Max A component of the AMD ROCm.AI software platform, Hy",
+            "url": "https://newsroom.amd.com/news/amd-hyperloom-expands-to-select-radeon-gpus-and-ryzen-ai-max/"
+          },
+          {
+            "label": "Corporate December 8, 2026 AMD Announces Executive Appointments and Leadership Transitions to Support Next Phase of Growth",
+            "url": "https://newsroom.amd.com/news/amd-executive-appointments-leadership-transitions/"
+          },
+          {
+            "label": "Data Center December 8, 2026 Creative Strategies’ Research Supports AMD Full-Stack Strategy for Agentic AI A three-part report from the Crea",
+            "url": "https://newsroom.amd.com/news/creative-strategies-research-supports-amd-full-stack-strategy/"
+          },
+          {
+            "label": "Artificial Intelligence December 7, 2026 AMD Acquires Robotec.ai to Advance Physical AI and Robotics Simulation The acquisition combines Rob",
+            "url": "https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/"
+          },
+          {
+            "label": "Corporate December 4, 2026 AMD and TSMC: Building the Future of Advanced Computing in America Dr. Lisa Su, AMD chair and CEO, joins TSMC in ",
+            "url": "https://newsroom.amd.com/news/amd-tsmc-build-future-advanced-computing-america/"
+          },
+          {
+            "label": "Corporate December 2, 2026 AMD Appoints Jeff Wittich to Lead Data Center GPU Business Industry veteran joins AMD executive team as senior vi",
+            "url": "https://newsroom.amd.com/news/amd-appoints-jeff-wittich-lead-data-center-gpu-business/"
+          },
+          {
+            "label": "Artificial Intelligence December 2, 2026 AMD and HPE Accelerate AI Deployment and Enterprise Modernization for Customers",
+            "url": "https://newsroom.amd.com/news/amd-hpe-accelerate-ai-deployment-enterprise-modernization/"
+          },
+          {
+            "label": "Thought Leadership Blogs December 1, 2026 Our Next Generation of Innovators Needs the Chance to Build Through Hack Club’s Stardance Challeng",
+            "url": "https://newsroom.amd.com/news/next-generation-innovators-needs-chance-to-build/"
+          },
+          {
+            "label": "Data Center November 30, 2026 6th Gen AMD EPYC CPUs Power New Amazon EC2 C9a Instance Preview Amazon Web Services reports up to 37% faster A",
+            "url": "https://newsroom.amd.com/news/6th-gen-epyc-power-amazon-ec2-c9a-instance-preview/"
+          },
+          {
+            "label": "Data Center November 23, 2026 Microsoft Running Workload Validation with AMD Helios Rackscale Solution Engineers from Microsoft and AMD prep",
+            "url": "https://newsroom.amd.com/news/microsoft-running-workload-validation-amd-helios-rackscale-solution/"
+          },
+          {
+            "label": "PCs & Workstations November 19, 2026 AMD and Unsloth Bring NPU Support to 100+ Agentic AI Applications For the first time, users can access ",
+            "url": "https://newsroom.amd.com/news/amd-unsloth-bring-npu-support-agentic-ai-applications/"
+          },
+          {
+            "label": "Data Center November 18, 2026 Is Your Enterprise Data Infrastructure Ready for Agentic AI? After consolidating data in support of agentic AI",
+            "url": "https://newsroom.amd.com/news/is-your-enterprise-data-infrastructure-ready-for-agentic-ai/"
+          },
+          {
+            "label": "Artificial Intelligence November 17, 2026 Neysa Scales AI Infrastructure in India with AMD Instinct MI350X GPUs on Tytan Neysa’s deployment ",
+            "url": "https://newsroom.amd.com/news/neysa-scales-ai-infrastructure-india/"
+          },
+          {
+            "label": "Artificial Intelligence November 17, 2026 AMD Completes Acquisition of Taalas to Advance AI Inference Innovation",
+            "url": "https://newsroom.amd.com/news/amd-completes-acquisition-taalas-advance-ai-inference-innovation/"
+          },
+          {
+            "label": "Data Center November 16, 2026 AMD Expands Frontier of Scientific Computing at SC26 New supercomputing deployments, AI for Science platforms,",
+            "url": "https://newsroom.amd.com/news/sc26-amd-expands-frontier-scientific-computing/"
+          }
+        ],
+        "error": ""
+      }
+    ]
+  },
+  {
+    "company": "博通",
+    "pages": [
+      {
+        "url": "https://www.broadcom.com",
+        "status": 200,
+        "final_url": "https://www.broadcom.com/",
+        "title": "Broadcom Inc. | Connecting Everything",
+        "links": [],
+        "error": ""
+      },
+      {
+        "url": "https://www.broadcom.com/company/news",
+        "status": 200,
+        "final_url": "https://www.broadcom.com/company/news",
+        "title": "Newsroom",
+        "links": [],
+        "error": ""
+      }
+    ]
+  },
+  {
+    "company": "Marvell",
+    "pages": [
+      {
+        "url": "https://www.marvell.com",
+        "status": 200,
+        "final_url": "https://www.marvell.com/",
+        "title": "Marvell Technology, Inc. | Essential technology, done right",
+        "links": [
+          {
+            "label": "Investors",
+            "url": "https://investor.marvell.com/"
+          },
+          {
+            "label": "Newsroom",
+            "url": "https://www.marvell.com/company/newsroom.html"
+          },
+          {
+            "label": "Learn more",
+            "url": "https://www.marvell.com/company/events/investor-day-2026.html"
+          },
+          {
+            "label": "LiquidSecurity 2 HSM NIST-Certified for PQC Algorithms Next story",
+            "url": "https://www.marvell.com/company/newsroom/marvell-liquidsecruity-2-hardware-security-modules-post-quantum-cryptography.html"
+          },
+          {
+            "label": "Newsroom Dec 10, 2026 Marvell Technology, Inc. Declares Quarterly Dividend Payment",
+            "url": "https://investor.marvell.com/news-events/press-releases/detail/1047/marvell-technology-inc-declares-quarterly-dividend-payment"
+          },
+          {
+            "label": "Newsroom Dec 8, 2026 Marvell Introduces Industry-leading Active Electrical Cable Product Line to Extend Copper Reach for AI Infrastructure",
+            "url": "https://www.marvell.com/company/newsroom/marvell-introduces-industry-leading-active-electrical-cable-product-line.html"
+          },
+          {
+            "label": "Newsroom Dec 1, 2026 Marvell Technology, Inc. Reports Third Quarter of Fiscal Year 2027 Financial Results and Provides Update on Lumentum Tr",
+            "url": "https://investor.marvell.com/news-events/press-releases/detail/1045/marvell-technology-inc-reports-third-quarter-of-fiscal-year-2027-financial-results-and-provides-update-on-lumentum-transaction"
+          },
+          {
+            "label": "Newsroom Nov 16, 2026 Marvell and Penguin Solutions Collaborate to Address Data Center AI Memory and Accelerate Inference at Scale",
+            "url": "https://www.marvell.com/company/newsroom/marvell-penguin-solutions-data-center-ai-memory-inference.html"
+          }
+        ],
+        "error": ""
+      },
+      {
+        "url": "https://www.marvell.com/company/newsroom.html",
+        "status": 200,
+        "final_url": "https://www.marvell.com/company/newsroom.html",
+        "title": "Marvell Newsroom | Press Releases - Marvell",
+        "links": [
+          {
+            "label": "Skip to content",
+            "url": "https://www.marvell.com/company/newsroom.html#mainSection"
+          },
+          {
+            "label": "English",
+            "url": "https://www.marvell.com/company/newsroom.html"
+          },
+          {
+            "label": "Investors",
+            "url": "https://investor.marvell.com/?src=main"
+          },
+          {
+            "label": "LEARN MORE",
+            "url": "https://www.marvell.com/company/events/investor-day-2026.html"
+          },
+          {
+            "label": "Investor Relations",
+            "url": "https://investor.marvell.com/"
+          },
+          {
+            "label": "See All Press Releases",
+            "url": "https://www.marvell.com/company/newsroom/press-releases.html"
+          },
+          {
+            "label": "LEARN MORE",
+            "url": "https://www.marvell.com/company/newsroom/marvell-liquidsecruity-2-hardware-security-modules-post-quantum-cryptography.html"
+          },
+          {
+            "label": "LEARN MORE",
+            "url": "https://investor.marvell.com/news-events/press-releases/detail/1047/marvell-technology-inc-declares-quarterly-dividend-payment"
+          },
+          {
+            "label": "LEARN MORE",
+            "url": "https://www.marvell.com/company/newsroom/marvell-introduces-industry-leading-active-electrical-cable-product-line.html"
+          },
+          {
+            "label": "LEARN MORE",
+            "url": "https://investor.marvell.com/news-events/press-releases/detail/1045/marvell-technology-inc-reports-third-quarter-of-fiscal-year-2027-financial-results-and-provides-update-on-lumentum-transaction"
+          },
+          {
+            "label": "LEARN MORE",
+            "url": "https://www.marvell.com/company/newsroom/marvell-penguin-solutions-data-center-ai-memory-inference.html"
+          },
+          {
+            "label": "LEARN MORE",
+            "url": "https://www.marvell.com/company/newsroom/marvell-connectivity-ai-infrastructure-supercomputing-2026.html"
+          },
+          {
+            "label": "See All News",
+            "url": "https://www.marvell.com/company/newsroom/in-the-news.html"
+          },
+          {
+            "label": "LEARN MORE",
+            "url": "https://www.sdxcentral.com/news/marvell-extends-copper-reach-for-ai-interconnects-with-800g-16t-active-electrical-cables/"
+          }
+        ],
+        "error": ""
+      }
+    ]
+  },
+  {
+    "company": "美光",
+    "pages": [
+      {
+        "url": "https://www.micron.com",
+        "status": 200,
+        "final_url": "https://www.micron.com/",
+        "title": "Micron Technology | Global Leader in Memory and Storage Solutions",
+        "links": [
+          {
+            "label": "Investors",
+            "url": "https://investors.micron.com/"
+          },
+          {
+            "label": "Simulation models",
+            "url": "https://www.micron.com/search-results?&activeTab=search-tech-docs&techDocs=H4sIAAAAAAAA_3WMwQrCMBBEf0VytlQ89ujBa6HqSaTEdKOBJCu7G7WI_-5WCp68zcx7zMswWHLXPTzFNMYsTURnI2iG3B92OuSSWt8BlzgZ65VOLJak9Z5Bp5V2JNmMSjNmUF4YqMPvizbrJNxhG6IA6ZKCI8wDut5ZgQvS2Hvr9Glp_Ndh07z-W81xZo3CkiDLQsYbVLMWgCsu51-rGb08LEHlA6Up1BxSlXCAaE7v9wf3cl1QAgEAAA=="
+          },
+          {
+            "label": "UFSparm",
+            "url": "https://www.micron.com/search-results?searchRequest=ufsparm"
+          },
+          {
+            "label": "SEARCH DATA SHEETS",
+            "url": "https://www.micron.com/search-results?&activeTab=search-tech-docs"
+          },
+          {
+            "label": "Compatibility guides",
+            "url": "https://www.micron.com/search-results?searchRequest=Compatibility%20guides"
+          },
+          {
+            "label": "Data sheets",
+            "url": "https://www.micron.com/search-results?&activeTab=search-tech-docs&techDocs=H4sIAAAAAAAA_3WPMQvCMBCF_4pkbmhxzOjgWqg6iZR4vdhAm0juIhbpf_csFSe3vO97eXAvRWgT9Ed8sjJKFWqIYAeUN4b2dBAQ8li7BikPn8a2EkRsE9fOEQqqJMfEu0lsiAHFZ8LUxGVFkgX2D9z7gTEJGT2kGLoILVjGW0xT6yzIUqHc0iFlXv9b5rw6IzKPGHjD0x31WvNImvL1l0pG6IOXo_T3A5WdZaupR9m7zPMb9m0HAAUBAAA="
+          },
+          {
+            "label": "Firmware",
+            "url": "https://www.micron.com/search-results?&activeTab=search-tech-docs&techDocs=H4sIAAAAAAAA_3WMwQrCMBBEf0VybmnxmKMHr4WqJ5ES40YDaSK7G7WU_rtbqXjyNjPvMaMiMGhve3ix0koVKiRrAkiG2B12MsTcN64FymE21rVMxAa5cY5Aplp6Qt4MQmOKIDwTYJs-L9KMZf-ArQ8MKEvvLaZ4SbazhuGacOicsfJUKPdxSOnxv6WPC9MCcw-RVzzcoVw0D1RSPv9aRcnx0yCUzmM_h-ob1Gma3lxrzBIBAQAA"
+          },
+          {
+            "label": "Technical notes",
+            "url": "https://www.micron.com/search-results?&activeTab=search-tech-docs&techDocs=H4sIAAAAAAAA_3WPwQrCMAyGX0Vy3nB47NGD18HUk8ioMXWFrpU2FcfYuxvHRC_e8n__l0BGSKQjdgd6MiiAAlxA7Uhm8u1xL8DnvjYNpezexqYSlFhHro1JJKiSHCJvB2l98CR9ThSbMF-RpJHtg3bWMUUhvcUY_DVgi5rpFuLQGo1yqQAzOwnU-N9Sp6VTUuaePK94uFO5aJZSmfLlm9ZM2HkrT5WfhV_mAxOcp-kFA9UEAQkBAAA="
+          },
+          {
+            "label": "White papers",
+            "url": "https://www.micron.com/search-results?searchRequest=white%20papers"
+          },
+          {
+            "label": "Press",
+            "url": "https://www.micron.com/about/press"
+          },
+          {
+            "label": "Image gallery",
+            "url": "https://www.micron.com/about/press/image-gallery"
+          },
+          {
+            "label": "Media relations and resources",
+            "url": "https://www.micron.com/about/press/media-relations"
+          },
+          {
+            "label": "Newsroom",
+            "url": "https://www.micron.com/about/press/news"
+          },
+          {
+            "label": "Trademark and usage guidelines",
+            "url": "https://www.micron.com/about/press/trademark-usage-guidelines"
+          },
+          {
+            "label": "U.S. Expansion $25B invested in first U.S. advanced packaging site",
+            "url": "https://www.micron.com/about/press/news/micron-to-invest-25-billion-in-marcy-new-york-for-its-first-us-advanced-packaging-site-for-high-bandwidth-memory"
+          },
+          {
+            "label": "Simulation models",
+            "url": "https://www.micron.com/search-results?searchRequest=simulation%20models"
+          },
+          {
+            "label": "Search for data sheets",
+            "url": "https://www.micron.com/search-results?searchRequest=data%20sheet&activeTab=search-tech-docs&techDocs=H4sIAAAAAAAA_3WPwQrCMBBEf0VyNrR4zNGD10LVk0iJ6cYG0kSyG7GU_rvbWvHkcebN7DKjQNDJdCd4kVCi1aQ32AGQ2AofjfbALoTmfGQj5L6yNWD2c3ZXsoWkE1XWIjdUyTom2g9MQwzAPCOkOi5XWGlD7gkH5wkSO70zKYY2msZogntMQ2O1WX7bJYNCjf9T6rIyxTD3EGhDwwPkGnOAEvPtpwoC0wXHo-S3gMW8WH4WX6fpDYRCO5UPAQAA"
+          },
+          {
+            "label": "Investor Relations",
+            "url": "https://investors.micron.com"
+          },
+          {
+            "label": "Latest news",
+            "url": "https://investors.micron.com/news/default.aspx"
+          },
+          {
+            "label": "Quarterly financial results",
+            "url": "https://investors.micron.com/financials/quarterly-results/default.aspx"
+          }
+        ],
+        "error": ""
+      },
+      {
+        "url": "https://www.micron.com/about/news",
+        "status": 404,
+        "final_url": "https://www.micron.com/about/news",
+        "title": "",
+        "links": [],
+        "error": ""
+      }
+    ]
+  },
+  {
+    "company": "SK海力士",
+    "pages": [
+      {
+        "url": "https://www.skhynix.com",
+        "status": 200,
+        "final_url": "https://www.skhynix.com/",
+        "title": "SK hynix",
+        "links": [
+          {
+            "label": "새창 Newsroom",
+            "url": "https://news.skhynix.com/en/"
+          },
+          {
+            "label": "새창 Newsroom",
+            "url": "https://news.skhynix.co.kr"
+          },
+          {
+            "label": "새창 Newsroom",
+            "url": "https://www.skhynix.com/"
+          }
+        ],
+        "error": ""
+      },
+      {
+        "url": "https://news.skhynix.com",
+        "status": 200,
+        "final_url": "https://news.skhynix.com/en/",
+        "title": "SK hynix Newsroom",
+        "links": [
+          {
+            "label": "PRESS",
+            "url": "https://news.skhynix.com/en/category/press/"
+          },
+          {
+            "label": "PRESS",
+            "url": "https://news.skhynix.com/en/category/press"
+          },
+          {
+            "label": "Q3 2026 Earnings Conference Call Access Details Oct 28, 2026",
+            "url": "https://news.skhynix.com/en/q3-2026-earnings-conference-call/"
+          },
+          {
+            "label": "Earnings",
+            "url": "https://news.skhynix.com/en/tag/earnings/"
+          },
+          {
+            "label": "financial results",
+            "url": "https://news.skhynix.com/en/tag/financial-results/"
+          },
+          {
+            "label": "Quarterly Earnings",
+            "url": "https://news.skhynix.com/en/tag/quarterly-earnings/"
+          },
+          {
+            "label": "SK hynix Announces 3Q26 Financial Results Oct 28, 2026",
+            "url": "https://news.skhynix.com/en/q3-2026-business-results/"
+          }
+        ],
+        "error": ""
+      }
+    ]
+  },
+  {
+    "company": "SanDisk",
+    "pages": [
+      {
+        "url": "https://www.sandisk.com",
+        "status": 200,
+        "final_url": "https://www.sandisk.com/",
+        "title": "Sandisk SSDs, Memory Cards, and Flash Drives for Your Digital Life | Sandisk",
+        "links": [
+          {
+            "label": "CompactFlash (CF)",
+            "url": "https://www.sandisk.com/product-portfolio/memory-cards/cfast-cfexpress-compactflash"
+          },
+          {
+            "label": "Our Technology",
+            "url": "https://www.sandisk.com/company/newsroom/our-technology"
+          },
+          {
+            "label": "Investors",
+            "url": "https://investor.sandisk.com/"
+          },
+          {
+            "label": "Newsroom",
+            "url": "https://www.sandisk.com/company/newsroom"
+          }
+        ],
+        "error": ""
+      },
+      {
+        "url": "https://www.sandisk.com/company/newsroom",
+        "status": 200,
+        "final_url": "https://www.sandisk.com/company/newsroom",
+        "title": "Newsroom | Sandisk",
+        "links": [],
+        "error": ""
+      }
+    ]
+  },
+  {
+    "company": "三星电子",
+    "pages": [
+      {
+        "url": "https://www.samsung.com",
+        "status": 200,
+        "final_url": "https://www.samsung.com/id/",
+        "title": "Samsung Indonesia | Mobile | TV | Home Appliances",
+        "links": [
+          {
+            "label": "Berita & Pemberitahuan Berita & Pemberitahuan",
+            "url": "https://www.samsung.com/id/support/newsalert/"
+          },
+          {
+            "label": "Hubungan Investor",
+            "url": "https://www.samsung.com/global/ir/"
+          },
+          {
+            "label": "Newsroom",
+            "url": "https://news.samsung.com/id/"
+          }
+        ],
+        "error": ""
+      },
+      {
+        "url": "https://news.samsung.com/global",
+        "status": 200,
+        "final_url": "https://news.samsung.com/global/",
+        "title": "Samsung Global Newsroom – All the latest news, key facts and inspiring stories about Samsung Electronics.",
+        "links": [
+          {
+            "label": "Samsung Newsroom",
+            "url": "https://news.samsung.com/global/"
+          },
+          {
+            "label": "Samsung Newsroom",
+            "url": "https://news.samsung.com/global"
+          },
+          {
+            "label": "Press Resources",
+            "url": "https://news.samsung.com/global/category/press-resources"
+          },
+          {
+            "label": "Press Releases",
+            "url": "https://news.samsung.com/global/category/press-resources/press-release"
+          },
+          {
+            "label": "Video News",
+            "url": "https://news.samsung.com/global/videos"
+          },
+          {
+            "label": "Statements",
+            "url": "https://news.samsung.com/global/category/press-resources/issuesfacts"
+          },
+          {
+            "label": "Nation choice page link",
+            "url": "https://news.samsung.com/global/select-newsroom"
+          },
+          {
+            "label": "Press Resources Samsung To Showcase C-Lab Startups at CES 2027 December 29, 2026",
+            "url": "https://news.samsung.com/global/samsung-to-showcase-c-lab-startups-at-ces-2027"
+          },
+          {
+            "label": "Press Resources Samsung To Showcase Diverse HVAC Solutions at CES 2027 December 28, 2026",
+            "url": "https://news.samsung.com/global/samsung-to-showcase-diverse-hvac-solutions-at-ces-2027"
+          },
+          {
+            "label": "Press Resources Samsung To Unveil New Bespoke AI Appliances Designed To Make Better Use of Space and Time at CES 2027 December 22, 2026",
+            "url": "https://news.samsung.com/global/samsung-to-unveil-new-bespoke-ai-appliances-designed-to-make-better-use-of-space-and-time-at-ces-2027"
+          },
+          {
+            "label": "Press Resources Samsung Unveils New Soundbar Lineup Ahead of CES 2027, Led by Flagship HW-Q1000J December 22, 2026",
+            "url": "https://news.samsung.com/global/samsung-unveils-new-soundbar-lineup-ahead-of-ces-2027-led-by-flagship-hw-q1000j"
+          },
+          {
+            "label": "Press Resources Samsung Unveils ‘The First Look 2027’ Teaser December 21, 2026",
+            "url": "https://news.samsung.com/global/samsung-unveils-the-first-look-2027-teaser"
+          },
+          {
+            "label": "Press Resources Samsung and NVIDIA Collaborate To Bring HDR10+ GAMING to NVIDIA GeForce NOW December 18, 2026",
+            "url": "https://news.samsung.com/global/samsung-and-nvidia-collaborate-to-bring-hdr10-gaming-to-nvidia-geforce-now"
+          },
+          {
+            "label": "Press Resources Samsung Brings Grand Theft Auto VI to Smart TVs via Xbox Cloud Gaming December 18, 2026",
+            "url": "https://news.samsung.com/global/samsung-brings-grand-theft-auto-vito-smart-tvs-via-xbox-cloud-gaming"
+          },
+          {
+            "label": "Press Resources New Study Finds Samsung Galaxy Watch Helped Detect Signs of Moderate-to-Severe Sleep Apnea December 17, 2026",
+            "url": "https://news.samsung.com/global/new-study-finds-samsung-galaxy-watch-helped-detect-signs-of-moderate-to-severe-sleep-apnea"
+          },
+          {
+            "label": "Press Resources Samsung To Showcase New Kitchen Lineup Aimed at Easing Everyday Tasks at CES 2027 December 17, 2026",
+            "url": "https://news.samsung.com/global/samsung-to-showcase-new-kitchen-lineup-aimed-at-easing-everyday-tasks-at-ces-2027"
+          },
+          {
+            "label": "Press Resources Samsung and KDDI Deepen Strategic Partnership To Advance AI-Driven Network Evolution December 16, 2026",
+            "url": "https://news.samsung.com/global/samsung-and-kddi-deepen-strategic-partnership-to-advance-ai-driven-network-evolution"
+          },
+          {
+            "label": "Press Resources Samsung and Meritage Homes Partner To Bring Samsung Appliances to New Homes in Select US Markets December 16, 2026",
+            "url": "https://news.samsung.com/global/samsung-and-meritage-homes-partner-to-bring-samsung-appliances-to-new-homes-in-select-us-markets"
+          },
+          {
+            "label": "Press Resources Samsung Expands Smart Home Savings to 42 US States December 11, 2026",
+            "url": "https://news.samsung.com/global/samsung-expands-smart-home-savings-to-42-us-states"
+          },
+          {
+            "label": "Investor Relations",
+            "url": "https://www.samsung.com/sec/ir/main/"
+          },
+          {
+            "label": "",
+            "url": "https://www.instagram.com/samsungnewsroom_global/"
+          },
+          {
+            "label": "",
+            "url": "https://www.threads.com/@samsungnewsroom_global"
+          }
+        ],
+        "error": ""
+      }
+    ]
+  },
+  {
+    "company": "铠侠",
+    "pages": [
+      {
+        "url": "https://www.kioxia.com",
+        "status": 200,
+        "final_url": "https://www.kioxia.com/en-jp/top.html?refloc=7",
+        "title": "KIOXIA Corporation Home | KIOXIA - Japan (English)",
+        "links": [
+          {
+            "label": "Investor Relations",
+            "url": "https://www.kioxia-holdings.com/en-jp/ir.html"
+          },
+          {
+            "label": "Investor Relations",
+            "url": "https://www.kioxia.com/en-jp/about/about-us/ir.html"
+          },
+          {
+            "label": "News",
+            "url": "https://www.kioxia.com/en-jp/news.html"
+          },
+          {
+            "label": "Kioxia Awarded Funding under Space Strategy Fund Program and Begins Work on \"Research and Development of a Self-Recovering SSD Using Thermal",
+            "url": "https://www.kioxia.com/en-jp/about/news/2026/20261221-1.html"
+          },
+          {
+            "label": "Kioxia to Strengthen SSD Manufacturing and Supply Capabilities to Capture Accelerating AI Market Growth",
+            "url": "https://www.kioxia.com/en-jp/about/news/2026/20261218-1.html"
+          },
+          {
+            "label": "Kioxia Develops KIOXIA EG8 Series PCIe ® 5.0 Client SSDs Featuring BiCS FLASH™ Generation 8 QLC Flash Memory",
+            "url": "https://www.kioxia.com/en-jp/business/news/2026/20261216-1.html"
+          }
+        ],
+        "error": ""
+      },
+      {
+        "url": "https://www.kioxia.com/en-jp/about/news.html",
+        "status": 200,
+        "final_url": "https://www.kioxia.com/en-jp/about/news.html",
+        "title": "news | KIOXIA - Japan (English)",
+        "links": [
+          {
+            "label": "Investor Relations",
+            "url": "https://www.kioxia-holdings.com/en-jp/ir.html"
+          },
+          {
+            "label": "Investor Relations",
+            "url": "https://www.kioxia.com/en-jp/about/about-us/ir.html"
+          },
+          {
+            "label": "News",
+            "url": "https://www.kioxia.com/en-jp/news.html"
+          }
+        ],
+        "error": ""
+      }
+    ]
+  },
+  {
+    "company": "南亚科",
+    "pages": [
+      {
+        "url": "https://www.nanya.com",
+        "status": 200,
+        "final_url": "https://www.nanya.com/en/",
+        "title": "Nanya",
+        "links": [
+          {
+            "label": "Investor Relations",
+            "url": "https://www.nanya.com/en/Ir"
+          },
+          {
+            "label": "Nanya Technology November 2026 Revenue NT$47,328 Million",
+            "url": "https://www.nanya.com/en/IR/16?IRId=14214"
+          },
+          {
+            "label": "Nanya Technology October 2026 Revenue NT$ 46,476 Million",
+            "url": "https://www.nanya.com/en/IR/16?IRId=14203"
+          },
+          {
+            "label": "Nanya Technology's Fourth Quarter 2026 Earnings Conference",
+            "url": "https://www.nanya.com/en/IR/14?IRId=5302"
+          },
+          {
+            "label": "Investor Relations",
+            "url": "https://www.nanya.com/en/#footerMenuFour"
+          },
+          {
+            "label": "Investor Calendar",
+            "url": "https://www.nanya.com/en/IR/13"
+          },
+          {
+            "label": "Financials",
+            "url": "https://www.nanya.com/en/"
+          },
+          {
+            "label": "Monthly Revenue",
+            "url": "https://www.nanya.com/en/IR/36"
+          },
+          {
+            "label": "Financial Reports",
+            "url": "https://www.nanya.com/en/IR/39"
+          },
+          {
+            "label": "Annual Reports",
+            "url": "https://www.nanya.com/en/IR/42"
+          },
+          {
+            "label": "Press Releases",
+            "url": "https://www.nanya.com/en/IR/15"
+          },
+          {
+            "label": "Investor Contact",
+            "url": "https://www.nanya.com/en/IR/19"
+          },
+          {
+            "label": "ESG News",
+            "url": "https://www.nanya.com/ESG/en/news_list"
+          }
+        ],
+        "error": ""
+      }
+    ]
+  },
+  {
+    "company": "西部数据",
+    "pages": [
+      {
+        "url": "https://www.wdc.com",
+        "status": 200,
+        "final_url": "https://www.westerndigital.com/",
+        "title": "High-Capacity HDDs for PCs, NAS, Gaming, Data Centers, and AI Data Cycles | WD",
+        "links": [
+          {
+            "label": "Learn More",
+            "url": "https://www.westerndigital.com/company/newsroom/press-releases/2026/2026-05-14-wd-named-to-2026-sp-dow-jones-best-in-class-index-north-america"
+          },
+          {
+            "label": "Investors",
+            "url": "https://investor.wdc.com/"
+          },
+          {
+            "label": "Newsroom",
+            "url": "https://www.westerndigital.com/company/newsroom"
+          },
+          {
+            "label": "Press Releases",
+            "url": "https://www.westerndigital.com/company/newsroom/press-releases"
+          },
+          {
+            "label": "Events",
+            "url": "https://www.westerndigital.com/company/newsroom/events"
+          },
+          {
+            "label": "",
+            "url": "https://www.westerndigital.com/company/newsroom/press-releases/2026/2026-03-17-ethisphere-names-western-digital-as-one-of-the-2026-worlds-most-ethical-companies"
+          }
+        ],
+        "error": ""
+      },
+      {
+        "url": "https://www.wdc.com/company/newsroom",
+        "status": 200,
+        "final_url": "https://www.westerndigital.com/company/newsroom",
+        "title": "Western Digital Newsroom: Press Releases, Leadership & ESG Updates | WD",
+        "links": [
+          {
+            "label": "Learn More",
+            "url": "https://www.westerndigital.com/company/newsroom/press-releases/2026/2026-05-14-wd-named-to-2026-sp-dow-jones-best-in-class-index-north-america"
+          },
+          {
+            "label": "Live Chat with Support",
+            "url": "https://www.westerndigital.com/company/newsroom#https://support-en.wd.com/app/chat/chat_launch"
+          },
+          {
+            "label": "Investors",
+            "url": "https://investor.wdc.com/"
+          },
+          {
+            "label": "Newsroom",
+            "url": "https://www.westerndigital.com/company/newsroom"
+          },
+          {
+            "label": "Press Releases",
+            "url": "https://www.westerndigital.com/company/newsroom/press-releases"
+          },
+          {
+            "label": "Events",
+            "url": "https://www.westerndigital.com/company/newsroom/events"
+          },
+          {
+            "label": "Media Kits",
+            "url": "https://www.westerndigital.com/company/newsroom/media-kits"
+          },
+          {
+            "label": "Blogs",
+            "url": "https://www.westerndigital.com/company/newsroom/blogs"
+          },
+          {
+            "label": "Learn More",
+            "url": "https://www.westerndigital.com/company/newsroom/brand-assets"
+          },
+          {
+            "label": "",
+            "url": "https://www.westerndigital.com/company/newsroom/press-releases/2026/2026-03-17-ethisphere-names-western-digital-as-one-of-the-2026-worlds-most-ethical-companies"
+          }
+        ],
+        "error": ""
+      }
+    ]
+  },
+  {
+    "company": "希捷",
+    "pages": [
+      {
+        "url": "https://www.seagate.com",
+        "status": 200,
+        "final_url": "https://www.seagate.com/",
+        "title": "Leaders in mass-capacity storage | Seagate US",
+        "links": [
+          {
+            "label": "Investors",
+            "url": "https://investors.seagate.com/overview/default.aspx"
+          },
+          {
+            "label": "Press Room",
+            "url": "https://www.seagate.com/stories/press-resources/"
+          }
+        ],
+        "error": ""
+      },
+      {
+        "url": "https://www.seagate.com/news/",
+        "status": 200,
+        "final_url": "https://www.seagate.com/stories/",
+        "title": "Home – Seagate Stories | Seagate US",
+        "links": [
+          {
+            "label": "Investors",
+            "url": "https://investors.seagate.com/overview/default.aspx"
+          },
+          {
+            "label": "Press Room",
+            "url": "https://www.seagate.com/stories/press-resources/"
+          },
+          {
+            "label": "Press Releases",
+            "url": "https://www.seagate.com/stories/articles/press-releases/"
+          },
+          {
+            "label": "Press Insights",
+            "url": "https://www.seagate.com/stories/articles/press-insights/"
+          },
+          {
+            "label": "Press Contacts",
+            "url": "https://www.seagate.com/stories/press-contacts/"
+          },
+          {
+            "label": "Investor Relations",
+            "url": "https://investors.seagate.com/overview/"
+          }
+        ],
+        "error": ""
+      }
+    ]
+  },
+  {
+    "company": "台积电",
+    "pages": [
+      {
+        "url": "https://www.tsmc.com",
+        "status": 200,
+        "final_url": "https://www.tsmc.com/english",
+        "title": "Taiwan Semiconductor Manufacturing Company Limited",
+        "links": [
+          {
+            "label": "Investors",
+            "url": "https://investor.tsmc.com/english/"
+          },
+          {
+            "label": "Quarterly Results",
+            "url": "https://investor.tsmc.com/english/quarterly-results"
+          },
+          {
+            "label": "Annual Reports",
+            "url": "https://investor.tsmc.com/english/annual-reports"
+          },
+          {
+            "label": "Monthly Revenue",
+            "url": "https://investor.tsmc.com/english/monthly-revenue"
+          },
+          {
+            "label": "SEC Filings",
+            "url": "https://investor.tsmc.com/english/sec-filings"
+          },
+          {
+            "label": "Financial Reports",
+            "url": "https://investor.tsmc.com/english/financial-reports"
+          },
+          {
+            "label": "Financial Calendar",
+            "url": "https://investor.tsmc.com/english/financial-calendar"
+          },
+          {
+            "label": "Press Center",
+            "url": "https://pr.tsmc.com/english/"
+          },
+          {
+            "label": "Latest News",
+            "url": "https://pr.tsmc.com/english/latest-news"
+          },
+          {
+            "label": "News Archives",
+            "url": "https://pr.tsmc.com/english/news-archives"
+          },
+          {
+            "label": "Investor Meetings",
+            "url": "https://pr.tsmc.com/english/events/investor-meetings"
+          },
+          {
+            "label": "Relocation to Headquarter",
+            "url": "https://www.tsmc.com/english/careers/relocation_HQ.htm"
+          },
+          {
+            "label": "Document Center",
+            "url": "https://www.tsmc.com/english/aboutTSMC/dc_annual_report"
+          },
+          {
+            "label": "Investor Relations, Public Relations, ESG Contacts",
+            "url": "https://www.tsmc.com/english/contact-us#investor-relations"
+          },
+          {
+            "label": "LATEST NEWS",
+            "url": "https://www.tsmc.com/english"
+          },
+          {
+            "label": "Advancing 3D IC Design for AI Innovation (2024/09/26)",
+            "url": "https://www.tsmc.com/english/news-events/blog-article-20240926"
+          },
+          {
+            "label": "Celebrating 15 Years of Innovation Enabled by OIP Ecosystem Collaboration (2023/10/06)",
+            "url": "https://www.tsmc.com/english/news-events/blog-article-20231006"
+          },
+          {
+            "label": "Investors",
+            "url": "https://investor.tsmc.com/english"
+          },
+          {
+            "label": "Financials",
+            "url": "https://investor.tsmc.com/english/fundamentals"
+          }
+        ],
+        "error": ""
+      },
+      {
+        "url": "https://pr.tsmc.com/english",
+        "status": 200,
+        "final_url": "https://pr.tsmc.com/english",
+        "title": "Press Center - Taiwan Semiconductor Manufacturing Company Limited",
+        "links": [
+          {
+            "label": "Investors",
+            "url": "https://investor.tsmc.com/english/"
+          },
+          {
+            "label": "Quarterly Results",
+            "url": "https://investor.tsmc.com/english/quarterly-results"
+          },
+          {
+            "label": "Annual Reports",
+            "url": "https://investor.tsmc.com/english/annual-reports"
+          },
+          {
+            "label": "Monthly Revenue",
+            "url": "https://investor.tsmc.com/english/monthly-revenue"
+          },
+          {
+            "label": "SEC Filings",
+            "url": "https://investor.tsmc.com/english/sec-filings"
+          },
+          {
+            "label": "Financial Reports",
+            "url": "https://investor.tsmc.com/english/financial-reports"
+          },
+          {
+            "label": "Financial Calendar",
+            "url": "https://investor.tsmc.com/english/financial-calendar"
+          },
+          {
+            "label": "Press Center",
+            "url": "https://pr.tsmc.com/english"
+          },
+          {
+            "label": "Latest News",
+            "url": "https://pr.tsmc.com/english/latest-news"
+          },
+          {
+            "label": "News Archives",
+            "url": "https://pr.tsmc.com/english/news-archives"
+          },
+          {
+            "label": "Investor Meetings",
+            "url": "https://pr.tsmc.com/english/events/investor-meetings"
+          },
+          {
+            "label": "Relocation to Headquarters",
+            "url": "https://www.tsmc.com/english/careers/relocation_HQ.htm"
+          },
+          {
+            "label": "Document Center",
+            "url": "https://www.tsmc.com/english/aboutTSMC/dc_annual_report"
+          },
+          {
+            "label": "Investor Relations, Public Relations, ESG Contacts",
+            "url": "https://www.tsmc.com/english/contact-us#investor-relations"
+          },
+          {
+            "label": "LATEST NEWS",
+            "url": "https://pr.tsmc.com/latest-news"
+          },
+          {
+            "label": "TSMC Announces Plan to Build and Operate an Advanced Semiconductor Fab in Texas (2026/12/17)",
+            "url": "https://pr.tsmc.com/english/news/3364"
+          },
+          {
+            "label": "TSMC November 2026 Revenue Report (2026/12/10)",
+            "url": "https://pr.tsmc.com/english/news/3361"
+          },
+          {
+            "label": "TSMC 3Q’26 Earnings Conference and Conference Call (2026/10/15)",
+            "url": "https://investor.tsmc.com/english/quarterly-results/2026/q3"
+          },
+          {
+            "label": "Investors",
+            "url": "https://investor.tsmc.com/english"
+          },
+          {
+            "label": "Financials",
+            "url": "https://investor.tsmc.com/english/fundamentals"
+          }
+        ],
+        "error": ""
+      }
+    ]
+  },
+  {
+    "company": "英特尔",
+    "pages": [
+      {
+        "url": "https://www.intel.com",
+        "status": 403,
+        "final_url": "https://www.intel.com/",
+        "title": "",
+        "links": [],
+        "error": ""
+      },
+      {
+        "url": "https://newsroom.intel.com",
+        "status": 403,
+        "final_url": "https://corpredirect.intel.com/Redirector/404Redirector.aspx?404;https://newsroom.intel.com/",
+        "title": "",
+        "links": [],
+        "error": ""
+      }
+    ]
+  },
+  {
+    "company": "日月光",
+    "pages": [
+      {
+        "url": "https://www.aseglobal.com",
+        "status": 200,
+        "final_url": "https://www.aseglobal.com/",
+        "title": "Home | ASE Holdings",
+        "links": [
+          {
+            "label": "Press Room",
+            "url": "https://www.aseglobal.com/press-room"
+          },
+          {
+            "label": "Investor Relations",
+            "url": "https://ir.aseglobal.com/html/index.php"
+          },
+          {
+            "label": "Monthly Revenues",
+            "url": "https://ir.aseglobal.com/html/ir_revenues.php"
+          },
+          {
+            "label": "Quarterly Results",
+            "url": "https://ir.aseglobal.com/html/ir_results.php"
+          },
+          {
+            "label": "Annual Reports",
+            "url": "https://ir.aseglobal.com/html/ir_reports.php"
+          },
+          {
+            "label": "Financial Reports",
+            "url": "https://ir.aseglobal.com/html/ir_financial.php"
+          },
+          {
+            "label": "Stock Exchange Filings",
+            "url": "https://ir.aseglobal.com/html/ir_exchange.php"
+          },
+          {
+            "label": "IR News",
+            "url": "https://ir.aseglobal.com/html/ir_news.php"
+          },
+          {
+            "label": "ESG",
+            "url": "https://www.aseglobal.com/press-room-csr"
+          },
+          {
+            "label": "Investor Relations",
+            "url": "https://www.aseglobal.com/contact#IR-Contacts"
+          },
+          {
+            "label": "",
+            "url": "https://www.aseglobal.com/press-room/ase-brings-new-efficiency-and-precision-to-semiconductor-failure-analysis"
+          },
+          {
+            "label": "",
+            "url": "https://www.aseglobal.com/press-room/2026-tcsa"
+          },
+          {
+            "label": "",
+            "url": "https://www.aseglobal.com/press-room/ase-expands-powersip-platform-for-next-generation-ai-power-delivery"
+          }
+        ],
+        "error": ""
+      }
+    ]
+  },
+  {
+    "company": "中芯国际",
+    "pages": [
+      {
+        "url": "https://www.smics.com",
+        "status": 200,
+        "final_url": "https://www.smics.com/",
+        "title": "中芯国际-首页",
+        "links": [
+          {
+            "label": "投资者关系",
+            "url": "https://www.smics.com/site/investor"
+          },
+          {
+            "label": "新闻中心",
+            "url": "https://www.smics.com/site/news"
+          },
+          {
+            "label": "财务摘要",
+            "url": "https://www.smics.com/site/company_financialSummary"
+          },
+          {
+            "label": "财务季报",
+            "url": "https://www.smics.com/site/company_financialSummary#page_slide_0"
+          },
+          {
+            "label": "年报/中期报",
+            "url": "https://www.smics.com/site/company_financialSummary#page_slide_1"
+          },
+          {
+            "label": "历史财务资讯",
+            "url": "https://www.smics.com/site/company_financialSummary#page_slide_2"
+          },
+          {
+            "label": "投资者联系",
+            "url": "https://www.smics.com/site/company_contact"
+          },
+          {
+            "label": "投资者联系",
+            "url": "https://www.smics.com/site/company_contact#page_slide_0"
+          },
+          {
+            "label": "资料中心",
+            "url": "https://www.smics.com/site/news_informationCenter"
+          },
+          {
+            "label": "媒体联系人",
+            "url": "https://www.smics.com/site/news_mediaContacts"
+          },
+          {
+            "label": "社会责任报告和荣誉",
+            "url": "https://www.smics.com/site/responsibility_report_honor"
+          },
+          {
+            "label": "中芯国际发布2026Q3财报 ，单季销售收入达31.9亿美元",
+            "url": "https://www.smics.com/site/news_read/3728"
+          },
+          {
+            "label": "中芯国际举行第十四届“芯肝宝贝计划”捐赠仪式",
+            "url": "https://www.smics.com/site/news_read/3727"
+          },
+          {
+            "label": "中芯国际发布2026Q2财报，单季销售收入首次突破30亿美元",
+            "url": "https://www.smics.com/site/news_read/3722"
+          },
+          {
+            "label": "中芯国际发布2026Q1财报，单季销售收入超25亿美元",
+            "url": "https://www.smics.com/site/news_read/3719"
+          },
+          {
+            "label": "中芯国际发布2025年报， 经营业绩再上新台阶",
+            "url": "https://www.smics.com/site/news_read/3714"
+          },
+          {
+            "label": "中芯国际周子学：半导体行业100%要靠人",
+            "url": "https://www.smics.com/site/news_read/3415"
+          },
+          {
+            "label": "2019年中国电子信息百强发布  中芯国际第26位",
+            "url": "https://www.smics.com/site/news_read/3414"
+          },
+          {
+            "label": "华为92家核心供应商名单公布 中芯国际获最佳交付奖",
+            "url": "https://www.smics.com/site/news_read/3413"
+          },
+          {
+            "label": "中芯绍兴项目开工奠基 为特色工艺与商机增长添柴火",
+            "url": "https://www.smics.com/site/news_read/3320"
+          },
+          {
+            "label": "中半协理事长周子学：贸易战中没有赢家 中国半导体发展仍需“三步走”",
+            "url": "https://www.smics.com/site/news_read/2340"
+          }
+        ],
+        "error": ""
+      }
+    ]
+  },
+  {
+    "company": "华虹",
+    "pages": [
+      {
+        "url": "https://www.huahonggrace.com",
+        "status": 403,
+        "final_url": "https://www.huahonggrace.com/",
+        "title": "",
+        "links": [],
+        "error": ""
+      }
+    ]
+  },
+  {
+    "company": "ASML",
+    "pages": [
+      {
+        "url": "https://www.asml.com",
+        "status": 200,
+        "final_url": "https://www.asml.com/en",
+        "title": "ASML | The world's supplier to the semiconductor industry",
+        "links": [
+          {
+            "label": "News",
+            "url": "https://investor.asml.com/news"
+          },
+          {
+            "label": "Investors",
+            "url": "https://investor.asml.com"
+          },
+          {
+            "label": "Quarterly results",
+            "url": "https://investor.asml.com/quarterly-results"
+          },
+          {
+            "label": "Stay in the loop",
+            "url": "https://investor.asml.com/news/press-releases-and-announcements"
+          },
+          {
+            "label": "The Netherlands Read more ASML is headquartered in Veldhoven amid a thriving ecosystem of high-tech companies. Our headquarters is home to m",
+            "url": "https://www.asml.com/en/careers/working-at-asml/netherlands"
+          },
+          {
+            "label": "",
+            "url": "https://investor.asml.com/annual-reports/2025"
+          },
+          {
+            "label": "Annual reports",
+            "url": "https://investor.asml.com/annual-reports"
+          },
+          {
+            "label": "Capital Markets Days",
+            "url": "https://investor.asml.com/financial-events/capital-markets-days"
+          },
+          {
+            "label": "Contact Investor Relations",
+            "url": "https://investor.asml.com/contact-investor-relations"
+          }
+        ],
+        "error": ""
+      },
+      {
+        "url": "https://www.asml.com/en/news",
+        "status": 403,
+        "final_url": "https://investor.asml.com/news",
+        "title": "",
+        "links": [],
+        "error": ""
+      }
+    ]
+  }
+]

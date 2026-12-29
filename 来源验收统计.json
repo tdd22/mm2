@@ -1,0 +1,28 @@
+{
+  "checked_at_utc": "2026-12-29T05:55:58.629460+00:00",
+  "total_cells": 286,
+  "required_cells": 177,
+  "statuses": {
+    "样本原件可读": 84,
+    "官方 IR 访问受限，未证实该类原件": 31,
+    "来源栏目已定位，未证实该类原件": 38,
+    "财报日历来源页已验收": 11,
+    "尚未确认该类文件的公开来源": 13
+  },
+  "prospectus_checks": {
+    "MiniMax": {
+      "status": "PDF原件抽样可读",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1231/2025123100025.pdf"
+    },
+    "智谱 Z.ai": {
+      "status": "PDF原件抽样可读",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1230/2025123000017.pdf"
+    }
+  },
+  "limitations": [
+    "Each readable result is one sampled original, not proof of all past or future files.",
+    "Official source pages without a matching original remain unresolved.",
+    "403, TLS and timeout results describe this computer's access only."
+  ],
+  "sec_html_rechecked": 14
+}

@@ -1,0 +1,730 @@
+[
+  {
+    "company": "微软",
+    "checks": [
+      {
+        "url": "https://www.microsoft.com/sitemap.xml",
+        "status": 200,
+        "locs": 0
+      },
+      {
+        "url": "https://news.microsoft.com/sitemap.xml",
+        "status": 200,
+        "locs": 54
+      },
+      {
+        "url": "https://news.microsoft.com/post-sitemap.xml",
+        "status": 200,
+        "locs": 1001
+      },
+      {
+        "url": "https://news.microsoft.com/post-sitemap2.xml",
+        "status": 200,
+        "locs": 1000
+      }
+    ],
+    "hits": [
+      "https://news.microsoft.com/1996/03/12/conference-call-transcript-aol-microsoft/",
+      "https://news.microsoft.com/1996/10/21/microsoft-announces-record-first-quarter-revenues-and-income-continuing-success-of-windows-95-and-windows-nt-accelerate-earnings-growth-to-22/",
+      "https://news.microsoft.com/1997/04/06/speech-transcript-craig-mundie-national-association-of-broadcasters-multimedia-world-conference/",
+      "https://news.microsoft.com/1997/04/17/office-97-fuels-record-quarterly-results-for-microsoft/",
+      "https://news.microsoft.com/1997/06/18/steve-ballmer-speech-transcript-pc-expo-97/",
+      "https://news.microsoft.com/1997/07/08/transcript-robert-l-mcdowell-what-government-can-do-to-promote-electronic-commerce/",
+      "https://news.microsoft.com/1997/07/23/speech-transcript-jim-allchin-microsoft-windows-briefing/",
+      "https://news.microsoft.com/1997/07/24/steve-ballmer-speech-transcript-the-microsoft-analyst-summit-97/",
+      "https://news.microsoft.com/1997/07/24/speech-transcript-bob-herbold-the-microsoft-analyst-summit-97-2/",
+      "https://news.microsoft.com/1997/07/24/speech-transcript-bob-herbold-the-microsoft-analyst-summit-97/",
+      "https://news.microsoft.com/1997/09/24/steve-ballmer-speech-transcript-world-pc-forum-97/",
+      "https://news.microsoft.com/1997/09/24/speech-transcript-jim-allchin-microsoft-professional-developers-conference/",
+      "https://news.microsoft.com/1997/10/09/steve-ballmer-speech-transcript-church-hill-club/",
+      "https://news.microsoft.com/1997/11/07/steve-ballmer-speech-transcript-digital-nervous-system-seminar/",
+      "https://news.microsoft.com/1997/11/14/speech-transcript-bob-herbold-share-holders-97-meeting/",
+      "https://news.microsoft.com/1997/12/17/microsoft-investor-gives-users-first-time-ever-access-to-exclusive-financial-reports-from-off-the-record-research/",
+      "https://news.microsoft.com/1998/01/26/speech-transcript-bob-muglia-tech-ed-98/",
+      "https://news.microsoft.com/1998/02/10/steve-ballmer-speech-transcript-empowerment-2001/",
+      "https://news.microsoft.com/1998/02/23/speech-transcript-bob-herbold-tech-98-conference/",
+      "https://news.microsoft.com/1998/03/10/speech-transcript-bob-herbold-piper-jaffray-pacific-northwest-investors-conference/",
+      "https://news.microsoft.com/1998/03/25/speech-transcript-jim-allchin-winhec-98/",
+      "https://news.microsoft.com/1998/04/07/speech-transcript-craig-mundie-national-association-of-broadcasters-conference/",
+      "https://news.microsoft.com/1998/04/28/speech-transcript-bob-herbold-hambrecht-and-quist-technology-conference/",
+      "https://news.microsoft.com/1998/05/06/speech-transcript-jim-allchin-n1/",
+      "https://news.microsoft.com/1998/05/31/steve-ballmer-speech-transcript-fusion-98/",
+      "https://news.microsoft.com/1998/06/01/steve-ballmer-speech-transcript-tech-ed-98/",
+      "https://news.microsoft.com/1998/06/02/steve-ballmer-speech-transcript-gigaworld-98/",
+      "https://news.microsoft.com/1998/06/11/speech-transcript-rick-rashid-pc-futures-98/",
+      "https://news.microsoft.com/1998/06/15/steve-ballmer-speech-transcript-retail-98/",
+      "https://news.microsoft.com/1998/08/18/speech-transcript-jim-allchin-nt-reviewers-workshop/",
+      "https://news.microsoft.com/1998/09/02/steve-ballmer-speech-transcript-keynote-at-seybold-98/",
+      "https://news.microsoft.com/1998/09/09/steve-ballmer-speech-transcript-address-at-bizapps-98/",
+      "https://news.microsoft.com/1998/09/16/speech-transcript-bob-herbold-upside-summit-98-qa/",
+      "https://news.microsoft.com/1998/09/16/speech-transcript-bob-herbold-upside-summit-98/",
+      "https://news.microsoft.com/1998/10/20/steve-ballmer-speech-transcript-microsoftcompaq-financial-summit/",
+      "https://news.microsoft.com/1998/10/22/steve-ballmer-speech-transcript-networld-interop-98/"
+    ]
+  },
+  {
+    "company": "Meta",
+    "checks": [
+      {
+        "url": "https://www.meta.com/sitemap.xml",
+        "status": 403,
+        "locs": 0
+      },
+      {
+        "url": "https://about.fb.com/sitemap.xml",
+        "status": 200,
+        "locs": 1001
+      }
+    ],
+    "hits": []
+  },
+  {
+    "company": "谷歌",
+    "checks": [
+      {
+        "url": "https://abc.xyz/sitemap.xml",
+        "status": 404,
+        "locs": 0
+      },
+      {
+        "url": "https://blog.google/sitemap.xml",
+        "status": 200,
+        "locs": 31
+      },
+      {
+        "url": "https://blog.google/news-sitemap.xml",
+        "status": 200,
+        "locs": 1
+      }
+    ],
+    "hits": []
+  },
+  {
+    "company": "亚马逊",
+    "checks": [
+      {
+        "url": "https://www.amazon.com/sitemap.xml",
+        "status": 500,
+        "locs": 0
+      },
+      {
+        "url": "https://www.aboutamazon.com/sitemap.xml",
+        "status": 200,
+        "locs": 4775
+      }
+    ],
+    "hits": [
+      "https://www.aboutamazon.com/news/company-news/amazon-custom-chips-demand-q3-2026-earnings",
+      "https://www.aboutamazon.com/news/company-news/amazon-stores-growth-q3-2026-earnings",
+      "https://www.aboutamazon.com/news/company-news/aws-growth-ai-demand-q3-2026-earnings",
+      "https://www.aboutamazon.com/news/company-news/amazon-q3-2026-earnings-preview",
+      "https://www.aboutamazon.com/news/company-news/amazon-earnings-q3-2026-report",
+      "https://www.aboutamazon.com/news/company-news/amazon-ceo-andy-jassy-aws-revenue-growth-q2-2026-earnings",
+      "https://www.aboutamazon.com/news/company-news/amazon-ceo-andy-jassy-amazon-ads-growth-q2-2026-earnings",
+      "https://www.aboutamazon.com/news/company-news/amazon-ceo-andy-jassy-stores-growth-ai-shopping-q2-2026-earnings",
+      "https://www.aboutamazon.com/news/company-news/amazon-earnings-q2-2026-report",
+      "https://www.aboutamazon.com/news/company-news/amazon-ceo-andy-jassy-aws-ai-q1-2026-earnings",
+      "https://www.aboutamazon.com/news/company-news/andy-jassy-amazon-ads-q1-2026-earnings",
+      "https://www.aboutamazon.com/news/company-news/amazon-stores-growth-q1-2026-earnings-call",
+      "https://www.aboutamazon.com/news/company-news/amazon-ceo-andy-jassy-amazon-chips-business-q1-2026-earnings",
+      "https://www.aboutamazon.com/news/company-news/amazon-earnings-q1-2026-report",
+      "https://www.aboutamazon.com/news/company-news/amazon-earnings-q4-2025-report",
+      "https://www.aboutamazon.com/news/company-news/amazon-earnings-q3-2025-report",
+      "https://www.aboutamazon.com/news/company-news/amazon-earnings-q2-2025-report",
+      "https://www.aboutamazon.com/news/company-news/amazon-earnings-q1-2025-report",
+      "https://www.aboutamazon.com/news/company-news/amazon-earnings-q4-2024-report",
+      "https://www.aboutamazon.com/news/company-news/amazon-earnings-q3-2024-highlights",
+      "https://www.aboutamazon.com/news/company-news/amazon-earnings-q2-2024-highlights",
+      "https://www.aboutamazon.com/news/company-news/amazon-earnings-q1-2024",
+      "https://www.aboutamazon.com/news/company-news/amazon-earnings-q4-2023",
+      "https://www.aboutamazon.com/news/company-news/amazon-q3-earnings-call-2023",
+      "https://www.aboutamazon.com/news/innovation-at-amazon/search-presidential-candidate-transcripts-with-the-talk2020-election-tool",
+      "https://www.aboutamazon.com/news/tag/quarterly-earnings"
+    ]
+  },
+  {
+    "company": "Anthropic",
+    "checks": [
+      {
+        "url": "https://www.anthropic.com/sitemap.xml",
+        "status": 200,
+        "locs": 651
+      }
+    ],
+    "hits": []
+  },
+  {
+    "company": "SpaceX",
+    "checks": [
+      {
+        "url": "https://www.spacex.com/sitemap.xml",
+        "status": 404,
+        "locs": 0
+      }
+    ],
+    "hits": []
+  },
+  {
+    "company": "MiniMax",
+    "checks": [
+      {
+        "url": "https://www.minimax.io/sitemap.xml",
+        "status": 200,
+        "locs": 24
+      }
+    ],
+    "hits": []
+  },
+  {
+    "company": "智谱 Z.ai",
+    "checks": [
+      {
+        "url": "https://www.zhipuai.cn/sitemap.xml",
+        "status": 200,
+        "locs": 13
+      }
+    ],
+    "hits": []
+  },
+  {
+    "company": "英伟达",
+    "checks": [
+      {
+        "url": "https://www.nvidia.com/sitemap.xml",
+        "status": 404,
+        "locs": 0
+      },
+      {
+        "url": "https://nvidianews.nvidia.com/sitemap.xml",
+        "status": 200,
+        "locs": 1187
+      }
+    ],
+    "hits": [
+      "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027",
+      "https://nvidianews.nvidia.com/news/nvidia-sets-conference-call-for-third-quarter-financial-results-6928873",
+      "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-second-quarter-fiscal-2027",
+      "https://nvidianews.nvidia.com/news/nvidia-sets-conference-call-for-second-quarter-financial-results-6927195",
+      "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-first-quarter-fiscal-2027",
+      "https://nvidianews.nvidia.com/news/nvidia-sets-conference-call-for-first-quarter-financial-results-6919947",
+      "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-fourth-quarter-and-fiscal-2026",
+      "https://nvidianews.nvidia.com/news/nvidia-reports-financial-results-for-first-quarter-fiscal-2011",
+      "https://nvidianews.nvidia.com/news/nvidia-sets-conference-call-for-fourth-quarter-financial-results-6916259",
+      "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2026",
+      "https://nvidianews.nvidia.com/news/nvidia-sets-conference-call-for-third-quarter-financial-results-6914442",
+      "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-second-quarter-fiscal-2026",
+      "https://nvidianews.nvidia.com/news/nvidia-sets-conference-call-for-second-quarter-financial-results-6912330",
+      "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-first-quarter-fiscal-2026",
+      "https://nvidianews.nvidia.com/news/nvidia-sets-conference-call-for-first-quarter-financial-results-6910262",
+      "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-fourth-quarter-and-fiscal-2025",
+      "https://nvidianews.nvidia.com/news/nvidia-sets-conference-call-for-fourth-quarter-financial-results-6908112",
+      "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2025",
+      "https://nvidianews.nvidia.com/news/nvidia-sets-conference-call-for-third-quarter-financial-results-6905929",
+      "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-second-quarter-fiscal-2025",
+      "https://nvidianews.nvidia.com/news/nvidia-sets-conference-call-for-second-quarter-financial-results-6904071",
+      "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-first-quarter-fiscal-2025",
+      "https://nvidianews.nvidia.com/news/nvidia-sets-conference-call-for-first-quarter-financial-results-6901833",
+      "https://nvidianews.nvidia.com/news/nvidia-reports-financial-results-for-second-quarter-fiscal-2011",
+      "https://nvidianews.nvidia.com/news/nvidia-reports-financial-results-for-third-quarter-fiscal-2011",
+      "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2015",
+      "https://nvidianews.nvidia.com/news/nvidia-sets-conference-call-for-third-quarter-financial-results-2776745",
+      "https://nvidianews.nvidia.com/news/nvidia-financial-results-for-second-quarter-fiscal-2015",
+      "https://nvidianews.nvidia.com/news/nvidia-sets-conference-call-for-second-quarter-financial-results-2775409",
+      "https://nvidianews.nvidia.com/news/nvidia-financial-results-for-first-quarter-fiscal-2015",
+      "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-first-quarter-fiscal-2015",
+      "https://nvidianews.nvidia.com/news/nvidia-sets-conference-call-for-first-quarter-financial-results-2775405",
+      "https://nvidianews.nvidia.com/news/nvidia-reports-financial-results-for-fourth-quarter-and-fiscal-2014",
+      "https://nvidianews.nvidia.com/news/nvidia-sets-conference-call-for-fourth-quarter-financial-results-2775401",
+      "https://nvidianews.nvidia.com/news/nvidia-reports-financial-results-for-third-quarter-fiscal-2014",
+      "https://nvidianews.nvidia.com/news/nvidia-sets-conference-call-for-third-quarter-financial-results-2775395",
+      "https://nvidianews.nvidia.com/news/nvidia-reports-financial-results-for-second-quarter-fiscal-2014",
+      "https://nvidianews.nvidia.com/news/nvidia-reports-financial-results-for-first-quarter-fiscal-2014",
+      "https://nvidianews.nvidia.com/news/nvidia-sets-conference-call-for-first-quarter-financial-results-2775391",
+      "https://nvidianews.nvidia.com/news/nvidia-reports-financial-results-for-annual-and-fourth-quarter-fiscal-2013",
+      "https://nvidianews.nvidia.com/news/nvidia-sets-conference-call-for-fourth-quarter-financial-results-2775390",
+      "https://nvidianews.nvidia.com/news/nvidia-reports-financial-results-for-third-quarter-fiscal-year-2013",
+      "https://nvidianews.nvidia.com/news/nvidia-sets-conference-call-for-third-quarter-financial-results-2775388",
+      "https://nvidianews.nvidia.com/news/nvidia-reports-financial-results-for-second-quarter-fiscal-year-2013",
+      "https://nvidianews.nvidia.com/news/nvidia-sets-conference-call-for-second-quarter-financial-results-2775385",
+      "https://nvidianews.nvidia.com/news/nvidia-reports-financial-results-for-first-quarter-fiscal-year-2013",
+      "https://nvidianews.nvidia.com/news/nvidia-sets-conference-call-for-first-quarter-financial-results-2775383",
+      "https://nvidianews.nvidia.com/news/nvidia-reports-financial-results-for-annual-and-fourth-quarter-fiscal-2012",
+      "https://nvidianews.nvidia.com/news/nvidia-sets-conference-call-for-fourth-quarter-financial-results-2775381",
+      "https://nvidianews.nvidia.com/news/nvidia-sets-conference-call-for-fourth-quarter-financial-results",
+      "https://nvidianews.nvidia.com/news/nvidia-reports-financial-results-for-fourth-quarter-and-fiscal-year-2011",
+      "https://nvidianews.nvidia.com/news/correction-nvidia-reports-financial-results-for-fourth-quarter-and-fiscal-year-2011",
+      "https://nvidianews.nvidia.com/news/nvidia-sets-conference-call-for-first-quarter-financial-results-2775346",
+      "https://nvidianews.nvidia.com/news/nvidia-reports-financial-results-for-first-quarter-fiscal-year-2012",
+      "https://nvidianews.nvidia.com/news/nvidia-sets-conference-call-for-second-quarter-financial-results",
+      "https://nvidianews.nvidia.com/news/nvidia-reports-financial-results-for-second-quarter-fiscal-year-2012",
+      "https://nvidianews.nvidia.com/news/nvidia-sets-conference-call-for-third-quarter-financial-results",
+      "https://nvidianews.nvidia.com/news/nvidia-reports-financial-results-for-third-quarter-fiscal-year-2012",
+      "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-fourth-quarter-and-fiscal-2024",
+      "https://nvidianews.nvidia.com/news/nvidia-sets-conference-call-for-fourth-quarter-financial-results-6899475",
+      "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2024",
+      "https://nvidianews.nvidia.com/news/nvidia-sets-conference-call-for-third-quarter-financial-results-6896799",
+      "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-second-quarter-fiscal-2024",
+      "https://nvidianews.nvidia.com/news/nvidia-sets-conference-call-for-second-quarter-financial-results-6894429",
+      "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-first-quarter-fiscal-2024",
+      "https://nvidianews.nvidia.com/news/nvidia-sets-conference-call-for-first-quarter-financial-results-6891941",
+      "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-fourth-quarter-and-fiscal-2023",
+      "https://nvidianews.nvidia.com/news/nvidia-sets-conference-call-for-fourth-quarter-financial-results-6887816",
+      "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2023",
+      "https://nvidianews.nvidia.com/news/nvidia-sets-conference-call-for-third-quarter-financial-results-6882432",
+      "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-second-quarter-fiscal-2023",
+      "https://nvidianews.nvidia.com/news/nvidia-announces-preliminary-financial-resultsfor-second-quarter-fiscal-2023",
+      "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-first-quarter-fiscal-2023",
+      "https://nvidianews.nvidia.com/news/nvidia-sets-conference-call-for-first-quarter-financial-results-6871430",
+      "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2020",
+      "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-fourth-quarter-and-fiscal-2022",
+      "https://nvidianews.nvidia.com/news/nvidia-sets-conference-call-for-fourth-quarter-financial-results-6863587",
+      "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2022",
+      "https://nvidianews.nvidia.com/news/nvidia-sets-conference-call-for-third-quarter-financial-results-6855118",
+      "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-second-quarter-fiscal-2022",
+      "https://nvidianews.nvidia.com/news/nvidia-sets-conference-call-for-second-quarter-financial-results-6847669",
+      "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-first-quarter-fiscal-2022",
+      "https://nvidianews.nvidia.com/news/nvidia-sets-conference-call-for-first-quarter-financial-results-6840951",
+      "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-fourth-quarter-and-fiscal-2021",
+      "https://nvidianews.nvidia.com/news/nvidia-sets-conference-call-for-fourth-quarter-financial-results-6832142",
+      "https://nvidianews.nvidia.com/news/mellanox-delivers-record-first-quarter-2020-financial-results",
+      "https://nvidianews.nvidia.com/news/mellanox-delivers-record-fourth-quarter-and-annual-2019-financial-results",
+      "https://nvidianews.nvidia.com/news/mellanox-to-report-fourth-quarter-2018-financial-results-on-january-30-2019",
+      "https://nvidianews.nvidia.com/news/mellanox-to-report-first-quarter-2019-financial-results-on-april-16-2019",
+      "https://nvidianews.nvidia.com/news/mellanox-to-report-fourth-quarter-2019-financial-results-on-january-29-2020",
+      "https://nvidianews.nvidia.com/news/mellanox-to-report-first-quarter-2020-financial-results",
+      "https://nvidianews.nvidia.com/news/mellanox-to-report-second-quarter-2019-financial-results-on-july-24-2019",
+      "https://nvidianews.nvidia.com/news/mellanox-to-report-third-quarter-2019-financial-results-on-october-30-2019",
+      "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2021",
+      "https://nvidianews.nvidia.com/news/nvidia-sets-conference-call-for-third-quarter-financial-results-6819118",
+      "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-second-quarter-fiscal-2021",
+      "https://nvidianews.nvidia.com/news/nvidia-sets-conference-call-for-second-quarter-financial-results-6809190",
+      "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-first-quarter-fiscal-2021",
+      "https://nvidianews.nvidia.com/news/nvidia-sets-conference-call-for-first-quarter-financial-results-6799866",
+      "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-fourth-quarter-and-fiscal-2020"
+    ]
+  },
+  {
+    "company": "AMD",
+    "checks": [
+      {
+        "url": "https://www.amd.com/sitemap.xml",
+        "status": 404,
+        "locs": 0
+      },
+      {
+        "url": "https://newsroom.amd.com/sitemap.xml",
+        "status": 200,
+        "locs": 203
+      }
+    ],
+    "hits": [
+      "https://newsroom.amd.com/news/amd-reports-third-quarter-2026-earnings/",
+      "https://newsroom.amd.com/news/earnings-date-3q-2026/",
+      "https://newsroom.amd.com/news/amd-2q-2026-earnings/",
+      "https://newsroom.amd.com/news/amd-to-report-fiscal-second-quarter-2026-financial-results/",
+      "https://newsroom.amd.com/news/amd-reports-first-quarter-2025-financial-results/",
+      "https://newsroom.amd.com/news/amd-reports-third-quarter-2025-financial-results/",
+      "https://newsroom.amd.com/news/amd-reports-first-quarter-2026-financial-results/",
+      "https://newsroom.amd.com/news/amd-reports-second-quarter-2025-financial-results/"
+    ]
+  },
+  {
+    "company": "博通",
+    "checks": [
+      {
+        "url": "https://www.broadcom.com/sitemap.xml",
+        "status": 200,
+        "locs": 8
+      }
+    ],
+    "hits": []
+  },
+  {
+    "company": "Marvell",
+    "checks": [
+      {
+        "url": "https://www.marvell.com/sitemap.xml",
+        "status": 404,
+        "locs": 0
+      }
+    ],
+    "hits": []
+  },
+  {
+    "company": "美光",
+    "checks": [
+      {
+        "url": "https://www.micron.com/sitemap.xml",
+        "status": 200,
+        "locs": 6851
+      }
+    ],
+    "hits": []
+  },
+  {
+    "company": "SK海力士",
+    "checks": [
+      {
+        "url": "https://www.skhynix.com/sitemap.xml",
+        "status": 200,
+        "locs": 6
+      },
+      {
+        "url": "https://news.skhynix.com/sitemap.xml",
+        "status": 200,
+        "locs": 4
+      },
+      {
+        "url": "https://news.skhynix.com/en/sitemap-misc.xml",
+        "status": 200,
+        "locs": 2
+      },
+      {
+        "url": "https://news.skhynix.com/en/post-sitemap.xml",
+        "status": 200,
+        "locs": 1000
+      }
+    ],
+    "hits": [
+      "https://news.skhynix.com/en/hyundai-electronics-revealed-financial-report-for-the-1st-half-of-this-year/",
+      "https://news.skhynix.com/en/q3-2019-earnings-conference-call-invitation/",
+      "https://news.skhynix.com/en/q4-2019-earnings-conference-call-invitation/",
+      "https://news.skhynix.com/en/q1-2020-earnings-conference-call-invitation/",
+      "https://news.skhynix.com/en/q2-2020-earnings-conference-call-invitation/",
+      "https://news.skhynix.com/en/q4-2020-earnings-conference-call-invitation/",
+      "https://news.skhynix.com/en/q1-2021-earnings-conference-call-invitation/",
+      "https://news.skhynix.com/en/q2-2021-earnings-conference-call-invitation/",
+      "https://news.skhynix.com/en/q3-2021-earnings-conference-call-invitation/",
+      "https://news.skhynix.com/en/q4-2021-earnings-conference-call-invitation/",
+      "https://news.skhynix.com/en/q1-2022-earnings-conference-call-invitation/",
+      "https://news.skhynix.com/en/q2-2022-earnings-conference-call-invitation/",
+      "https://news.skhynix.com/en/q3-2022-earnings-conference-call-invitation/",
+      "https://news.skhynix.com/en/q4-2022-earnings-conference-call-invitation/",
+      "https://news.skhynix.com/en/sk-hynix-reports-2022-and-fourth-quarter-financial-results/",
+      "https://news.skhynix.com/en/q1-2023-earnings-conference-call-invitation/",
+      "https://news.skhynix.com/en/2023-first-quarter-financial-results/",
+      "https://news.skhynix.com/en/q2-2023-earnings-conference-call-invitation/",
+      "https://news.skhynix.com/en/sk-hynix-reports-second-quarter-2023-financial-results/",
+      "https://news.skhynix.com/en/q3-2023-earnings-conference-call-invitation/",
+      "https://news.skhynix.com/en/sk-hynix-reports-third-quarter-2023-financial-results/",
+      "https://news.skhynix.com/en/q4-2023-earnings-conference-call-invitation/",
+      "https://news.skhynix.com/en/sk-hynix-reports-fourth-quarter-2023-financial-results/",
+      "https://news.skhynix.com/en/q1-2024-earnings-conference-call-invitation/",
+      "https://news.skhynix.com/en/sk-hynix-announces-1q24-financial-results/",
+      "https://news.skhynix.com/en/q2-2024-earnings-conference-call-invitation/",
+      "https://news.skhynix.com/en/sk-hynix-announces-2q24-financial-results/",
+      "https://news.skhynix.com/en/q3-2024-earnings-conference-call-invitation/",
+      "https://news.skhynix.com/en/sk-hynix-announces-3q24-financial-results/"
+    ]
+  },
+  {
+    "company": "SanDisk",
+    "checks": [
+      {
+        "url": "https://www.sandisk.com/sitemap.xml",
+        "status": 200,
+        "locs": 225
+      }
+    ],
+    "hits": [
+      "https://www.sandisk.com/company/newsroom/press-releases/2025/2025-05-07-sandisk-reports-fiscal-third-quarter-2025-financial-results",
+      "https://www.sandisk.com/company/newsroom/press-releases/2025/2025-07-16-sandisk-to-announce-fourth-quarter-and-fiscal-year-2025-financial-results",
+      "https://www.sandisk.com/company/newsroom/press-releases/2025/2025-08-14-sandisk-reports-fiscal-fourth-quarter-2025-financial-results",
+      "https://www.sandisk.com/company/newsroom/press-releases/2025/2025-11-6-sandisk-reports-fiscal-first-quarter-2026-financial-results",
+      "https://www.sandisk.com/company/newsroom/press-releases/2026/2026-01-29-sandisk-reports-fiscal-second-quarter-2026-financial-results",
+      "https://www.sandisk.com/company/newsroom/press-releases/2026/2026-04-30-sandisk-reports-fiscal-third-quarter-2026-financial-results",
+      "https://www.sandisk.com/company/newsroom/press-releases/2026/2026-08-05-sandisk-reports-fiscal-fourth-quarter-2026-financial-results",
+      "https://www.sandisk.com/company/newsroom/press-releases/2026/2026-10-29-sandisk-reports-fiscal-first-quarter-2027-financial-results"
+    ]
+  },
+  {
+    "company": "三星电子",
+    "checks": [
+      {
+        "url": "https://www.samsung.com/sitemap.xml",
+        "status": 200,
+        "locs": 93
+      },
+      {
+        "url": "https://news.samsung.com/sitemap.xml",
+        "status": 404,
+        "locs": 0
+      }
+    ],
+    "hits": []
+  },
+  {
+    "company": "铠侠",
+    "checks": [
+      {
+        "url": "https://www.kioxia.com/sitemap.xml",
+        "status": 200,
+        "locs": 2
+      }
+    ],
+    "hits": []
+  },
+  {
+    "company": "南亚科",
+    "checks": [
+      {
+        "url": "https://www.nanya.com/sitemap.xml",
+        "status": 200,
+        "locs": 0
+      }
+    ],
+    "hits": []
+  },
+  {
+    "company": "西部数据",
+    "checks": [
+      {
+        "url": "https://www.westerndigital.com/sitemap.xml",
+        "status": 200,
+        "locs": 515
+      }
+    ],
+    "hits": [
+      "https://www.westerndigital.com/company/newsroom/press-releases/2018/2018-01-10-western-digital-sets-january-25-for-q2-fiscal-2018-financial-results",
+      "https://www.westerndigital.com/company/newsroom/press-releases/2018/2018-01-25-western-digital-announces-financial-results-for-second-fiscal-quarter-2018",
+      "https://www.westerndigital.com/company/newsroom/press-releases/2018/2018-04-09-western-digital-sets-april-26-for-q3-fiscal-2018-financial-results-conference-call",
+      "https://www.westerndigital.com/company/newsroom/press-releases/2018/2018-04-26-western-digital-announces-financial-results-for-third-fiscal-quarter-2018",
+      "https://www.westerndigital.com/company/newsroom/press-releases/2018/2018-07-09-western-digital-sets-july-26-for-q4-fiscal-2018-financial-results-conference-call-webcast",
+      "https://www.westerndigital.com/company/newsroom/press-releases/2018/2018-07-26-western-digital-announces-financial-results-for-fourth-quarter-and-fiscal-year-2018",
+      "https://www.westerndigital.com/company/newsroom/press-releases/2018/2018-09-27-western-digital-sets-october-25-for-q1-fiscal-2019-financial-results-conference-call",
+      "https://www.westerndigital.com/company/newsroom/press-releases/2018/2018-10-25-western-digital-announces-financial-results-for-first-quarter-fiscal-year-2019",
+      "https://www.westerndigital.com/company/newsroom/press-releases/2019/2019-01-07-western-digital-sets-january-24-for-q2-fiscal-2019-financial-results-conference-call",
+      "https://www.westerndigital.com/company/newsroom/press-releases/2019/2019-01-24-western-digital-announces-financial-results-for-second-quarter-fiscal-year-2019",
+      "https://www.westerndigital.com/company/newsroom/press-releases/2019/2019-04-03-western-digital-to-announce-third-quarter-financial-results-on-april-29-2019",
+      "https://www.westerndigital.com/company/newsroom/press-releases/2019/2019-04-29-western-digital-announces-financial-results-for-third-quarter-fiscal-year-2019",
+      "https://www.westerndigital.com/company/newsroom/press-releases/2019/2019-07-10-western-digital-to-announce-fourth-quarter-financial-results",
+      "https://www.westerndigital.com/company/newsroom/press-releases/2019/2019-07-31-western-digital-announces-financial-results-for-fourth-quarter-and-fiscal-year-2019",
+      "https://www.westerndigital.com/company/newsroom/press-releases/2019/2019-10-15-western-digital-to-announce-first-quarter-financial-results",
+      "https://www.westerndigital.com/company/newsroom/press-releases/2019/2019-10-30-western-digital-announces-financial-results-for-first-quarter-fiscal-year-2020",
+      "https://www.westerndigital.com/company/newsroom/press-releases/2020/2020-01-09-western-digital-to-announce-second-quarter-financial-results",
+      "https://www.westerndigital.com/company/newsroom/press-releases/2020/2020-01-30-western-digital-announces-financial-results-for-second-quarter-fiscal-year-2020",
+      "https://www.westerndigital.com/company/newsroom/press-releases/2020/2020-04-15-western-digital-to-announce-third-quarter-financial-results",
+      "https://www.westerndigital.com/company/newsroom/press-releases/2020/2020-04-30-western-digital-reports-fiscal-third-quarter-2020-financial-results",
+      "https://www.westerndigital.com/company/newsroom/press-releases/2020/2020-07-13-western-digital-to-announce-fourth-quarter-and-fiscal-year-2020-financial-results",
+      "https://www.westerndigital.com/company/newsroom/press-releases/2020/2020-08-05-western-digital-reports-fourth-quarter-and-fiscal-year-2020-financial-results",
+      "https://www.westerndigital.com/company/newsroom/press-releases/2020/2020-10-14-western-digital-to-announce-first-quarter-fiscal-2021-financial-results",
+      "https://www.westerndigital.com/company/newsroom/press-releases/2020/2020-10-28-western-digital-reports-fiscal-first-quarter-2021-financial-results",
+      "https://www.westerndigital.com/company/newsroom/press-releases/2021/2021-01-11-western-digital-to-announce-second-quarter-fiscal-2021-financial-results",
+      "https://www.westerndigital.com/company/newsroom/press-releases/2021/2021-01-28-western-digital-reports-fiscal-second-quarter-2021-financial-results",
+      "https://www.westerndigital.com/company/newsroom/press-releases/2021/2021-04-12-western-digital-to-announce-third-quarter-fiscal-2021-financial-results",
+      "https://www.westerndigital.com/company/newsroom/press-releases/2021/2021-04-29-western-digital-reports-fiscal-third-quarter-2021-financial-results",
+      "https://www.westerndigital.com/company/newsroom/press-releases/2021/2021-07-13-western-digital-to-announce-fourth-quarter-and-fiscal-year-2021-financial-results",
+      "https://www.westerndigital.com/company/newsroom/press-releases/2021/2021-08-04-western-digital-reports-fourth-quarter-and-fiscal-year-2021-financial-results",
+      "https://www.westerndigital.com/company/newsroom/press-releases/2021/2021-10-08-western-digital-to-announce-first-quarter-fiscal-2022-financial-results",
+      "https://www.westerndigital.com/company/newsroom/press-releases/2021/2021-10-28-western-digital-reports-fiscal-first-quarter-2022-financial-results",
+      "https://www.westerndigital.com/company/newsroom/press-releases/2022/2022-01-10-western-digital-to-announce-second-quarter-fiscal-2022-financial-results",
+      "https://www.westerndigital.com/company/newsroom/press-releases/2022/2022-01-27-western-digital-reports-fiscal-second-quarter-2022-financial-results",
+      "https://www.westerndigital.com/company/newsroom/press-releases/2022/2022-04-08-western-digital-to-announce-third-quarter-fiscal-2022-financial-results",
+      "https://www.westerndigital.com/company/newsroom/press-releases/2022/2022-04-28-western-digital-reports-fiscal-third-quarter-2022-financial-results",
+      "https://www.westerndigital.com/company/newsroom/press-releases/2022/2022-07-12-western-digital-to-announce-fourth-quarter-and-fiscal-year-2022-financial-results",
+      "https://www.westerndigital.com/company/newsroom/press-releases/2022/2022-08-05-western-digital-reports-fiscal-fourth-quarter-and-fiscal-year-2022-financial-results",
+      "https://www.westerndigital.com/company/newsroom/press-releases/2022/2022-10-27-western-digital-reports-fiscal-first-quarter-2023-financial-results",
+      "https://www.westerndigital.com/company/newsroom/press-releases/2022/2022-10-27-western-digital-to-announce-first-quarter-fiscal-year-2023-financial-results",
+      "https://www.westerndigital.com/company/newsroom/press-releases/2023/2023-01-13-western-digital-to-announce-second-quarter-fiscal-year-2023-financial-results",
+      "https://www.westerndigital.com/company/newsroom/press-releases/2023/2023-01-31-western-digital-reports-fiscal-second-quarter-2023-financial-results",
+      "https://www.westerndigital.com/company/newsroom/press-releases/2023/2023-05-08-western-digital-reports-fiscal-third-quarter-2023-financial-results",
+      "https://www.westerndigital.com/company/newsroom/press-releases/2023/2023-07-21-western-digital-to-announce-fourth-quarter-and-fiscal-year-2023-financial-results",
+      "https://www.westerndigital.com/company/newsroom/press-releases/2023/2023-07-31-western-digital-reports-fiscal-fourth-quarter-and-fiscal-year-2023-financial-results",
+      "https://www.westerndigital.com/company/newsroom/press-releases/2023/2023-10-19-western-digital-to-announce-first-quarter-fiscal-2024-financial-results",
+      "https://www.westerndigital.com/company/newsroom/press-releases/2023/2023-10-30-western-digital-reports-fiscal-first-quarter-2024-financial-results",
+      "https://www.westerndigital.com/company/newsroom/press-releases/2024/2024-01-12-western-digital-to-announce-second-quarter-fiscal-2024-financial-results",
+      "https://www.westerndigital.com/company/newsroom/press-releases/2024/2024-01-25-western-digital-reports-fiscal-second-quarter-2024-financial-results",
+      "https://www.westerndigital.com/company/newsroom/press-releases/2024/2024-04-08-western-digital-to-announce-third-quarter-fiscal-2024-financial-results",
+      "https://www.westerndigital.com/company/newsroom/press-releases/2024/2024-04-25-western-digital-reports-fiscal-third-quarter-2024-financial-results",
+      "https://www.westerndigital.com/company/newsroom/press-releases/2024/2024-07-31-western-digital-reports-fiscal-fourth-quarter-and-fiscal-year-2024-financial-results",
+      "https://www.westerndigital.com/company/newsroom/press-releases/2024/2024-10-10-western-digital-to-announce-first-quarter-fiscal-year-2025-financial-results",
+      "https://www.westerndigital.com/company/newsroom/press-releases/2024/2024-10-24-western-digital-reports-first-quarter-fiscal-2025-financial-results",
+      "https://www.westerndigital.com/company/newsroom/press-releases/2025/2025-01-29-western-digital-reports-fiscal-second-quarter-2025-financial-results",
+      "https://www.westerndigital.com/company/newsroom/press-releases/2025/2025-04-14-western-digital-to-announce-third-quarter-fiscal-year-2025-financial-results",
+      "https://www.westerndigital.com/company/newsroom/press-releases/2025/2025-04-30-western-digital-reports-fiscal-third-quarter-2025-financial-results",
+      "https://www.westerndigital.com/company/newsroom/press-releases/2025/2025-07-14-western-digital-to-announce-fourth-quarter-and-fiscal-year-2025-financial-results",
+      "https://www.westerndigital.com/company/newsroom/press-releases/2025/2025-07-30-western-digital-reports-fiscal-fourth-quarter-and-fiscal-year-2025-financial-results",
+      "https://www.westerndigital.com/company/newsroom/press-releases/2025/2025-10-14-western-digital-to-announce-first-quarter-fiscal-year-2026-financial-results",
+      "https://www.westerndigital.com/company/newsroom/press-releases/2025/2025-10-30-western-digital-reports-fiscal-first-quarter-2026-financial-results",
+      "https://www.westerndigital.com/company/newsroom/press-releases/2026/2026-01-12-western-digital-to-announce-second-quarter-fiscal-year-2026-financial-results",
+      "https://www.westerndigital.com/company/newsroom/press-releases/2026/2026-01-29-western-digital-reports-fiscal-second-quarter-2026-financial-results",
+      "https://www.westerndigital.com/company/newsroom/press-releases/2026/2026-04-13-Q3FY26-earnings-date-announcement",
+      "https://www.westerndigital.com/company/newsroom/press-releases/2026/2026-04-30-wd-reports-fiscal-third-quarter-2026-financial-results",
+      "https://www.westerndigital.com/company/newsroom/press-releases/2026/2026-07-13-wd-to-announce-fourth-quarter-and-fiscal-year-2026-financial-results",
+      "https://www.westerndigital.com/company/newsroom/press-releases/2026/2026-08-05-wd-reports-fiscal-fourth-quarter-and-fiscal-year-2026-financial-results",
+      "https://www.westerndigital.com/company/newsroom/press-releases/2026/2026-10-08-wd-to-announce-first-quarter-fiscal-year-2027-financial-results",
+      "https://www.westerndigital.com/company/newsroom/press-releases/2026/2026-10-22-wd-reports-fiscal-first-quarter-2027-financial-results"
+    ]
+  },
+  {
+    "company": "希捷",
+    "checks": [
+      {
+        "url": "https://www.seagate.com/sitemap.xml",
+        "status": 200,
+        "locs": 5461
+      }
+    ],
+    "hits": [
+      "https://www.seagate.com/news/news-archive/seagate-reports-fiscal-second-quarter-2022-financial-results-pr-master/",
+      "https://www.seagate.com/news/news-archive/seagate-technology-to-report-fiscal-second-quarter-2022-financial-results-on-january-26-2022-pr-master/",
+      "https://www.seagate.com/news/news-archive/seagate-reports-fiscal-first-quarter-2022-financial-results-pr-master/",
+      "https://www.seagate.com/news/news-archive/seagate-reports-fourth-quarter-and-fiscal-year-2021-financial-results/",
+      "https://www.seagate.com/news/news-archive/seagate-technology-to-report-fourth-quarter-and-fiscal-year-2021-financial-results-on-july-21-2021-master-pr/",
+      "https://www.seagate.com/news/news-archive/seagate-technology-reports-fiscal-third-quarter-2021-financial-results-pr/",
+      "https://www.seagate.com/news/news-archive/seagate-technology-to-report-fiscal-third-quarter-2021-financial-results-on-april-22-2021/",
+      "https://www.seagate.com/news/news-archive/seagate-technology-reports-fiscal-second-quarter-2021-financial-results-pr/",
+      "https://www.seagate.com/news/news-archive/seagate-technology-to-report-fiscal-second-quarter-2021-financial-results-on-january-21-2021/",
+      "https://www.seagate.com/news/news-archive/seagate-technology-reports-fiscal-first-quarter-2021-financial-results-pr/",
+      "https://www.seagate.com/news/news-archive/seagate-technology-to-report-fiscal-first-quarter-2021-financial-results-on-october-22-2020-pr-master/",
+      "https://www.seagate.com/news/news-archive/seagate-technology-reports-fiscal-fourth-quarter-2020-financial-results-pr/",
+      "https://www.seagate.com/news/news-archive/seagate-technology-to-report-fourth-quarter-and-fiscal-year-2020-financial-results-on-july-28-2020-pr-master/",
+      "https://www.seagate.com/news/news-archive/seagate-technology-reports-fiscal-third-quarter-2020-financial-results-pr/",
+      "https://www.seagate.com/news/news-archive/seagate-technology-to-report-fiscal-third-quarter-2020-financial-results-on-april-22-pr/",
+      "https://www.seagate.com/news/news-archive/seagate-technology-reports-fiscal-second-quarter-2020-financial-results-pr/",
+      "https://www.seagate.com/news/news-archive/seagate-technology-to-report-fiscal-second-quarter-2020-financial-results-on-february-4-2020/",
+      "https://www.seagate.com/news/news-archive/seagate-technology-reports-fiscal-first-quarter-2020-financial-results-pr/",
+      "https://www.seagate.com/news/news-archive/seagate-technology-to-report-fiscal-first-quarter-2020-financial-results-on-november-2019/",
+      "https://www.seagate.com/news/news-archive/seagate-technology-reports-fiscal-fourth-quarter-2019-financial-results-pr/",
+      "https://www.seagate.com/news/news-archive/seagate-technology-to-report-fourth-quarter-and-fiscal-year-2019-financial-results-pr/",
+      "https://www.seagate.com/news/news-archive/seagate-technology-reports-fiscal-third-quarter-2019-financial-results-pr/",
+      "https://www.seagate.com/news/news-archive/seagate-technology-to-report-fiscal-third-quarter-2019-financial-results-pr/",
+      "https://www.seagate.com/news/news-archive/seagate-technology-reports-fiscal-second-quarter-2019-financial-results-pr/",
+      "https://www.seagate.com/news/news-archive/seagate-technology-to-report-fiscal-second-quarter-2019-financial-results/",
+      "https://www.seagate.com/news/news-archive/seagate-technology-reports-fiscal-first-quarter-2019-financial-results-pr/",
+      "https://www.seagate.com/news/news-archive/seagate-technology-to-report-fiscal-first-quarter-2019-financial-results-pr/",
+      "https://www.seagate.com/news/news-archive/seagate-technology-reports-fiscal-fourth-quarter-and-fiscal-year-2018-financial-results-pr/",
+      "https://www.seagate.com/news/news-archive/seagate-technology-reports-fiscal-third-quarter-2018-financial-results-pr/",
+      "https://www.seagate.com/news/news-archive/seagate-to-report-first-quarter-2018-financial-results-on-oct-23-2017-pr/",
+      "https://www.seagate.com/news/news-archive/seagate-technology-to-report-fiscal-fourth-quarter-and-year-end-2017-financial-results-on-july-25-2017-pr/",
+      "https://www.seagate.com/news/news-archive/fiscal-second-quarter-2017-financial-results-pr-master/",
+      "https://www.seagate.com/news/news-archive/seagate-reports-fourth-quarter-and-fiscal-year-2022-financial-results-pr-master/",
+      "https://www.seagate.com/news/news-archive/seagate-technology-reports-fiscal-third-quarter-2022-financial-results-pr-master/",
+      "https://www.seagate.com/news/news-archive/seagate-technology-to-report-fiscal-first-quarter-2023-financial-results-on-october-26-2022-pr/",
+      "https://www.seagate.com/news/news-archive/seagate-technology-reports-fiscal-first-quarter-2023-financial-results-pr/",
+      "https://www.seagate.com/news/news-archive/seagate-technology-to-report-first-quarter-2022-financial-results-p-rmaster/",
+      "https://www.seagate.com/news/news-archive/seagate-technology-to-report-fiscal-second-quarter-2023-financial-results-on-january-25-2023-pr/",
+      "https://www.seagate.com/news/news-archive/seagate-reports-fiscal-second-quarter-2023-financial-results-2023-pr/",
+      "https://www.seagate.com/news/news-archive/seagate-technology-to-report-fiscal-third-quarter-2023-financial-results-on-april-20-2023-pr/",
+      "https://www.seagate.com/news/news-archive/seagate-reports-fiscal-third-quarter-2023-financial-results-pr/",
+      "https://www.seagate.com/news/news-archive/seagate-technology-to-report-fourth-quarter-and-fiscal-year-2023-financial-results-on-july-pr/",
+      "https://www.seagate.com/news/news-archive/seagate-technology-reports-fourth-quarter-and-fiscal-year-2023-financial-results-pr/",
+      "https://www.seagate.com/news/news-archive/seagate-technology-to-report-fiscal-first-quarter-2024-financial-results-on-october/",
+      "https://www.seagate.com/news/news-archive/seagate-technology-reports-fiscal-first-quarter-2024-financial-results-pr/",
+      "https://www.seagate.com/news/news-archive/seagate-technology-to-report-fiscal-second-quarter-2024-financial-results-on-january-24-2024-pr/",
+      "https://www.seagate.com/news/news-archive/seagate-technology-reports-fiscal-second-quarter-2024-financial-results-pr/",
+      "https://www.seagate.com/news/news-archive/seagate-technology-to-report-fiscal-third-quarter-2024-financial-results-on-april-23/",
+      "https://www.seagate.com/news/news-archive/seagate-technology-reports-fiscal-third-quarter-2024-financial-results-pr/",
+      "https://www.seagate.com/news/news-archive/seagate-technology-to-report-fourth-quarter-and-fiscal-year-2024-financial-results-on-july-23-2024-pr/",
+      "https://www.seagate.com/news/news-archive/seagate-technology-reports-fourth-quarter-and-fiscal-year-2024-financial-results-pr/",
+      "https://www.seagate.com/news/news-archive/seagate-technology-to-report-fiscal-first-quarter-2025-financial-results-on-october-22-pr/",
+      "https://www.seagate.com/news/news-archive/seagate-technology-reports-fiscal-first-quarter-2025-financial-results-pr/",
+      "https://www.seagate.com/news/news-archive/seagate-technology-to-report-fiscal-second-quarter-2025-financial-results-on-january-21-2025-pr/",
+      "https://www.seagate.com/news/news-archive/seagate-technology-to-report-fiscal-second-quarter-2025-financial-results-on-january-2025-pr/",
+      "https://www.seagate.com/news/news-archive/seagate-technology-to-report-fiscal-third-quarter-2025-financial-results-on-april-29-2025-pr/",
+      "https://www.seagate.com/news/news-archive/seagate-technology-reports-fiscal-third-quarter-2025-financial-results-pr/",
+      "https://www.seagate.com/news/news-archive/seagate-technology-to-report-fiscal-fourth-quarter-and-fiscal-year-2025-financial-results-on-july-29-2025-pr/",
+      "https://www.seagate.com/news/news-archive/seagate-technology-reports-fiscal-fourth-quarter-and-fiscal-year-2025-financial-results-pr/",
+      "https://www.seagate.com/stories/articles/seagate-technology-to-report-fiscal-second-quarter-2024-financial-results-on-january-24-2024-pr/",
+      "https://www.seagate.com/stories/articles/seagate-technology-reports-fiscal-second-quarter-2024-financial-results-pr/",
+      "https://www.seagate.com/stories/articles/seagate-technology-reports-fiscal-first-quarter-2020-financial-results-pr/",
+      "https://www.seagate.com/stories/articles/seagate-technology-reports-fiscal-second-quarter-2020-financial-results-pr/",
+      "https://www.seagate.com/stories/articles/seagate-technology-reports-fiscal-second-quarter-2019-financial-results-pr/",
+      "https://www.seagate.com/stories/articles/seagate-technology-reports-fiscal-third-quarter-2019-financial-results-pr/",
+      "https://www.seagate.com/stories/articles/seagate-technology-reports-fiscal-third-quarter-2020-financial-results-pr/",
+      "https://www.seagate.com/stories/articles/seagate-technology-reports-fiscal-fourth-quarter-2019-financial-results-pr/",
+      "https://www.seagate.com/stories/articles/seagate-technology-to-report-fourth-quarter-and-fiscal-year-2019-financial-results-pr/",
+      "https://www.seagate.com/stories/articles/seagate-technology-to-report-fiscal-first-quarter-2020-financial-results-on-november-2019/",
+      "https://www.seagate.com/stories/articles/seagate-technology-to-report-fiscal-third-quarter-2019-financial-results-pr/",
+      "https://www.seagate.com/stories/articles/seagate-technology-to-report-fiscal-second-quarter-2020-financial-results-on-february-4-2020/",
+      "https://www.seagate.com/stories/articles/seagate-technology-to-report-fiscal-second-quarter-2019-financial-results/",
+      "https://www.seagate.com/stories/articles/seagate-technology-to-report-fiscal-third-quarter-2020-financial-results-on-april-22-pr/",
+      "https://www.seagate.com/stories/articles/seagate-reports-fiscal-second-quarter-2022-financial-results-pr-master/",
+      "https://www.seagate.com/stories/articles/seagate-technology-reports-fourth-quarter-and-fiscal-year-2023-financial-results-pr/",
+      "https://www.seagate.com/stories/articles/seagate-technology-to-report-fourth-quarter-and-fiscal-year-2023-financial-results-on-july-pr/",
+      "https://www.seagate.com/stories/articles/seagate-technology-to-report-fiscal-fourth-quarter-and-year-end-2017-financial-results-on-july-25-2017-pr/",
+      "https://www.seagate.com/stories/articles/seagate-to-report-first-quarter-2018-financial-results-on-oct-23-2017-pr/",
+      "https://www.seagate.com/stories/articles/seagate-technology-to-report-fiscal-first-quarter-2019-financial-results-pr/",
+      "https://www.seagate.com/stories/articles/seagate-technology-reports-fiscal-third-quarter-2018-financial-results-pr/",
+      "https://www.seagate.com/stories/articles/seagate-technology-reports-fiscal-fourth-quarter-and-fiscal-year-2018-financial-results-pr/",
+      "https://www.seagate.com/stories/articles/seagate-technology-reports-fiscal-first-quarter-2019-financial-results-pr/",
+      "https://www.seagate.com/stories/articles/seagate-technology-to-report-fiscal-third-quarter-2023-financial-results-on-april-20-2023-pr/",
+      "https://www.seagate.com/stories/articles/seagate-technology-reports-fiscal-first-quarter-2023-financial-results-pr/",
+      "https://www.seagate.com/stories/articles/seagate-reports-fiscal-third-quarter-2023-financial-results-pr/",
+      "https://www.seagate.com/stories/articles/seagate-technology-to-report-fiscal-first-quarter-2023-financial-results-on-october-26-2022-pr/",
+      "https://www.seagate.com/stories/articles/seagate-technology-to-report-fiscal-second-quarter-2023-financial-results-on-january-25-2023-pr/",
+      "https://www.seagate.com/stories/articles/fiscal-second-quarter-2017-financial-results-pr-master/",
+      "https://www.seagate.com/stories/articles/seagate-technology-reports-fiscal-third-quarter-2022-financial-results-pr-master/",
+      "https://www.seagate.com/stories/articles/seagate-reports-fiscal-second-quarter-2023-financial-results-2023-pr/",
+      "https://www.seagate.com/stories/articles/seagate-technology-to-report-first-quarter-2022-financial-results-p-rmaster/",
+      "https://www.seagate.com/stories/articles/seagate-reports-fourth-quarter-and-fiscal-year-2022-financial-results-pr-master/",
+      "https://www.seagate.com/stories/articles/seagate-technology-reports-fiscal-third-quarter-2021-financial-results-pr/",
+      "https://www.seagate.com/stories/articles/seagate-technology-to-report-fiscal-third-quarter-2021-financial-results-on-april-22-2021/",
+      "https://www.seagate.com/stories/articles/seagate-reports-fiscal-first-quarter-2022-financial-results-pr-master/",
+      "https://www.seagate.com/stories/articles/seagate-technology-reports-fiscal-first-quarter-2021-financial-results-pr/",
+      "https://www.seagate.com/stories/articles/seagate-technology-to-report-fiscal-second-quarter-2022-financial-results-on-january-26-2022-pr-master/",
+      "https://www.seagate.com/stories/articles/seagate-reports-fourth-quarter-and-fiscal-year-2021-financial-results/",
+      "https://www.seagate.com/stories/articles/seagate-technology-to-report-fiscal-first-quarter-2021-financial-results-on-october-22-2020-pr-master/",
+      "https://www.seagate.com/stories/articles/seagate-technology-to-report-fourth-quarter-and-fiscal-year-2020-financial-results-on-july-28-2020-pr-master/"
+    ]
+  },
+  {
+    "company": "台积电",
+    "checks": [
+      {
+        "url": "https://www.tsmc.com/sitemap.xml",
+        "status": 200,
+        "locs": 212
+      },
+      {
+        "url": "https://pr.tsmc.com/sitemap.xml",
+        "status": 200,
+        "locs": 1418
+      }
+    ],
+    "hits": []
+  },
+  {
+    "company": "英特尔",
+    "checks": [],
+    "hits": []
+  },
+  {
+    "company": "日月光",
+    "checks": [
+      {
+        "url": "https://www.aseglobal.com/sitemap.xml",
+        "status": 200,
+        "locs": 469
+      }
+    ],
+    "hits": []
+  },
+  {
+    "company": "中芯国际",
+    "checks": [
+      {
+        "url": "https://www.smics.com/sitemap.xml",
+        "status": 404,
+        "locs": 0
+      }
+    ],
+    "hits": []
+  },
+  {
+    "company": "华虹",
+    "checks": [],
+    "hits": []
+  },
+  {
+    "company": "ASML",
+    "checks": [
+      {
+        "url": "https://www.asml.com/sitemap.xml",
+        "status": 200,
+        "locs": 331
+      }
+    ],
+    "hits": []
+  }
+]

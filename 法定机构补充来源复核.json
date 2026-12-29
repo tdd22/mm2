@@ -1,0 +1,137 @@
+{
+  "hits": [],
+  "checks": [
+    {
+      "company": "微软",
+      "source": "SEC 8-K earnings exhibits",
+      "filings_checked": 3,
+      "matched_links": 0
+    },
+    {
+      "company": "Meta",
+      "source": "SEC 8-K earnings exhibits",
+      "filings_checked": 3,
+      "matched_links": 0
+    },
+    {
+      "company": "谷歌",
+      "source": "SEC 8-K earnings exhibits",
+      "filings_checked": 3,
+      "matched_links": 0
+    },
+    {
+      "company": "亚马逊",
+      "source": "SEC 8-K earnings exhibits",
+      "filings_checked": 3,
+      "matched_links": 0
+    },
+    {
+      "company": "Anthropic",
+      "source": "SEC 8-K earnings exhibits",
+      "filings_checked": 0,
+      "matched_links": 0
+    },
+    {
+      "company": "SpaceX",
+      "source": "SEC 8-K earnings exhibits",
+      "filings_checked": 2,
+      "matched_links": 0
+    },
+    {
+      "company": "英伟达",
+      "source": "SEC 8-K earnings exhibits",
+      "filings_checked": 3,
+      "matched_links": 0
+    },
+    {
+      "company": "AMD",
+      "source": "SEC 8-K earnings exhibits",
+      "filings_checked": 3,
+      "matched_links": 0
+    },
+    {
+      "company": "博通",
+      "source": "SEC 8-K earnings exhibits",
+      "filings_checked": 3,
+      "matched_links": 0
+    },
+    {
+      "company": "Marvell",
+      "source": "SEC 8-K earnings exhibits",
+      "filings_checked": 3,
+      "matched_links": 0
+    },
+    {
+      "company": "美光",
+      "source": "SEC 8-K earnings exhibits",
+      "filings_checked": 3,
+      "matched_links": 0
+    },
+    {
+      "company": "SanDisk",
+      "source": "SEC 8-K earnings exhibits",
+      "filings_checked": 3,
+      "matched_links": 0
+    },
+    {
+      "company": "西部数据",
+      "source": "SEC 8-K earnings exhibits",
+      "filings_checked": 3,
+      "matched_links": 0
+    },
+    {
+      "company": "希捷",
+      "source": "SEC 8-K earnings exhibits",
+      "filings_checked": 3,
+      "matched_links": 0
+    },
+    {
+      "company": "台积电",
+      "source": "SEC 8-K earnings exhibits",
+      "filings_checked": 0,
+      "matched_links": 0
+    },
+    {
+      "company": "英特尔",
+      "source": "SEC 8-K earnings exhibits",
+      "filings_checked": 3,
+      "matched_links": 0
+    },
+    {
+      "company": "日月光",
+      "source": "SEC 8-K earnings exhibits",
+      "filings_checked": 0,
+      "matched_links": 0
+    },
+    {
+      "company": "ASML",
+      "source": "SEC 8-K earnings exhibits",
+      "filings_checked": 0,
+      "matched_links": 0
+    },
+    {
+      "company": "MiniMax",
+      "source": "HKEXnews 2026 announcements",
+      "records_checked": 49,
+      "matched_links": 0
+    },
+    {
+      "company": "智谱 Z.ai",
+      "source": "HKEXnews 2026 announcements",
+      "records_checked": 60,
+      "matched_links": 0
+    },
+    {
+      "company": "中芯国际",
+      "source": "HKEXnews 2026 announcements",
+      "records_checked": 95,
+      "matched_links": 0
+    },
+    {
+      "company": "华虹",
+      "source": "HKEXnews 2026 announcements",
+      "records_checked": 300,
+      "matched_links": 0
+    }
+  ]
+}

@@ -1,0 +1,364 @@
+[
+  {
+    "company": "微软",
+    "items": [],
+    "issues": []
+  },
+  {
+    "company": "Meta",
+    "items": [],
+    "issues": []
+  },
+  {
+    "company": "谷歌",
+    "items": [],
+    "issues": []
+  },
+  {
+    "company": "亚马逊",
+    "items": [
+      {
+        "type": "①",
+        "title": "Amazon.com announces fourth quarter results",
+        "url": "https://www.aboutamazon.com/news/company-news/amazon-earnings-q4-2025-report",
+        "source": "OFFICIAL_SITE",
+        "published": "2026-01-22",
+        "period": "Amazon.com announces fourth quarter results"
+      },
+      {
+        "type": "①",
+        "title": "Amazon.com announces third quarter results",
+        "url": "https://www.aboutamazon.com/news/company-news/amazon-earnings-q3-2026-report",
+        "source": "OFFICIAL_SITE",
+        "published": "2026-10-29",
+        "period": "Amazon.com announces third quarter results"
+      },
+      {
+        "type": "①",
+        "title": "Amazon.com announces third quarter results",
+        "url": "https://www.aboutamazon.com/news/company-news/amazon-earnings-q3-2025-report",
+        "source": "OFFICIAL_SITE",
+        "published": "2025-10-16",
+        "period": "Amazon.com announces third quarter results"
+      }
+    ],
+    "issues": []
+  },
+  {
+    "company": "Anthropic",
+    "items": [],
+    "issues": []
+  },
+  {
+    "company": "SpaceX",
+    "items": [],
+    "issues": []
+  },
+  {
+    "company": "MiniMax",
+    "items": [],
+    "issues": []
+  },
+  {
+    "company": "智谱 Z.ai",
+    "items": [],
+    "issues": []
+  },
+  {
+    "company": "英伟达",
+    "items": [
+      {
+        "type": "①",
+        "title": "Download Press Release",
+        "url": "https://nvidianews.nvidia.com/_gallery/download_pdf/62f10974ed6ae50f366cd038/",
+        "source": "OFFICIAL_SITE",
+        "published": "2026-12-01",
+        "period": "NVIDIA Announces Preliminary Financial Results for Second Quarter Fiscal 2023"
+      },
+      {
+        "type": "①",
+        "title": "Download Press Release",
+        "url": "https://nvidianews.nvidia.com/_gallery/download_pdf/6afcc55b3d633299c104d103/",
+        "source": "OFFICIAL_SITE",
+        "published": "2026-12-01",
+        "period": "NVIDIA Announces Financial Results for Third Quarter Fiscal 2027"
+      },
+      {
+        "type": "①",
+        "title": "Download Press Release",
+        "url": "https://nvidianews.nvidia.com/_gallery/download_pdf/691e34d93d633290a88deeef/",
+        "source": "OFFICIAL_SITE",
+        "published": "2026-12-01",
+        "period": "NVIDIA Announces Financial Results for Third Quarter Fiscal 2026"
+      },
+      {
+        "type": "①",
+        "title": "Download Press Release",
+        "url": "https://nvidianews.nvidia.com/_gallery/download_pdf/673e52d63d6332ce4bb72f56/",
+        "source": "OFFICIAL_SITE",
+        "published": "2026-12-01",
+        "period": "NVIDIA Announces Financial Results for Third Quarter Fiscal 2025"
+      }
+    ],
+    "issues": []
+  },
+  {
+    "company": "AMD",
+    "items": [
+      {
+        "type": "①",
+        "title": "AMD Reports Third Quarter 2026 Financial Results",
+        "url": "https://newsroom.amd.com/news/amd-reports-third-quarter-2026-earnings/",
+        "source": "OFFICIAL_SITE",
+        "published": "2026-11-03",
+        "period": "AMD Reports Third Quarter 2026 Financial Results"
+      },
+      {
+        "type": "③",
+        "title": "AMD Q3 2026 Prepared Remarks PDF · 172 KB ↓ Download",
+        "url": "https://newsroom.amd.com/documents/2026/11/84f4476b-f064-4f0f-957c-fe484853e178.pdf?download=1",
+        "source": "OFFICIAL_SITE",
+        "published": "2026-11-03",
+        "period": "AMD Reports Third Quarter 2026 Financial Results"
+      },
+      {
+        "type": "①",
+        "title": "AMD Reports Third-Quarter 2025 Financial Results",
+        "url": "https://newsroom.amd.com/news/amd-reports-third-quarter-2025-financial-results/",
+        "source": "OFFICIAL_SITE",
+        "published": "2025-11-04",
+        "period": "AMD Reports Third-Quarter 2025 Financial Results"
+      },
+      {
+        "type": "①",
+        "title": "AMD Reports Second Quarter 2025 Financial Results",
+        "url": "https://newsroom.amd.com/news/amd-reports-second-quarter-2025-financial-results/",
+        "source": "OFFICIAL_SITE",
+        "published": "2025-08-05",
+        "period": "AMD Reports Second Quarter 2025 Financial Results"
+      },
+      {
+        "type": "①",
+        "title": "AMD Reports First-Quarter 2026 Financial Results",
+        "url": "https://newsroom.amd.com/news/amd-reports-first-quarter-2026-financial-results/",
+        "source": "OFFICIAL_SITE",
+        "published": "2026-05-05",
+        "period": "AMD Reports First-Quarter 2026 Financial Results"
+      }
+    ],
+    "issues": []
+  },
+  {
+    "company": "博通",
+    "items": [],
+    "issues": []
+  },
+  {
+    "company": "Marvell",
+    "items": [],
+    "issues": []
+  },
+  {
+    "company": "美光",
+    "items": [],
+    "issues": []
+  },
+  {
+    "company": "SK海力士",
+    "items": [
+      {
+        "type": "①",
+        "title": "Official earnings release",
+        "url": "https://news.skhynix.com/en/sk-hynix-reports-third-quarter-2023-financial-results/",
+        "source": "OFFICIAL_SITE",
+        "published": "2023-10-25",
+        "period": "unparsed"
+      },
+      {
+        "type": "①",
+        "title": "Official earnings release",
+        "url": "https://news.skhynix.com/en/sk-hynix-reports-fourth-quarter-2023-financial-results/",
+        "source": "OFFICIAL_SITE",
+        "published": "2024-01-24",
+        "period": "unparsed"
+      },
+      {
+        "type": "①",
+        "title": "Official earnings release",
+        "url": "https://news.skhynix.com/en/sk-hynix-reports-third-quarter-2023-financial-results/#main-content",
+        "source": "OFFICIAL_SITE",
+        "published": "2023-10-25",
+        "period": "unparsed"
+      }
+    ],
+    "issues": []
+  },
+  {
+    "company": "SanDisk",
+    "items": [
+      {
+        "type": "①",
+        "title": "Sandisk Reports Fiscal First Quarter 2027 Financial Results",
+        "url": "https://www.sandisk.com/company/newsroom/press-releases/2026/2026-10-29-sandisk-reports-fiscal-first-quarter-2027-financial-results",
+        "source": "OFFICIAL_SITE",
+        "published": "2026-10-29",
+        "period": "Sandisk Reports Fiscal First Quarter 2027 Financial Results"
+      },
+      {
+        "type": "①",
+        "title": "Sandisk Reports Fiscal Fourth Quarter 2026 Financial Results",
+        "url": "https://www.sandisk.com/company/newsroom/press-releases/2026/2026-08-05-sandisk-reports-fiscal-fourth-quarter-2026-financial-results",
+        "source": "OFFICIAL_SITE",
+        "published": "2026-08-05",
+        "period": "Sandisk Reports Fiscal Fourth Quarter 2026 Financial Results"
+      },
+      {
+        "type": "①",
+        "title": "Sandisk Reports Fiscal Third Quarter 2026 Financial Results",
+        "url": "https://www.sandisk.com/company/newsroom/press-releases/2026/2026-04-30-sandisk-reports-fiscal-third-quarter-2026-financial-results",
+        "source": "OFFICIAL_SITE",
+        "published": "2026-04-30",
+        "period": "Sandisk Reports Fiscal Third Quarter 2026 Financial Results"
+      },
+      {
+        "type": "①",
+        "title": "Sandisk Reports Fiscal Second Quarter 2026 Financial Results",
+        "url": "https://www.sandisk.com/company/newsroom/press-releases/2026/2026-01-29-sandisk-reports-fiscal-second-quarter-2026-financial-results",
+        "source": "OFFICIAL_SITE",
+        "published": "2026-01-29",
+        "period": "Sandisk Reports Fiscal Second Quarter 2026 Financial Results"
+      },
+      {
+        "type": "①",
+        "title": "Sandisk Reports Fiscal First Quarter 2027 Financial Results",
+        "url": "https://www.sandisk.com/company/newsroom/press-releases/2026/2026-10-29-sandisk-reports-fiscal-first-quarter-2027-financial-results#h26-extended-return-details",
+        "source": "OFFICIAL_SITE",
+        "published": "2026-10-29",
+        "period": "Sandisk Reports Fiscal First Quarter 2027 Financial Results"
+      },
+      {
+        "type": "①",
+        "title": "Sandisk Reports Fiscal First Quarter 2027 Financial Results",
+        "url": "https://www.sandisk.com/company/newsroom/press-releases/2026/2026-10-29-sandisk-reports-fiscal-first-quarter-2027-financial-results#h25-free-shipping-details",
+        "source": "OFFICIAL_SITE",
+        "published": "2026-10-29",
+        "period": "Sandisk Reports Fiscal First Quarter 2027 Financial Results"
+      }
+    ],
+    "issues": []
+  },
+  {
+    "company": "三星电子",
+    "items": [],
+    "issues": [
+      "official site https://news.samsung.com/global: ReadTimeout: HTTPSConnectionPool(host='news.samsung.com', port=443): Read timed out. (read timeout=35)",
+      "official site https://news.samsung.com/my: ProxyError: HTTPSConnectionPool(host='news.samsung.com', port=443): Max retries exceeded with url: /my (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))"
+    ]
+  },
+  {
+    "company": "铠侠",
+    "items": [],
+    "issues": []
+  },
+  {
+    "company": "南亚科",
+    "items": [],
+    "issues": []
+  },
+  {
+    "company": "西部数据",
+    "items": [
+      {
+        "type": "①",
+        "title": "WD Reports Fiscal First Quarter 2027 Financial Results",
+        "url": "https://www.westerndigital.com/company/newsroom/press-releases/2026/2026-10-22-wd-reports-fiscal-first-quarter-2027-financial-results",
+        "source": "OFFICIAL_SITE",
+        "published": "2026-10-22",
+        "period": "WD Reports Fiscal First Quarter 2027 Financial Results"
+      },
+      {
+        "type": "①",
+        "title": "WD Reports Fiscal Fourth Quarter and Fiscal Year 2026 Financial Results",
+        "url": "https://www.westerndigital.com/company/newsroom/press-releases/2026/2026-08-05-wd-reports-fiscal-fourth-quarter-and-fiscal-year-2026-financial-results",
+        "source": "OFFICIAL_SITE",
+        "published": "2026-08-05",
+        "period": "WD Reports Fiscal Fourth Quarter and Fiscal Year 2026 Financial Results"
+      },
+      {
+        "type": "①",
+        "title": "WD Reports Fiscal Third Quarter 2026 Financial Results",
+        "url": "https://www.westerndigital.com/company/newsroom/press-releases/2026/2026-04-30-wd-reports-fiscal-third-quarter-2026-financial-results",
+        "source": "OFFICIAL_SITE",
+        "published": "2026-04-30",
+        "period": "WD Reports Fiscal Third Quarter 2026 Financial Results"
+      },
+      {
+        "type": "①",
+        "title": "Western Digital Reports Fiscal Second Quarter 2026 Financial Results",
+        "url": "https://www.westerndigital.com/company/newsroom/press-releases/2026/2026-01-29-western-digital-reports-fiscal-second-quarter-2026-financial-results",
+        "source": "OFFICIAL_SITE",
+        "published": "2026-01-29",
+        "period": "Western Digital Reports Fiscal Second Quarter 2026 Financial Results"
+      },
+      {
+        "type": "①",
+        "title": "WD Reports Fiscal First Quarter 2027 Financial Results",
+        "url": "https://www.westerndigital.com/company/newsroom/press-releases/2026/2026-10-22-wd-reports-fiscal-first-quarter-2027-financial-results#https://support-en.wd.com/app/chat/chat_launch",
+        "source": "OFFICIAL_SITE",
+        "published": "2026-10-22",
+        "period": "WD Reports Fiscal First Quarter 2027 Financial Results"
+      },
+      {
+        "type": "①",
+        "title": "WD Reports Fiscal Fourth Quarter and Fiscal Year 2026 Financial Results",
+        "url": "https://www.westerndigital.com/company/newsroom/press-releases/2026/2026-08-05-wd-reports-fiscal-fourth-quarter-and-fiscal-year-2026-financial-results#https://support-en.wd.com/app/chat/chat_launch",
+        "source": "OFFICIAL_SITE",
+        "published": "2026-08-05",
+        "period": "WD Reports Fiscal Fourth Quarter and Fiscal Year 2026 Financial Results"
+      }
+    ],
+    "issues": []
+  },
+  {
+    "company": "希捷",
+    "items": [],
+    "issues": []
+  },
+  {
+    "company": "台积电",
+    "items": [],
+    "issues": []
+  },
+  {
+    "company": "英特尔",
+    "items": [],
+    "issues": [
+      "official site https://www.intel.com: HTTPError: 403 Client Error: Forbidden for url: https://www.intel.com/",
+      "official site https://newsroom.intel.com: HTTPError: 403 Client Error: Forbidden for url: https://corpredirect.intel.com/Redirector/404Redirector.aspx?404;https://newsroom.intel.com/"
+    ]
+  },
+  {
+    "company": "日月光",
+    "items": [],
+    "issues": []
+  },
+  {
+    "company": "中芯国际",
+    "items": [],
+    "issues": []
+  },
+  {
+    "company": "华虹",
+    "items": [],
+    "issues": [
+      "official site https://www.huahonggrace.com: HTTPError: 403 Client Error: Forbidden for url: https://www.huahonggrace.com/"
+    ]
+  },
+  {
+    "company": "ASML",
+    "items": [],
+    "issues": [
+      "official site https://www.asml.com/en/news: HTTPError: 403 Client Error: Forbidden for url: https://investor.asml.com/news"
+    ]
+  }
+]

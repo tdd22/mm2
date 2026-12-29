@@ -1,0 +1,850 @@
+[
+  {
+    "company": "微软",
+    "official_urls": [
+      "https://www.microsoft.com",
+      "https://news.microsoft.com/source/"
+    ],
+    "pages": [
+      {
+        "url": "https://www.microsoft.com",
+        "status": 200,
+        "final_url": "https://www.microsoft.com/zh-cn",
+        "error": ""
+      },
+      {
+        "url": "https://news.microsoft.com/source/",
+        "status": 200,
+        "final_url": "https://news.microsoft.com/source/",
+        "error": ""
+      },
+      {
+        "url": "https://news.microsoft.com/source/tag/press-releases/",
+        "status": 200,
+        "final_url": "https://news.microsoft.com/source/tag/press-releases/",
+        "error": ""
+      },
+      {
+        "url": "http://www.microsoft.com/investor/default.aspx",
+        "status": 200,
+        "final_url": "https://www.microsoft.com/en-us/investor/default",
+        "error": ""
+      },
+      {
+        "url": "https://news.microsoft.com/source/features/innovation/why-blockchain-could-soon-make-financial-services-faster-and-give-investors-more-choice/",
+        "status": 200,
+        "final_url": "https://news.microsoft.com/source/features/innovation/why-blockchain-could-soon-make-financial-services-faster-and-give-investors-more-choice/",
+        "error": ""
+      },
+      {
+        "url": "https://www.microsoft.com/investor/default.aspx",
+        "status": 200,
+        "final_url": "https://www.microsoft.com/en-us/investor/default",
+        "error": ""
+      },
+      {
+        "url": "https://www.microsoft.com/investor/default.aspx",
+        "status": 200,
+        "final_url": "https://www.microsoft.com/en-us/investor/default",
+        "error": ""
+      }
+    ],
+    "candidates": []
+  },
+  {
+    "company": "Meta",
+    "official_urls": [
+      "https://www.meta.com",
+      "https://about.fb.com/news/"
+    ],
+    "pages": [
+      {
+        "url": "https://www.meta.com",
+        "status": 200,
+        "final_url": "https://www.meta.com/",
+        "error": ""
+      },
+      {
+        "url": "https://about.fb.com/news/",
+        "status": 200,
+        "final_url": "https://about.fb.com/news/",
+        "error": ""
+      }
+    ],
+    "candidates": []
+  },
+  {
+    "company": "谷歌",
+    "official_urls": [
+      "https://abc.xyz",
+      "https://blog.google/"
+    ],
+    "pages": [
+      {
+        "url": "https://abc.xyz",
+        "status": 200,
+        "final_url": "https://abc.xyz/",
+        "error": ""
+      },
+      {
+        "url": "https://blog.google/",
+        "status": 200,
+        "final_url": "https://blog.google/",
+        "error": ""
+      },
+      {
+        "url": "https://abc.xyz/investor/Earnings/default.aspx",
+        "status": 200,
+        "final_url": "https://abc.xyz/investor/Earnings/default.aspx",
+        "error": ""
+      },
+      {
+        "url": "https://abc.xyz/investor",
+        "status": 200,
+        "final_url": "https://abc.xyz/investor/",
+        "error": ""
+      },
+      {
+        "url": "https://abc.xyz/investor/additional-information/",
+        "status": 200,
+        "final_url": "https://abc.xyz/investor/additional-information/",
+        "error": ""
+      },
+      {
+        "url": "https://abc.xyz/investor/annual-meeting/default.aspx",
+        "status": 200,
+        "final_url": "https://abc.xyz/investor/annual-meeting/default.aspx",
+        "error": ""
+      },
+      {
+        "url": "https://abc.xyz/investor/board-and-governance/default.aspx",
+        "status": 200,
+        "final_url": "https://abc.xyz/investor/board-and-governance/default.aspx",
+        "error": ""
+      }
+    ],
+    "candidates": []
+  },
+  {
+    "company": "亚马逊",
+    "official_urls": [
+      "https://www.amazon.com",
+      "https://www.aboutamazon.com/news"
+    ],
+    "pages": [
+      {
+        "url": "https://www.amazon.com",
+        "status": 200,
+        "final_url": "https://www.amazon.com/",
+        "error": ""
+      },
+      {
+        "url": "https://www.aboutamazon.com/news",
+        "status": 200,
+        "final_url": "https://www.aboutamazon.com/news",
+        "error": ""
+      }
+    ],
+    "candidates": []
+  },
+  {
+    "company": "Anthropic",
+    "official_urls": [
+      "https://www.anthropic.com",
+      "https://www.anthropic.com/news"
+    ],
+    "pages": [
+      {
+        "url": "https://www.anthropic.com",
+        "status": 200,
+        "final_url": "https://www.anthropic.com/",
+        "error": ""
+      },
+      {
+        "url": "https://www.anthropic.com/news",
+        "status": 200,
+        "final_url": "https://www.anthropic.com/news",
+        "error": ""
+      }
+    ],
+    "candidates": []
+  },
+  {
+    "company": "SpaceX",
+    "official_urls": [
+      "https://www.spacex.com",
+      "https://www.spacex.com/updates/"
+    ],
+    "pages": [
+      {
+        "url": "https://www.spacex.com",
+        "status": 200,
+        "final_url": "https://www.spacex.com/",
+        "error": ""
+      },
+      {
+        "url": "https://www.spacex.com/updates/",
+        "status": 200,
+        "final_url": "https://www.spacex.com/updates/",
+        "error": ""
+      }
+    ],
+    "candidates": []
+  },
+  {
+    "company": "MiniMax",
+    "official_urls": [
+      "https://www.minimax.io"
+    ],
+    "pages": [
+      {
+        "url": "https://www.minimax.io",
+        "status": 200,
+        "final_url": "https://www.minimax.io/",
+        "error": ""
+      }
+    ],
+    "candidates": []
+  },
+  {
+    "company": "智谱 Z.ai",
+    "official_urls": [
+      "https://www.zhipuai.cn"
+    ],
+    "pages": [
+      {
+        "url": "https://www.zhipuai.cn",
+        "status": 200,
+        "final_url": "https://www.zhipuai.cn/zh",
+        "error": ""
+      }
+    ],
+    "candidates": []
+  },
+  {
+    "company": "英伟达",
+    "official_urls": [
+      "https://www.nvidia.com",
+      "https://nvidianews.nvidia.com/news"
+    ],
+    "pages": [
+      {
+        "url": "https://www.nvidia.com",
+        "status": 200,
+        "final_url": "https://www.nvidia.com/location-selector/",
+        "error": ""
+      },
+      {
+        "url": "https://nvidianews.nvidia.com/news",
+        "status": 200,
+        "final_url": "https://nvidianews.nvidia.com/news",
+        "error": ""
+      },
+      {
+        "url": "https://nvidianews.nvidia.com/",
+        "status": 200,
+        "final_url": "https://nvidianews.nvidia.com/",
+        "error": ""
+      },
+      {
+        "url": "https://www.nvidia.com/en-us/industries/finance/",
+        "status": 200,
+        "final_url": "https://www.nvidia.com/en-us/industries/finance/",
+        "error": ""
+      }
+    ],
+    "candidates": []
+  },
+  {
+    "company": "AMD",
+    "official_urls": [
+      "https://www.amd.com",
+      "https://newsroom.amd.com/all-news/"
+    ],
+    "pages": [
+      {
+        "url": "https://www.amd.com",
+        "status": 200,
+        "final_url": "https://www.amd.com/en.html",
+        "error": ""
+      },
+      {
+        "url": "https://newsroom.amd.com/all-news/",
+        "status": 200,
+        "final_url": "https://newsroom.amd.com/all-news/",
+        "error": ""
+      },
+      {
+        "url": "https://newsroom.amd.com/",
+        "status": 200,
+        "final_url": "https://newsroom.amd.com/",
+        "error": ""
+      },
+      {
+        "url": "https://www.amd.com/en/newsroom/media-library.html",
+        "status": 200,
+        "final_url": "https://www.amd.com/en/legal/terms-and-conditions/media-library.html",
+        "error": ""
+      },
+      {
+        "url": "https://www.amd.com/en/solutions/financial-services.html",
+        "status": 200,
+        "final_url": "https://www.amd.com/en/solutions/financial-services.html",
+        "error": ""
+      }
+    ],
+    "candidates": []
+  },
+  {
+    "company": "博通",
+    "official_urls": [
+      "https://www.broadcom.com",
+      "https://www.broadcom.com/company/news"
+    ],
+    "pages": [
+      {
+        "url": "https://www.broadcom.com",
+        "status": 200,
+        "final_url": "https://www.broadcom.com/",
+        "error": ""
+      },
+      {
+        "url": "https://www.broadcom.com/company/news",
+        "status": 200,
+        "final_url": "https://www.broadcom.com/company/news",
+        "error": ""
+      }
+    ],
+    "candidates": []
+  },
+  {
+    "company": "Marvell",
+    "official_urls": [
+      "https://www.marvell.com",
+      "https://www.marvell.com/company/newsroom.html"
+    ],
+    "pages": [
+      {
+        "url": "https://www.marvell.com",
+        "status": 200,
+        "final_url": "https://www.marvell.com/",
+        "error": ""
+      },
+      {
+        "url": "https://www.marvell.com/company/newsroom.html",
+        "status": 200,
+        "final_url": "https://www.marvell.com/company/newsroom.html",
+        "error": ""
+      },
+      {
+        "url": "https://www.marvell.com/company/newsroom.html",
+        "status": 200,
+        "final_url": "https://www.marvell.com/company/newsroom.html",
+        "error": ""
+      },
+      {
+        "url": "https://www.marvell.com/company/newsroom.html",
+        "status": 200,
+        "final_url": "https://www.marvell.com/company/newsroom.html",
+        "error": ""
+      },
+      {
+        "url": "https://www.marvell.com/company/newsroom.html#mainSection",
+        "status": 200,
+        "final_url": "https://www.marvell.com/company/newsroom.html#mainSection",
+        "error": ""
+      },
+      {
+        "url": "https://www.marvell.com/company/newsroom/in-the-news.html",
+        "status": 200,
+        "final_url": "https://www.marvell.com/company/newsroom/in-the-news.html",
+        "error": ""
+      },
+      {
+        "url": "https://www.marvell.com/company/newsroom/marvell-connectivity-ai-infrastructure-supercomputing-2026.html",
+        "status": 200,
+        "final_url": "https://www.marvell.com/company/newsroom/marvell-connectivity-ai-infrastructure-supercomputing-2026.html",
+        "error": ""
+      }
+    ],
+    "candidates": []
+  },
+  {
+    "company": "美光",
+    "official_urls": [
+      "https://www.micron.com",
+      "https://www.micron.com/about/news"
+    ],
+    "pages": [
+      {
+        "url": "https://www.micron.com",
+        "status": 200,
+        "final_url": "https://www.micron.com/",
+        "error": ""
+      },
+      {
+        "url": "https://www.micron.com/about/news",
+        "status": 404,
+        "final_url": "https://www.micron.com/about/news",
+        "error": ""
+      },
+      {
+        "url": "https://www.micron.com/about/press/news",
+        "status": 200,
+        "final_url": "https://www.micron.com/about/press/news",
+        "error": ""
+      }
+    ],
+    "candidates": []
+  },
+  {
+    "company": "SK海力士",
+    "official_urls": [
+      "https://www.skhynix.com",
+      "https://news.skhynix.com"
+    ],
+    "pages": [
+      {
+        "url": "https://www.skhynix.com",
+        "status": 200,
+        "final_url": "https://www.skhynix.com/",
+        "error": ""
+      },
+      {
+        "url": "https://news.skhynix.com",
+        "status": 200,
+        "final_url": "https://news.skhynix.com/en/",
+        "error": ""
+      },
+      {
+        "url": "https://news.skhynix.com/en/q3-2026-business-results/",
+        "status": 200,
+        "final_url": "https://news.skhynix.com/en/q3-2026-business-results/",
+        "error": ""
+      },
+      {
+        "url": "https://news.skhynix.com/en/q3-2026-earnings-conference-call/",
+        "status": 200,
+        "final_url": "https://news.skhynix.com/en/q3-2026-earnings-conference-call/",
+        "error": ""
+      },
+      {
+        "url": "https://news.skhynix.com/en/tag/earnings/",
+        "status": 200,
+        "final_url": "https://news.skhynix.com/en/tag/earnings/",
+        "error": ""
+      },
+      {
+        "url": "https://news.skhynix.com/en/tag/financial-results/",
+        "status": 200,
+        "final_url": "https://news.skhynix.com/en/tag/financial-results/",
+        "error": ""
+      },
+      {
+        "url": "https://news.skhynix.com/en/tag/quarterly-earnings/",
+        "status": 200,
+        "final_url": "https://news.skhynix.com/en/tag/quarterly-earnings/",
+        "error": ""
+      }
+    ],
+    "candidates": []
+  },
+  {
+    "company": "SanDisk",
+    "official_urls": [
+      "https://www.sandisk.com",
+      "https://www.sandisk.com/company/newsroom"
+    ],
+    "pages": [
+      {
+        "url": "https://www.sandisk.com",
+        "status": 200,
+        "final_url": "https://www.sandisk.com/",
+        "error": ""
+      },
+      {
+        "url": "https://www.sandisk.com/company/newsroom",
+        "status": 200,
+        "final_url": "https://www.sandisk.com/company/newsroom",
+        "error": ""
+      },
+      {
+        "url": "https://www.sandisk.com/company/newsroom",
+        "status": 200,
+        "final_url": "https://www.sandisk.com/company/newsroom",
+        "error": ""
+      },
+      {
+        "url": "https://www.sandisk.com/company/newsroom/our-technology",
+        "status": 200,
+        "final_url": "https://www.sandisk.com/company/newsroom/our-technology",
+        "error": ""
+      }
+    ],
+    "candidates": []
+  },
+  {
+    "company": "三星电子",
+    "official_urls": [
+      "https://www.samsung.com",
+      "https://news.samsung.com/global"
+    ],
+    "pages": [
+      {
+        "url": "https://www.samsung.com",
+        "status": 200,
+        "final_url": "https://www.samsung.com/id/",
+        "error": ""
+      },
+      {
+        "url": "https://news.samsung.com/global",
+        "status": 200,
+        "final_url": "https://news.samsung.com/global/",
+        "error": ""
+      },
+      {
+        "url": "https://news.samsung.com/global",
+        "status": 200,
+        "final_url": "https://news.samsung.com/global/",
+        "error": ""
+      },
+      {
+        "url": "https://news.samsung.com/global/",
+        "status": 200,
+        "final_url": "https://news.samsung.com/global/",
+        "error": ""
+      },
+      {
+        "url": "https://news.samsung.com/global/category/press-resources/press-release",
+        "status": 200,
+        "final_url": "https://news.samsung.com/global/category/press-resources/press-release",
+        "error": ""
+      },
+      {
+        "url": "https://news.samsung.com/global/select-newsroom",
+        "status": 200,
+        "final_url": "https://news.samsung.com/global/select-newsroom",
+        "error": ""
+      },
+      {
+        "url": "https://news.samsung.com/id/",
+        "status": 200,
+        "final_url": "https://news.samsung.com/id/",
+        "error": ""
+      }
+    ],
+    "candidates": []
+  },
+  {
+    "company": "铠侠",
+    "official_urls": [
+      "https://www.kioxia.com",
+      "https://www.kioxia.com/en-jp/about/news.html"
+    ],
+    "pages": [
+      {
+        "url": "https://www.kioxia.com",
+        "status": 200,
+        "final_url": "https://www.kioxia.com/en-jp/top.html?refloc=7",
+        "error": ""
+      },
+      {
+        "url": "https://www.kioxia.com/en-jp/about/news.html",
+        "status": 200,
+        "final_url": "https://www.kioxia.com/en-jp/about/news.html",
+        "error": ""
+      },
+      {
+        "url": "https://www.kioxia.com/en-jp/about/about-us/ir.html",
+        "status": 200,
+        "final_url": "https://www.kioxia.com/en-jp/about/about-us/ir.html",
+        "error": ""
+      }
+    ],
+    "candidates": []
+  },
+  {
+    "company": "南亚科",
+    "official_urls": [
+      "https://www.nanya.com"
+    ],
+    "pages": [
+      {
+        "url": "https://www.nanya.com",
+        "status": 200,
+        "final_url": "https://www.nanya.com/en/",
+        "error": ""
+      },
+      {
+        "url": "https://www.nanya.com/en/IR/14?IRId=5302",
+        "status": 200,
+        "final_url": "https://www.nanya.com/en/IR/14/Investor%20Calendar?IRId=5302",
+        "error": ""
+      },
+      {
+        "url": "https://www.nanya.com/en/IR/36",
+        "status": 200,
+        "final_url": "https://www.nanya.com/en/IR/36/Monthly%20Revenue",
+        "error": ""
+      },
+      {
+        "url": "https://www.nanya.com/en/IR/15",
+        "status": 200,
+        "final_url": "https://www.nanya.com/en/IR/15/Press%20Releases",
+        "error": ""
+      },
+      {
+        "url": "https://www.nanya.com/en/",
+        "status": 200,
+        "final_url": "https://www.nanya.com/en/",
+        "error": ""
+      },
+      {
+        "url": "https://www.nanya.com/en/#footerMenuFour",
+        "status": 200,
+        "final_url": "https://www.nanya.com/en/#footerMenuFour",
+        "error": ""
+      }
+    ],
+    "candidates": []
+  },
+  {
+    "company": "西部数据",
+    "official_urls": [
+      "https://www.wdc.com",
+      "https://www.wdc.com/company/newsroom"
+    ],
+    "pages": [
+      {
+        "url": "https://www.wdc.com",
+        "status": 200,
+        "final_url": "https://www.westerndigital.com/",
+        "error": ""
+      },
+      {
+        "url": "https://www.wdc.com/company/newsroom",
+        "status": 200,
+        "final_url": "https://www.westerndigital.com/company/newsroom",
+        "error": ""
+      },
+      {
+        "url": "https://www.westerndigital.com/company/newsroom",
+        "status": 200,
+        "final_url": "https://www.westerndigital.com/company/newsroom",
+        "error": ""
+      },
+      {
+        "url": "https://www.westerndigital.com/company/newsroom#https://support-en.wd.com/app/chat/chat_launch",
+        "status": 200,
+        "final_url": "https://www.westerndigital.com/company/newsroom#https://support-en.wd.com/app/chat/chat_launch",
+        "error": ""
+      },
+      {
+        "url": "https://www.westerndigital.com/company/newsroom/blogs",
+        "status": 200,
+        "final_url": "https://www.westerndigital.com/company/newsroom/blogs",
+        "error": ""
+      },
+      {
+        "url": "https://www.westerndigital.com/company/newsroom/brand-assets",
+        "status": 200,
+        "final_url": "https://www.westerndigital.com/company/newsroom/brand-assets",
+        "error": ""
+      },
+      {
+        "url": "https://www.westerndigital.com/company/newsroom/events",
+        "status": 200,
+        "final_url": "https://www.westerndigital.com/company/newsroom/events",
+        "error": ""
+      }
+    ],
+    "candidates": []
+  },
+  {
+    "company": "希捷",
+    "official_urls": [
+      "https://www.seagate.com",
+      "https://www.seagate.com/news/"
+    ],
+    "pages": [
+      {
+        "url": "https://www.seagate.com",
+        "status": 200,
+        "final_url": "https://www.seagate.com/",
+        "error": ""
+      },
+      {
+        "url": "https://www.seagate.com/news/",
+        "status": 200,
+        "final_url": "https://www.seagate.com/stories/",
+        "error": ""
+      },
+      {
+        "url": "https://www.seagate.com/stories/articles/press-releases/",
+        "status": 200,
+        "final_url": "https://www.seagate.com/stories/articles/press-releases/",
+        "error": ""
+      }
+    ],
+    "candidates": []
+  },
+  {
+    "company": "台积电",
+    "official_urls": [
+      "https://www.tsmc.com",
+      "https://pr.tsmc.com/english"
+    ],
+    "pages": [
+      {
+        "url": "https://www.tsmc.com",
+        "status": 200,
+        "final_url": "https://www.tsmc.com/english",
+        "error": ""
+      },
+      {
+        "url": "https://pr.tsmc.com/english",
+        "status": 200,
+        "final_url": "https://pr.tsmc.com/english",
+        "error": ""
+      },
+      {
+        "url": "https://pr.tsmc.com/english/events/investor-meetings",
+        "status": 200,
+        "final_url": "https://pr.tsmc.com/english/events/investor-meetings",
+        "error": ""
+      },
+      {
+        "url": "https://www.tsmc.com/english/contact-us#investor-relations",
+        "status": 200,
+        "final_url": "https://www.tsmc.com/english/contact-us#investor-relations",
+        "error": ""
+      }
+    ],
+    "candidates": []
+  },
+  {
+    "company": "英特尔",
+    "official_urls": [
+      "https://www.intel.com",
+      "https://newsroom.intel.com"
+    ],
+    "pages": [
+      {
+        "url": "https://www.intel.com",
+        "status": 403,
+        "final_url": "https://www.intel.com/",
+        "error": ""
+      },
+      {
+        "url": "https://newsroom.intel.com",
+        "status": 403,
+        "final_url": "https://corpredirect.intel.com/Redirector/404Redirector.aspx?404;https://newsroom.intel.com/",
+        "error": ""
+      }
+    ],
+    "candidates": []
+  },
+  {
+    "company": "日月光",
+    "official_urls": [
+      "https://www.aseglobal.com"
+    ],
+    "pages": [
+      {
+        "url": "https://www.aseglobal.com",
+        "status": 200,
+        "final_url": "https://www.aseglobal.com/",
+        "error": ""
+      },
+      {
+        "url": "https://www.aseglobal.com/contact#IR-Contacts",
+        "status": 200,
+        "final_url": "https://www.aseglobal.com/contact#IR-Contacts",
+        "error": ""
+      }
+    ],
+    "candidates": []
+  },
+  {
+    "company": "中芯国际",
+    "official_urls": [
+      "https://www.smics.com"
+    ],
+    "pages": [
+      {
+        "url": "https://www.smics.com",
+        "status": 200,
+        "final_url": "https://www.smics.com/",
+        "error": ""
+      },
+      {
+        "url": "https://www.smics.com/site/news_read/3714",
+        "status": 200,
+        "final_url": "https://www.smics.com/site/news_read/3714",
+        "error": ""
+      },
+      {
+        "url": "https://www.smics.com/site/news_read/3719",
+        "status": 200,
+        "final_url": "https://www.smics.com/site/news_read/3719",
+        "error": ""
+      },
+      {
+        "url": "https://www.smics.com/site/news_read/3722",
+        "status": 200,
+        "final_url": "https://www.smics.com/site/news_read/3722",
+        "error": ""
+      },
+      {
+        "url": "https://www.smics.com/site/news_read/3728",
+        "status": 200,
+        "final_url": "https://www.smics.com/site/news_read/3728",
+        "error": ""
+      },
+      {
+        "url": "https://www.smics.com/site/company_contact",
+        "status": 200,
+        "final_url": "https://www.smics.com/site/company_contact",
+        "error": ""
+      }
+    ],
+    "candidates": []
+  },
+  {
+    "company": "华虹",
+    "official_urls": [
+      "https://www.huahonggrace.com"
+    ],
+    "pages": [
+      {
+        "url": "https://www.huahonggrace.com",
+        "status": 403,
+        "final_url": "https://www.huahonggrace.com/",
+        "error": ""
+      }
+    ],
+    "candidates": []
+  },
+  {
+    "company": "ASML",
+    "official_urls": [
+      "https://www.asml.com",
+      "https://www.asml.com/en/news"
+    ],
+    "pages": [
+      {
+        "url": "https://www.asml.com",
+        "status": 200,
+        "final_url": "https://www.asml.com/en",
+        "error": ""
+      },
+      {
+        "url": "https://www.asml.com/en/news",
+        "status": 403,
+        "final_url": "https://investor.asml.com/news",
+        "error": ""
+      }
+    ],
+    "candidates": []
+  }
+]

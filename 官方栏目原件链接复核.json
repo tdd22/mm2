@@ -1,0 +1,1712 @@
+[
+  {
+    "url": "https://investor.atmeta.com/financials/default.aspx",
+    "status": 200,
+    "targets": [
+      [
+        "Meta",
+        "②"
+      ]
+    ],
+    "matches": []
+  },
+  {
+    "url": "https://investor.atmeta.com/financials?section=quarterlyearnings",
+    "status": 200,
+    "targets": [
+      [
+        "Meta",
+        "②"
+      ]
+    ],
+    "matches": []
+  },
+  {
+    "url": "https://investor.atmeta.com/investor-events/default.aspx",
+    "status": 200,
+    "targets": [
+      [
+        "Meta",
+        "③"
+      ]
+    ],
+    "matches": []
+  },
+  {
+    "url": "https://investor.atmeta.com/investor-events?section=upcomingevents",
+    "status": 200,
+    "targets": [
+      [
+        "Meta",
+        "③"
+      ]
+    ],
+    "matches": []
+  },
+  {
+    "url": "https://abc.xyz/investor/events/default.aspx",
+    "status": 200,
+    "targets": [
+      [
+        "谷歌",
+        "③"
+      ],
+      [
+        "谷歌",
+        "④"
+      ],
+      [
+        "谷歌",
+        "⑪"
+      ]
+    ],
+    "matches": []
+  },
+  {
+    "url": "https://ir.aboutamazon.com/quarterly-results/default.aspx",
+    "status": 200,
+    "targets": [
+      [
+        "亚马逊",
+        "③"
+      ]
+    ],
+    "matches": []
+  },
+  {
+    "url": "https://ir.aboutamazon.com/events/default.aspx",
+    "status": 200,
+    "targets": [
+      [
+        "亚马逊",
+        "③"
+      ],
+      [
+        "亚马逊",
+        "④"
+      ],
+      [
+        "亚马逊",
+        "⑪"
+      ]
+    ],
+    "matches": []
+  },
+  {
+    "url": "https://investor.anthropic.com/news-and-events/default.aspx",
+    "status": 200,
+    "targets": [
+      [
+        "Anthropic",
+        "③"
+      ],
+      [
+        "Anthropic",
+        "④"
+      ],
+      [
+        "Anthropic",
+        "⑪"
+      ]
+    ],
+    "matches": []
+  },
+  {
+    "url": "https://investor.anthropic.com/news-and-events/news/default.aspx",
+    "status": 200,
+    "targets": [
+      [
+        "Anthropic",
+        "③"
+      ],
+      [
+        "Anthropic",
+        "④"
+      ],
+      [
+        "Anthropic",
+        "⑪"
+      ]
+    ],
+    "matches": []
+  },
+  {
+    "url": "https://investor.anthropic.com/news-and-events/events-and-presentations/default.aspx",
+    "status": 200,
+    "targets": [
+      [
+        "Anthropic",
+        "②"
+      ]
+    ],
+    "matches": []
+  },
+  {
+    "url": "https://investor.anthropic.com/sec-filings/default.aspx",
+    "status": 200,
+    "targets": [
+      [
+        "Anthropic",
+        "⑥"
+      ]
+    ],
+    "matches": []
+  },
+  {
+    "url": "https://ir.spacex.com/financials/default.aspx",
+    "status": 200,
+    "targets": [
+      [
+        "SpaceX",
+        "②"
+      ]
+    ],
+    "matches": []
+  },
+  {
+    "url": "https://ir.spacex.com/financials",
+    "status": 200,
+    "targets": [
+      [
+        "SpaceX",
+        "②"
+      ]
+    ],
+    "matches": []
+  },
+  {
+    "url": "https://ir.spacex.com/events/default.aspx",
+    "status": 200,
+    "targets": [
+      [
+        "SpaceX",
+        "③"
+      ],
+      [
+        "SpaceX",
+        "⑪"
+      ]
+    ],
+    "matches": []
+  },
+  {
+    "url": "https://ir.minimax.io/corporate-filings/quarterly-results",
+    "status": 200,
+    "targets": [
+      [
+        "MiniMax",
+        "②"
+      ],
+      [
+        "MiniMax",
+        "③"
+      ]
+    ],
+    "matches": [
+      {
+        "url": "https://file.cdn.minimax.io/public/586c7995-cab1-41b5-9178-c06685b32c88.pdf",
+        "label": "MiniMax Global Announces 2026 Interim Financial Results",
+        "context": "MiniMax 2026 Interim Results Conference Call MiniMax Global Announces 2026 Interim Financial Results",
+        "targets": [
+          [
+            "MiniMax",
+            "②"
+          ]
+        ]
+      },
+      {
+        "url": "https://file.cdn.minimax.io/public/ba6ecddc-7a0f-434a-b340-96576f676b3c.pdf",
+        "label": "MiniMax Global Announces Full Year 2025 Financial Results",
+        "context": "MiniMax Full Year 2025 Financial Results Conference Call MiniMax Global Announces Full Year 2025 Financial Results",
+        "targets": [
+          [
+            "MiniMax",
+            "②"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "url": "https://ir.minimax.io/news-events/new-releases",
+    "status": 200,
+    "targets": [
+      [
+        "MiniMax",
+        "③"
+      ],
+      [
+        "MiniMax",
+        "④"
+      ]
+    ],
+    "matches": []
+  },
+  {
+    "url": "https://ir.minimax.io/news-events/event-calendar",
+    "status": 200,
+    "targets": [
+      [
+        "MiniMax",
+        "④"
+      ]
+    ],
+    "matches": []
+  },
+  {
+    "url": "https://investor.nvidia.com/events-and-presentations/events-and-presentations/default.aspx",
+    "status": 200,
+    "targets": [
+      [
+        "英伟达",
+        "③"
+      ],
+      [
+        "英伟达",
+        "⑪"
+      ]
+    ],
+    "matches": []
+  },
+  {
+    "url": "https://investor.nvidia.com/events-and-presentations/presentations/default.aspx",
+    "status": 200,
+    "targets": [
+      [
+        "英伟达",
+        "③"
+      ],
+      [
+        "英伟达",
+        "⑪"
+      ]
+    ],
+    "matches": []
+  },
+  {
+    "url": "https://ir.amd.com/news-events",
+    "status": 200,
+    "targets": [
+      [
+        "AMD",
+        "③"
+      ],
+      [
+        "AMD",
+        "④"
+      ],
+      [
+        "AMD",
+        "⑪"
+      ]
+    ],
+    "matches": []
+  },
+  {
+    "url": "https://ir.amd.com/news-events/press-releases",
+    "status": 200,
+    "targets": [
+      [
+        "AMD",
+        "③"
+      ],
+      [
+        "AMD",
+        "④"
+      ],
+      [
+        "AMD",
+        "⑪"
+      ]
+    ],
+    "matches": []
+  },
+  {
+    "url": "https://www.marvell.com/company/events.html",
+    "status": 200,
+    "targets": [
+      [
+        "Marvell",
+        "③"
+      ],
+      [
+        "Marvell",
+        "④"
+      ],
+      [
+        "Marvell",
+        "⑪"
+      ]
+    ],
+    "matches": []
+  },
+  {
+    "url": "https://investor.marvell.com/news-events",
+    "status": 200,
+    "targets": [
+      [
+        "Marvell",
+        "③"
+      ],
+      [
+        "Marvell",
+        "④"
+      ],
+      [
+        "Marvell",
+        "⑪"
+      ]
+    ],
+    "matches": []
+  },
+  {
+    "url": "https://investor.marvell.com/financial-information/financial-results",
+    "status": 200,
+    "targets": [
+      [
+        "Marvell",
+        "②"
+      ]
+    ],
+    "matches": [
+      {
+        "url": "https://investor.marvell.com/_assets/_8d4763a957680379a634c7ddeaf441b4/marvell/db/3734/35446/presentation/2026_12_01_Marvell_Q3_FY27_financial_business_results_FINAL.pdf",
+        "label": "Financial and Business Results PDF",
+        "context": "Financial and Business Results PDF",
+        "targets": [
+          [
+            "Marvell",
+            "②"
+          ]
+        ]
+      },
+      {
+        "url": "https://investor.marvell.com/_assets/_8d4763a957680379a634c7ddeaf441b4/marvell/db/3734/35391/presentation/2026_08_27_Marvell_Q2_FY27_financial_business_results_FINAL+%281%29.pdf",
+        "label": "Financial and Business Results PDF",
+        "context": "Financial and Business Results PDF",
+        "targets": [
+          [
+            "Marvell",
+            "②"
+          ]
+        ]
+      },
+      {
+        "url": "https://investor.marvell.com/_assets/_8d4763a957680379a634c7ddeaf441b4/marvell/db/3734/35382/presentation/2026_05_27_Marvell_Q1_FY27_financial_business_results_FINAL.pdf",
+        "label": "Financial and Business Results PDF",
+        "context": "Financial and Business Results PDF",
+        "targets": [
+          [
+            "Marvell",
+            "②"
+          ]
+        ]
+      },
+      {
+        "url": "https://investor.marvell.com/_assets/_8d4763a957680379a634c7ddeaf441b4/marvell/db/3734/35296/presentation/2025_12_02_Marvell_Q3_FY26_financial_business_results.pdf",
+        "label": "Financial and Business Results PDF",
+        "context": "Financial and Business Results PDF",
+        "targets": [
+          [
+            "Marvell",
+            "②"
+          ]
+        ]
+      },
+      {
+        "url": "https://investor.marvell.com/_assets/_8d4763a957680379a634c7ddeaf441b4/marvell/db/3734/35216/presentation/2025_8_28_Marvell_Q2_FY26_financial_business_results_FINAL.pdf",
+        "label": "Financial and Business Results PDF",
+        "context": "Financial and Business Results PDF",
+        "targets": [
+          [
+            "Marvell",
+            "②"
+          ]
+        ]
+      },
+      {
+        "url": "https://investor.marvell.com/_assets/_8d4763a957680379a634c7ddeaf441b4/marvell/db/3734/35088/presentation/2025_5_29_Marvell_Q1_FY26_financial_business_results_FINAL.pdf",
+        "label": "Financial and Business Results PDF",
+        "context": "Financial and Business Results PDF",
+        "targets": [
+          [
+            "Marvell",
+            "②"
+          ]
+        ]
+      },
+      {
+        "url": "https://investor.marvell.com/_assets/_8d4763a957680379a634c7ddeaf441b4/marvell/db/3734/35087/presentation/2025_3_05_Marvell_Q4_FY25_financial_business_results_FINAL.pdf",
+        "label": "Financial and Business Results PDF",
+        "context": "Financial and Business Results PDF",
+        "targets": [
+          [
+            "Marvell",
+            "②"
+          ]
+        ]
+      },
+      {
+        "url": "https://investor.marvell.com/_assets/_8d4763a957680379a634c7ddeaf441b4/marvell/db/3734/35086/presentation/2024_12_03_Marvell_Q3_FY25_financial_business_results_FINAL.pdf",
+        "label": "Financial and Business Results PDF",
+        "context": "Financial and Business Results PDF",
+        "targets": [
+          [
+            "Marvell",
+            "②"
+          ]
+        ]
+      },
+      {
+        "url": "https://investor.marvell.com/_assets/_8d4763a957680379a634c7ddeaf441b4/marvell/db/3734/35085/presentation/2025_08_29_Marvell_Q2_FY25_financial_business_results_FINAL.pdf",
+        "label": "Financial and Business Results PDF",
+        "context": "Financial and Business Results PDF",
+        "targets": [
+          [
+            "Marvell",
+            "②"
+          ]
+        ]
+      },
+      {
+        "url": "https://investor.marvell.com/_assets/_8d4763a957680379a634c7ddeaf441b4/marvell/db/3734/35084/presentation/2025_05_30_marvell_q1_fy25_financial_business_results.pdf",
+        "label": "Financial and Business Results PDF",
+        "context": "Financial and Business Results PDF",
+        "targets": [
+          [
+            "Marvell",
+            "②"
+          ]
+        ]
+      },
+      {
+        "url": "https://investor.marvell.com/_assets/_8d4763a957680379a634c7ddeaf441b4/marvell/db/3734/35083/presentation/2024_03_07_marvell_q4_fy24_highlights_financial_results.pdf",
+        "label": "Financial and Business Results PDF",
+        "context": "Financial and Business Results PDF",
+        "targets": [
+          [
+            "Marvell",
+            "②"
+          ]
+        ]
+      },
+      {
+        "url": "https://investor.marvell.com/_assets/_8d4763a957680379a634c7ddeaf441b4/marvell/db/3734/35082/presentation/2023_11_30_Marvell_Q3_FY24_highlights_financial_results_FINAL.pdf",
+        "label": "Financial and Business Results PDF",
+        "context": "Financial and Business Results PDF",
+        "targets": [
+          [
+            "Marvell",
+            "②"
+          ]
+        ]
+      },
+      {
+        "url": "https://investor.marvell.com/_assets/_8d4763a957680379a634c7ddeaf441b4/marvell/db/3734/35081/presentation/2023_08_24_Marvell_Q2_FY24_highlights_financial_results_FINAL.pdf",
+        "label": "Financial and Business Results PDF",
+        "context": "Financial and Business Results PDF",
+        "targets": [
+          [
+            "Marvell",
+            "②"
+          ]
+        ]
+      },
+      {
+        "url": "https://investor.marvell.com/_assets/_8d4763a957680379a634c7ddeaf441b4/marvell/db/3734/35080/presentation/marvell-q1-fy24-highlights-financial-results.pdf",
+        "label": "Financial and Business Results PDF",
+        "context": "Financial and Business Results PDF",
+        "targets": [
+          [
+            "Marvell",
+            "②"
+          ]
+        ]
+      },
+      {
+        "url": "https://investor.marvell.com/_assets/_8d4763a957680379a634c7ddeaf441b4/marvell/db/3734/35055/presentation/Marvell_FQ4%272017_Earnings_Presentation_Final.pdf",
+        "label": "Financial and Business Results PDF",
+        "context": "Financial and Business Results PDF",
+        "targets": [
+          [
+            "Marvell",
+            "②"
+          ]
+        ]
+      },
+      {
+        "url": "https://investor.marvell.com/_assets/_8d4763a957680379a634c7ddeaf441b4/marvell/db/3734/35054/presentation/Marvell_FQ3%272017_Earnings_Presentation.pdf",
+        "label": "Financial and Business Results PDF",
+        "context": "Financial and Business Results PDF",
+        "targets": [
+          [
+            "Marvell",
+            "②"
+          ]
+        ]
+      },
+      {
+        "url": "https://investor.marvell.com/_assets/_8d4763a957680379a634c7ddeaf441b4/marvell/db/3734/35053/presentation/Marvell_FQ2%272017_Earnings_Presentation.pdf",
+        "label": "Financial and Business Results PDF",
+        "context": "Financial and Business Results PDF",
+        "targets": [
+          [
+            "Marvell",
+            "②"
+          ]
+        ]
+      },
+      {
+        "url": "https://investor.marvell.com/_assets/_8d4763a957680379a634c7ddeaf441b4/marvell/db/3734/35052/presentation/Marvell_FQ1%272017_Earnings_Presentation_FINAL.PDF",
+        "label": "Financial and Business Results PDF",
+        "context": "Financial and Business Results PDF",
+        "targets": [
+          [
+            "Marvell",
+            "②"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "url": "https://investor.marvell.com/news-events/press-releases/detail/1045/marvell-technology-inc-reports-third-quarter-of-fiscal-year-2027-financial-results-and-provides-update-on-lumentum-transaction",
+    "status": 200,
+    "targets": [
+      [
+        "Marvell",
+        "②"
+      ]
+    ],
+    "matches": [
+      {
+        "url": "https://investor.marvell.com/_assets/_8d4763a957680379a634c7ddeaf441b4/marvell/db/3734/35446/presentation/2026_12_01_Marvell_Q3_FY27_financial_business_results_FINAL.pdf",
+        "label": "Financial and Business Results PDF",
+        "context": "Financial and Business Results PDF",
+        "targets": [
+          [
+            "Marvell",
+            "②"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "url": "https://www.micron.com/about/events",
+    "status": 200,
+    "targets": [
+      [
+        "美光",
+        "④"
+      ],
+      [
+        "美光",
+        "⑤"
+      ],
+      [
+        "美光",
+        "⑪"
+      ]
+    ],
+    "matches": []
+  },
+  {
+    "url": "https://investors.micron.com/events-and-presentations",
+    "status": 200,
+    "targets": [
+      [
+        "美光",
+        "④"
+      ],
+      [
+        "美光",
+        "⑤"
+      ],
+      [
+        "美光",
+        "⑪"
+      ]
+    ],
+    "matches": []
+  },
+  {
+    "url": "https://news.skhynix.com/en/q3-2026-earnings-conference-call/",
+    "status": 200,
+    "targets": [
+      [
+        "SK海力士",
+        "④"
+      ]
+    ],
+    "matches": []
+  },
+  {
+    "url": "https://news.skhynix.com/en/tag/financial-results/",
+    "status": 200,
+    "targets": [
+      [
+        "SK海力士",
+        "①"
+      ],
+      [
+        "SK海力士",
+        "②"
+      ]
+    ],
+    "matches": []
+  },
+  {
+    "url": "https://news.skhynix.com/en/q3-2026-business-results/",
+    "status": 200,
+    "targets": [
+      [
+        "SK海力士",
+        "①"
+      ],
+      [
+        "SK海力士",
+        "②"
+      ]
+    ],
+    "matches": []
+  },
+  {
+    "url": "https://www.samsung.com/global/ir/financial-information/financial-valuation-snapshot/",
+    "status": 200,
+    "targets": [
+      [
+        "三星电子",
+        "①"
+      ]
+    ],
+    "matches": []
+  },
+  {
+    "url": "https://www.samsung.com/global/ir/financial-information/audited-financial-statements/",
+    "status": 200,
+    "targets": [
+      [
+        "三星电子",
+        "①"
+      ]
+    ],
+    "matches": [
+      {
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2026_con_quarter01_all.pdf",
+        "label": "Reviewed financial statements",
+        "context": "Reviewed financial statements",
+        "targets": [
+          [
+            "三星电子",
+            "①"
+          ]
+        ]
+      },
+      {
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2026_con_quarter01_bs.pdf",
+        "label": "Financial position",
+        "context": "Financial position",
+        "targets": [
+          [
+            "三星电子",
+            "①"
+          ]
+        ]
+      },
+      {
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2026_con_quarter01_soi.pdf",
+        "label": "Income statements",
+        "context": "Income statements",
+        "targets": [
+          [
+            "三星电子",
+            "①"
+          ]
+        ]
+      },
+      {
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2026_con_quarter01_cf.pdf",
+        "label": "Cash flow statements",
+        "context": "Cash flow statements",
+        "targets": [
+          [
+            "三星电子",
+            "①"
+          ]
+        ]
+      },
+      {
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2026_con_quarter01_sce.pdf",
+        "label": "Statements of changes in equity",
+        "context": "Statements of changes in equity",
+        "targets": [
+          [
+            "三星电子",
+            "①"
+          ]
+        ]
+      },
+      {
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2026_con_quarter01_note.pdf",
+        "label": "Footnotes",
+        "context": "Footnotes",
+        "targets": [
+          [
+            "三星电子",
+            "①"
+          ]
+        ]
+      },
+      {
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2026_con_quarter02_all.pdf",
+        "label": "Reviewed financial statements",
+        "context": "Reviewed financial statements",
+        "targets": [
+          [
+            "三星电子",
+            "①"
+          ]
+        ]
+      },
+      {
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2026_con_quarter02_bs.pdf",
+        "label": "Financial position",
+        "context": "Financial position",
+        "targets": [
+          [
+            "三星电子",
+            "①"
+          ]
+        ]
+      },
+      {
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2026_con_quarter02_soi.pdf",
+        "label": "Income statements",
+        "context": "Income statements",
+        "targets": [
+          [
+            "三星电子",
+            "①"
+          ]
+        ]
+      },
+      {
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2026_con_quarter02_cf.pdf",
+        "label": "Cash flow statements",
+        "context": "Cash flow statements",
+        "targets": [
+          [
+            "三星电子",
+            "①"
+          ]
+        ]
+      },
+      {
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2026_con_quarter02_sce.pdf",
+        "label": "Statements of changes in equity",
+        "context": "Statements of changes in equity",
+        "targets": [
+          [
+            "三星电子",
+            "①"
+          ]
+        ]
+      },
+      {
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2026_con_quarter02_note.pdf",
+        "label": "Footnotes",
+        "context": "Footnotes",
+        "targets": [
+          [
+            "三星电子",
+            "①"
+          ]
+        ]
+      },
+      {
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2026_con_quarter03_all.pdf",
+        "label": "Reviewed financial statements",
+        "context": "Reviewed financial statements",
+        "targets": [
+          [
+            "三星电子",
+            "①"
+          ]
+        ]
+      },
+      {
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2026_con_quarter03_bs.pdf",
+        "label": "Financial position",
+        "context": "Financial position",
+        "targets": [
+          [
+            "三星电子",
+            "①"
+          ]
+        ]
+      },
+      {
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2026_con_quarter03_soi.pdf",
+        "label": "Income statements",
+        "context": "Income statements",
+        "targets": [
+          [
+            "三星电子",
+            "①"
+          ]
+        ]
+      },
+      {
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2026_con_quarter03_cf.pdf",
+        "label": "Cash flow statements",
+        "context": "Cash flow statements",
+        "targets": [
+          [
+            "三星电子",
+            "①"
+          ]
+        ]
+      },
+      {
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2026_con_quarter03_sce.pdf",
+        "label": "Statements of changes in equity",
+        "context": "Statements of changes in equity",
+        "targets": [
+          [
+            "三星电子",
+            "①"
+          ]
+        ]
+      },
+      {
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2026_con_quarter03_note.pdf",
+        "label": "Footnotes",
+        "context": "Footnotes",
+        "targets": [
+          [
+            "三星电子",
+            "①"
+          ]
+        ]
+      },
+      {
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2025_con_quarter01_all.pdf",
+        "label": "Reviewed financial statements",
+        "context": "Reviewed financial statements",
+        "targets": [
+          [
+            "三星电子",
+            "①"
+          ]
+        ]
+      },
+      {
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2025_con_quarter01_bs.pdf",
+        "label": "Financial position",
+        "context": "Financial position",
+        "targets": [
+          [
+            "三星电子",
+            "①"
+          ]
+        ]
+      },
+      {
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2025_con_quarter01_soi.pdf",
+        "label": "Income statements",
+        "context": "Income statements",
+        "targets": [
+          [
+            "三星电子",
+            "①"
+          ]
+        ]
+      },
+      {
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2025_con_quarter01_cf.pdf",
+        "label": "Cash flow statements",
+        "context": "Cash flow statements",
+        "targets": [
+          [
+            "三星电子",
+            "①"
+          ]
+        ]
+      },
+      {
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2025_con_quarter01_sce.pdf",
+        "label": "Statements of changes in equity",
+        "context": "Statements of changes in equity",
+        "targets": [
+          [
+            "三星电子",
+            "①"
+          ]
+        ]
+      },
+      {
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2025_con_quarter01_note.pdf",
+        "label": "Footnotes",
+        "context": "Footnotes",
+        "targets": [
+          [
+            "三星电子",
+            "①"
+          ]
+        ]
+      },
+      {
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2025_con_quarter02_all.pdf",
+        "label": "Reviewed financial statements",
+        "context": "Reviewed financial statements",
+        "targets": [
+          [
+            "三星电子",
+            "①"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "url": "https://www.samsung.com/global/ir/financial-information/earnings-release/",
+    "status": 200,
+    "targets": [
+      [
+        "三星电子",
+        "⑧"
+      ]
+    ],
+    "matches": []
+  },
+  {
+    "url": "https://www.samsung.com/global/ir/ir-events-presentations/events/",
+    "status": 200,
+    "targets": [
+      [
+        "三星电子",
+        "②"
+      ],
+      [
+        "三星电子",
+        "③"
+      ],
+      [
+        "三星电子",
+        "④"
+      ],
+      [
+        "三星电子",
+        "⑪"
+      ]
+    ],
+    "matches": [
+      {
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2026_3Q_conference_eng.pdf",
+        "label": "PDF",
+        "context": "PDF",
+        "targets": [
+          [
+            "三星电子",
+            "②"
+          ]
+        ]
+      },
+      {
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2026_2Q_conference_eng.pdf",
+        "label": "PDF",
+        "context": "PDF",
+        "targets": [
+          [
+            "三星电子",
+            "②"
+          ]
+        ]
+      },
+      {
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2026_1Q_conference_eng.pdf",
+        "label": "PDF",
+        "context": "PDF",
+        "targets": [
+          [
+            "三星电子",
+            "②"
+          ]
+        ]
+      },
+      {
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2025_4Q_conference_eng.pdf",
+        "label": "PDF",
+        "context": "PDF",
+        "targets": [
+          [
+            "三星电子",
+            "②"
+          ]
+        ]
+      },
+      {
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2025_3Q_conference_eng.pdf",
+        "label": "PDF",
+        "context": "PDF",
+        "targets": [
+          [
+            "三星电子",
+            "②"
+          ]
+        ]
+      },
+      {
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2025_2Q_conference_eng.pdf",
+        "label": "PDF",
+        "context": "PDF",
+        "targets": [
+          [
+            "三星电子",
+            "②"
+          ]
+        ]
+      },
+      {
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2025_1Q_conference_eng.pdf",
+        "label": "PDF",
+        "context": "PDF",
+        "targets": [
+          [
+            "三星电子",
+            "②"
+          ]
+        ]
+      },
+      {
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2024_4Q_conference_eng.pdf",
+        "label": "PDF",
+        "context": "PDF",
+        "targets": [
+          [
+            "三星电子",
+            "②"
+          ]
+        ]
+      },
+      {
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2024_3Q_conference_eng.pdf",
+        "label": "PDF",
+        "context": "PDF",
+        "targets": [
+          [
+            "三星电子",
+            "②"
+          ]
+        ]
+      },
+      {
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2024_2Q_conference_eng.pdf",
+        "label": "PDF",
+        "context": "PDF",
+        "targets": [
+          [
+            "三星电子",
+            "②"
+          ]
+        ]
+      },
+      {
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2024_1Q_conference_eng.pdf",
+        "label": "PDF",
+        "context": "PDF",
+        "targets": [
+          [
+            "三星电子",
+            "②"
+          ]
+        ]
+      },
+      {
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2023_4Q_conference_eng_01.pdf",
+        "label": "PDF",
+        "context": "PDF",
+        "targets": [
+          [
+            "三星电子",
+            "②"
+          ]
+        ]
+      },
+      {
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2023_3Q_conference_eng_01.pdf",
+        "label": "PDF",
+        "context": "PDF",
+        "targets": [
+          [
+            "三星电子",
+            "②"
+          ]
+        ]
+      },
+      {
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2023_2Q_conference_eng.pdf",
+        "label": "PDF",
+        "context": "PDF",
+        "targets": [
+          [
+            "三星电子",
+            "②"
+          ]
+        ]
+      },
+      {
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2023_1Q_conference_eng.pdf",
+        "label": "PDF",
+        "context": "PDF",
+        "targets": [
+          [
+            "三星电子",
+            "②"
+          ]
+        ]
+      },
+      {
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2022_4Q_conference_eng.pdf",
+        "label": "PDF",
+        "context": "PDF",
+        "targets": [
+          [
+            "三星电子",
+            "②"
+          ]
+        ]
+      },
+      {
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2022_3Q_conference_eng.pdf",
+        "label": "PDF",
+        "context": "PDF",
+        "targets": [
+          [
+            "三星电子",
+            "②"
+          ]
+        ]
+      },
+      {
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2022_2Q_conference_eng.pdf",
+        "label": "PDF",
+        "context": "PDF",
+        "targets": [
+          [
+            "三星电子",
+            "②"
+          ]
+        ]
+      },
+      {
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2022_1Q_conference_eng.pdf",
+        "label": "PDF",
+        "context": "PDF",
+        "targets": [
+          [
+            "三星电子",
+            "②"
+          ]
+        ]
+      },
+      {
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2021_4Q_conference_eng.pdf",
+        "label": "PDF",
+        "context": "PDF",
+        "targets": [
+          [
+            "三星电子",
+            "②"
+          ]
+        ]
+      },
+      {
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2021_3Q_conference_eng.pdf",
+        "label": "PDF",
+        "context": "PDF",
+        "targets": [
+          [
+            "三星电子",
+            "②"
+          ]
+        ]
+      },
+      {
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2021_2Q_conference_eng.pdf",
+        "label": "PDF",
+        "context": "PDF",
+        "targets": [
+          [
+            "三星电子",
+            "②"
+          ]
+        ]
+      },
+      {
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2021_1Q_conference_eng.pdf",
+        "label": "PDF",
+        "context": "PDF",
+        "targets": [
+          [
+            "三星电子",
+            "②"
+          ]
+        ]
+      },
+      {
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2020_4Q_conference_eng.pdf",
+        "label": "PDF",
+        "context": "PDF",
+        "targets": [
+          [
+            "三星电子",
+            "②"
+          ]
+        ]
+      },
+      {
+        "url": "https://images.samsung.com/is/content/samsung/p5/global/ir/docs/2020_3Q_conference_eng.pdf",
+        "label": "PDF",
+        "context": "PDF",
+        "targets": [
+          [
+            "三星电子",
+            "②"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "url": "https://www.samsung.com/global/ir/ir-events-presentations/business-introduction/",
+    "status": 200,
+    "targets": [
+      [
+        "三星电子",
+        "②"
+      ],
+      [
+        "三星电子",
+        "③"
+      ],
+      [
+        "三星电子",
+        "④"
+      ],
+      [
+        "三星电子",
+        "⑪"
+      ]
+    ],
+    "matches": [
+      {
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/20161129_conference_eng.pdf",
+        "label": "Download\r\n                    PDF",
+        "context": "Download\r\n                    PDF",
+        "targets": [
+          [
+            "三星电子",
+            "②"
+          ]
+        ]
+      },
+      {
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/SamsungElectronicsHARMAN-Presentation.pdf",
+        "label": "Presentation",
+        "context": "Presentation",
+        "targets": [
+          [
+            "三星电子",
+            "②"
+          ]
+        ]
+      },
+      {
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2016_Harman_Transcript.pdf",
+        "label": "Transcript",
+        "context": "Transcript",
+        "targets": [
+          [
+            "三星电子",
+            "④"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "url": "https://www.kioxia-holdings.com/en-jp/ir/library/presentation.html",
+    "status": 200,
+    "targets": [
+      [
+        "铠侠",
+        "②"
+      ]
+    ],
+    "matches": []
+  },
+  {
+    "url": "https://www.kioxia-holdings.com/en-jp/ir/library/event.html",
+    "status": 200,
+    "targets": [
+      [
+        "铠侠",
+        "③"
+      ],
+      [
+        "铠侠",
+        "④"
+      ],
+      [
+        "铠侠",
+        "⑪"
+      ]
+    ],
+    "matches": [
+      {
+        "url": "https://www.kioxia-holdings.com/content/dam/kioxia-hd/en-jp/ir/library/event/asset/Investor-Day-2026-Eng-QA.pdf",
+        "label": "Q&A Summary (PDF: 152KB)",
+        "context": "Q&A Summary (PDF: 152KB)",
+        "targets": [
+          [
+            "铠侠",
+            "④"
+          ]
+        ]
+      },
+      {
+        "url": "https://www.kioxia-holdings.com/content/dam/kioxia-hd/en-jp/ir/event/asset/Corporate-Strategy-Meeting-2025-QA-en.pdf",
+        "label": "Q&A Summary (482KB)",
+        "context": "Q&A Summary (482KB)",
+        "targets": [
+          [
+            "铠侠",
+            "④"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "url": "https://www.kioxia-holdings.com/en-jp/ir/calendar.html",
+    "status": 200,
+    "targets": [
+      [
+        "铠侠",
+        "⑪"
+      ]
+    ],
+    "matches": []
+  },
+  {
+    "url": "https://www.nanya.com/en/IR/13",
+    "status": 200,
+    "targets": [
+      [
+        "南亚科",
+        "⑪"
+      ]
+    ],
+    "matches": []
+  },
+  {
+    "url": "https://www.nanya.com/en/IR/13/Investor%20Calendar",
+    "status": 200,
+    "targets": [
+      [
+        "南亚科",
+        "⑪"
+      ]
+    ],
+    "matches": []
+  },
+  {
+    "url": "https://www.nanya.com/en/",
+    "status": 200,
+    "targets": [
+      [
+        "南亚科",
+        "②"
+      ]
+    ],
+    "matches": []
+  },
+  {
+    "url": "https://www.nanya.com/en/IR/39/Financial%20Reports",
+    "status": 200,
+    "targets": [
+      [
+        "南亚科",
+        "②"
+      ]
+    ],
+    "matches": []
+  },
+  {
+    "url": "https://www.nanya.com/en/IR/15",
+    "status": 200,
+    "targets": [
+      [
+        "南亚科",
+        "①"
+      ]
+    ],
+    "matches": []
+  },
+  {
+    "url": "https://investors.seagate.com/events/default.aspx",
+    "status": 200,
+    "targets": [
+      [
+        "希捷",
+        "③"
+      ],
+      [
+        "希捷",
+        "⑪"
+      ]
+    ],
+    "matches": []
+  },
+  {
+    "url": "https://investors.seagate.com/financials/quarterly-results/default.aspx",
+    "status": 200,
+    "targets": [
+      [
+        "希捷",
+        "③"
+      ],
+      [
+        "希捷",
+        "②"
+      ]
+    ],
+    "matches": []
+  },
+  {
+    "url": "https://investors.seagate.com/events/event-details/2025/Seagate-2025-Investor-and-Analyst-Event-2025-5KmmN1PxbM/",
+    "status": 200,
+    "targets": [
+      [
+        "希捷",
+        "⑪"
+      ]
+    ],
+    "matches": []
+  },
+  {
+    "url": "https://investors.seagate.com/financials/sec-filings/default.aspx",
+    "status": 200,
+    "targets": [
+      [
+        "希捷",
+        "②"
+      ]
+    ],
+    "matches": []
+  },
+  {
+    "url": "https://investor.tsmc.com/english/quarterly-results",
+    "status": 200,
+    "targets": [
+      [
+        "台积电",
+        "①"
+      ],
+      [
+        "台积电",
+        "②"
+      ],
+      [
+        "台积电",
+        "③"
+      ]
+    ],
+    "matches": []
+  },
+  {
+    "url": "https://investor.tsmc.com/english/annual-reports",
+    "status": 200,
+    "targets": [
+      [
+        "台积电",
+        "①"
+      ],
+      [
+        "台积电",
+        "②"
+      ]
+    ],
+    "matches": []
+  },
+  {
+    "url": "https://pr.tsmc.com/english/events",
+    "status": 200,
+    "targets": [
+      [
+        "台积电",
+        "③"
+      ],
+      [
+        "台积电",
+        "④"
+      ]
+    ],
+    "matches": []
+  },
+  {
+    "url": "https://pr.tsmc.com/english/events/investor-meetings",
+    "status": 200,
+    "targets": [
+      [
+        "台积电",
+        "④"
+      ]
+    ],
+    "matches": []
+  },
+  {
+    "url": "https://www.intc.com/news-events",
+    "status": 200,
+    "targets": [
+      [
+        "英特尔",
+        "④"
+      ],
+      [
+        "英特尔",
+        "⑪"
+      ]
+    ],
+    "matches": [
+      {
+        "url": "https://www.intc.com/news-events/press-releases/detail/1788/intel-corporation-to-participate-in-upcoming-investor",
+        "label": "Intel Corporation to Participate in Upcoming Investor Conferences",
+        "context": "Intel Corporation to Participate in Upcoming Investor Conferences",
+        "targets": [
+          [
+            "英特尔",
+            "⑪"
+          ]
+        ]
+      },
+      {
+        "url": "https://www.intc.com/news-events/press-releases/detail/1788/intel-corporation-to-participate-in-upcoming-investor",
+        "label": "View Press Release",
+        "context": "View Press Release View All",
+        "targets": [
+          [
+            "英特尔",
+            "⑪"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "url": "https://www.intc.com/news-events/press-releases",
+    "status": 200,
+    "targets": [
+      [
+        "英特尔",
+        "④"
+      ],
+      [
+        "英特尔",
+        "⑪"
+      ]
+    ],
+    "matches": [
+      {
+        "url": "https://www.intc.com/news-events/press-releases/detail/1788/intel-corporation-to-participate-in-upcoming-investor",
+        "label": "",
+        "context": "",
+        "targets": [
+          [
+            "英特尔",
+            "⑪"
+          ]
+        ]
+      },
+      {
+        "url": "https://www.intc.com/news-events/press-releases/detail/1788/intel-corporation-to-participate-in-upcoming-investor",
+        "label": "Intel Corporation to Participate in Upcoming Investor Conferences",
+        "context": "Intel Corporation to Participate in Upcoming Investor Conferences",
+        "targets": [
+          [
+            "英特尔",
+            "⑪"
+          ]
+        ]
+      },
+      {
+        "url": "https://www.intc.com/news-events/press-releases/detail/1788/intel-corporation-to-participate-in-upcoming-investor",
+        "label": "View Press Release",
+        "context": "Nov 23, 2026 4:30 PM EST Intel Corporation to Participate in Upcoming Investor Conferences View Press Release",
+        "targets": [
+          [
+            "英特尔",
+            "⑪"
+          ]
+        ]
+      },
+      {
+        "url": "https://www.intc.com/news-events/press-releases/detail/1780/intel-corporation-to-participate-in-upcoming-investor",
+        "label": "",
+        "context": "",
+        "targets": [
+          [
+            "英特尔",
+            "⑪"
+          ]
+        ]
+      },
+      {
+        "url": "https://www.intc.com/news-events/press-releases/detail/1780/intel-corporation-to-participate-in-upcoming-investor",
+        "label": "Intel Corporation to Participate in Upcoming Investor Conference",
+        "context": "Intel Corporation to Participate in Upcoming Investor Conference",
+        "targets": [
+          [
+            "英特尔",
+            "⑪"
+          ]
+        ]
+      },
+      {
+        "url": "https://www.intc.com/news-events/press-releases/detail/1780/intel-corporation-to-participate-in-upcoming-investor",
+        "label": "View Press Release",
+        "context": "Aug 18, 2026 4:30 PM EDT Intel Corporation to Participate in Upcoming Investor Conference View Press Release",
+        "targets": [
+          [
+            "英特尔",
+            "⑪"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "url": "https://www.smics.com/site/company_financialSummary",
+    "status": 200,
+    "targets": [
+      [
+        "中芯国际",
+        "②"
+      ]
+    ],
+    "matches": []
+  },
+  {
+    "url": "https://www.smics.com/site/news_read/3714",
+    "status": 200,
+    "targets": [
+      [
+        "中芯国际",
+        "②"
+      ]
+    ],
+    "matches": []
+  }
+]

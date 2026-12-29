@@ -1,0 +1,297 @@
+[
+  {
+    "company": "微软",
+    "url": null,
+    "status": null,
+    "title": "",
+    "length": 0,
+    "financial_terms": [],
+    "pdf_links": [],
+    "error": ""
+  },
+  {
+    "company": "Meta",
+    "url": null,
+    "status": null,
+    "title": "",
+    "length": 0,
+    "financial_terms": [],
+    "pdf_links": [],
+    "error": ""
+  },
+  {
+    "company": "谷歌",
+    "url": null,
+    "status": null,
+    "title": "",
+    "length": 0,
+    "financial_terms": [],
+    "pdf_links": [],
+    "error": ""
+  },
+  {
+    "company": "亚马逊",
+    "url": "https://www.aboutamazon.com/news/company-news/amazon-earnings-q3-2026-report",
+    "status": 200,
+    "title": "Amazon.com announces third quarter results",
+    "length": 8625,
+    "financial_terms": [
+      "revenue",
+      "net income",
+      "cash flow"
+    ],
+    "pdf_links": [],
+    "error": ""
+  },
+  {
+    "company": "Anthropic",
+    "url": null,
+    "status": null,
+    "title": "",
+    "length": 0,
+    "financial_terms": [],
+    "pdf_links": [],
+    "error": ""
+  },
+  {
+    "company": "SpaceX",
+    "url": null,
+    "status": null,
+    "title": "",
+    "length": 0,
+    "financial_terms": [],
+    "pdf_links": [],
+    "error": ""
+  },
+  {
+    "company": "MiniMax",
+    "url": null,
+    "status": null,
+    "title": "",
+    "length": 0,
+    "financial_terms": [],
+    "pdf_links": [],
+    "error": ""
+  },
+  {
+    "company": "智谱 Z.ai",
+    "url": null,
+    "status": null,
+    "title": "",
+    "length": 0,
+    "financial_terms": [],
+    "pdf_links": [],
+    "error": ""
+  },
+  {
+    "company": "英伟达",
+    "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027",
+    "status": 200,
+    "title": "NVIDIA Announces Financial Results for Third Quarter Fiscal 2027",
+    "length": 78,
+    "financial_terms": [],
+    "pdf_links": [
+      "https://nvidianews.nvidia.com/_gallery/download_pdf/6afcc55b3d633299c104d103/"
+    ],
+    "error": ""
+  },
+  {
+    "company": "AMD",
+    "url": "https://newsroom.amd.com/news/amd-reports-third-quarter-2026-earnings/",
+    "status": 200,
+    "title": "AMD Reports Third Quarter 2026 Financial Results",
+    "length": 36334,
+    "financial_terms": [
+      "revenue",
+      "net income",
+      "gross margin",
+      "gaap",
+      "cash flow"
+    ],
+    "pdf_links": [
+      "https://newsroom.amd.com/documents/2026/11/84f4476b-f064-4f0f-957c-fe484853e178.pdf?download=1",
+      "https://newsroom-preview.amd.com/documents/2026/11/84f4476b-f064-4f0f-957c-fe484853e178.pdf?download=1",
+      "https://www.amd.com/content/dam/amd/en/documents/corporate/cr/supply-chain-transparency.pdf",
+      "https://www.amd.com/content/dam/amd/en/documents/pdfs/corporate/amd-uk-tax-strategy.pdf"
+    ],
+    "error": ""
+  },
+  {
+    "company": "博通",
+    "url": null,
+    "status": null,
+    "title": "",
+    "length": 0,
+    "financial_terms": [],
+    "pdf_links": [],
+    "error": ""
+  },
+  {
+    "company": "Marvell",
+    "url": null,
+    "status": null,
+    "title": "",
+    "length": 0,
+    "financial_terms": [],
+    "pdf_links": [],
+    "error": ""
+  },
+  {
+    "company": "美光",
+    "url": null,
+    "status": null,
+    "title": "",
+    "length": 0,
+    "financial_terms": [],
+    "pdf_links": [],
+    "error": ""
+  },
+  {
+    "company": "SK海力士",
+    "url": "https://news.skhynix.com/en/sk-hynix-reports-third-quarter-2023-financial-results/",
+    "status": 200,
+    "title": "",
+    "length": 6277,
+    "financial_terms": [
+      "revenue",
+      "net income"
+    ],
+    "pdf_links": [],
+    "error": ""
+  },
+  {
+    "company": "SanDisk",
+    "url": "https://www.sandisk.com/company/newsroom/press-releases/2026/2026-10-29-sandisk-reports-fiscal-first-quarter-2027-financial-results",
+    "status": 200,
+    "title": "Sandisk Reports Fiscal First Quarter 2027 Financial Results",
+    "length": 39801,
+    "financial_terms": [
+      "revenue",
+      "net income",
+      "gross margin",
+      "gaap",
+      "cash flow"
+    ],
+    "pdf_links": [
+      "https://documents.sandisk.com/content/dam/asset-library/en_ie/assets/public/sandisk/collateral/legal/sandisk-legal-guarantee-notice.pdf",
+      "https://documents.sandisk.com/content/dam/asset-library/en_se/assets/public/sandisk/collateral/legal/sandisk-legal-guarantee-notice.pdf"
+    ],
+    "error": ""
+  },
+  {
+    "company": "三星电子",
+    "url": null,
+    "status": null,
+    "title": "",
+    "length": 0,
+    "financial_terms": [],
+    "pdf_links": [],
+    "error": ""
+  },
+  {
+    "company": "铠侠",
+    "url": null,
+    "status": null,
+    "title": "",
+    "length": 0,
+    "financial_terms": [],
+    "pdf_links": [],
+    "error": ""
+  },
+  {
+    "company": "南亚科",
+    "url": null,
+    "status": null,
+    "title": "",
+    "length": 0,
+    "financial_terms": [],
+    "pdf_links": [],
+    "error": ""
+  },
+  {
+    "company": "西部数据",
+    "url": "https://www.westerndigital.com/company/newsroom/press-releases/2026/2026-10-22-wd-reports-fiscal-first-quarter-2027-financial-results",
+    "status": 200,
+    "title": "WD Reports Fiscal First Quarter 2027 Financial Results",
+    "length": 16637,
+    "financial_terms": [
+      "revenue",
+      "net income",
+      "gross margin",
+      "gaap",
+      "cash flow"
+    ],
+    "pdf_links": [],
+    "error": ""
+  },
+  {
+    "company": "希捷",
+    "url": "https://www.seagate.com/news/news-archive/seagate-technology-reports-fiscal-third-quarter-2025-financial-results-pr/",
+    "status": 200,
+    "title": "Seagate Technology Reports Fiscal Third Quarter 2025 Financial Results",
+    "length": 12504,
+    "financial_terms": [],
+    "pdf_links": [],
+    "error": ""
+  },
+  {
+    "company": "台积电",
+    "url": null,
+    "status": null,
+    "title": "",
+    "length": 0,
+    "financial_terms": [],
+    "pdf_links": [],
+    "error": ""
+  },
+  {
+    "company": "英特尔",
+    "url": null,
+    "status": null,
+    "title": "",
+    "length": 0,
+    "financial_terms": [],
+    "pdf_links": [],
+    "error": ""
+  },
+  {
+    "company": "日月光",
+    "url": null,
+    "status": null,
+    "title": "",
+    "length": 0,
+    "financial_terms": [],
+    "pdf_links": [],
+    "error": ""
+  },
+  {
+    "company": "中芯国际",
+    "url": "https://www.smics.com/site/news_read/3728",
+    "status": null,
+    "title": "",
+    "length": 0,
+    "financial_terms": [],
+    "pdf_links": [],
+    "error": "ReadTimeout: HTTPSConnectionPool(host='www.smics.com', port=443): Read timed out. (read timeout=5)"
+  },
+  {
+    "company": "华虹",
+    "url": null,
+    "status": null,
+    "title": "",
+    "length": 0,
+    "financial_terms": [],
+    "pdf_links": [],
+    "error": ""
+  },
+  {
+    "company": "ASML",
+    "url": null,
+    "status": null,
+    "title": "",
+    "length": 0,
+    "financial_terms": [],
+    "pdf_links": [],
+    "error": ""
+  }
+]
