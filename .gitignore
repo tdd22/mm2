@@ -1,4 +1,5 @@
 data/
+local_state/
 trial_data*/
 __pycache__/
 *.py[cod]

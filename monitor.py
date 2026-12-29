@@ -15,6 +15,8 @@ import re
 import sqlite3
 import threading
 import time
+import zipfile
+from io import BytesIO
 import xml.etree.ElementTree as ET
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -24,11 +26,20 @@ import requests
 from bs4 import BeautifulSoup
 try:
     from .official_source import discover_official_site, page_date
+    from .microsoft_source import microsoft_items
 except ImportError:  # python monitor.py
     from official_source import discover_official_site, page_date
+    from microsoft_source import microsoft_items
 
 BASE = Path(__file__).resolve().parent
 DATA = Path(os.getenv("MONITOR_DATA_DIR", str(BASE / "data"))).resolve()
+FILES_DIR = Path(os.getenv("MONITOR_FILES_DIR", str(DATA / "files"))).resolve()
+TYPE_NAMES = {
+    "①": "业绩新闻稿", "②": "业绩演示", "③": "管理层陈述",
+    "④": "电话会全文", "⑤": "会后分析师会", "⑥": "法定财报",
+    "⑦": "月度营收", "⑧": "业绩快报", "⑨": "招股书",
+    "⑩": "重大事项", "⑪": "财报日历",
+}
 CONFIG = json.loads((BASE / "companies.json").read_text(encoding="utf-8"))["companies"]
 TODAY = lambda: dt.date.today()
 DATE = lambda value: dt.date.fromisoformat(value)
@@ -81,6 +92,47 @@ def safe_name(value):
     return re.sub(r"[^A-Za-z0-9_.-]+", "_", str(value)).strip("_.")[:90] or "file"
 
 
+def safe_display_name(value):
+    return re.sub(r'[<>:"/\\|?*\x00-\x1f]+', "_", str(value)).strip(" .")[:100] or "待核"
+
+
+def activity_dates(item):
+    """Use explicit source dates only; do not infer fiscal quarters."""
+    period = str(item.get("period") or "")
+    dates = re.findall(r"(?<!\d)(20\d{2}-\d{2}-\d{2})(?!\d)", period)
+    dates = [value for value in dates if valid_date(value)]
+    if len(dates) >= 2:
+        return dates[0], dates[1]
+    if dates:
+        return "待核", dates[0]
+    return "待核", "待核"
+
+
+def valid_date(value):
+    try:
+        DATE(value)
+        return True
+    except (ValueError, TypeError):
+        return False
+
+
+def output_path(company, item, ext, digest):
+    company_name = safe_display_name(company["name"])
+    type_name = TYPE_NAMES.get(item["type"], item["type"])
+    published = item.get("published")
+    published = published if valid_date(published) else "待核"
+    start, end = activity_dates(item)
+    folder = FILES_DIR / company_name / type_name
+    folder.mkdir(parents=True, exist_ok=True)
+    stem = safe_display_name(f"{company_name}{type_name}_{published}_{start}-{end}")
+    path = folder / (stem + ext)
+    if path.exists():
+        if hashlib.sha256(path.read_bytes()).hexdigest() == digest:
+            return path
+        path = folder / (stem + "_" + digest[:12] + ext)
+    return path
+
+
 def redact(value):
     return str(value).replace(DART_KEY, "[REDACTED]") if DART_KEY else str(value)
 
@@ -113,7 +165,7 @@ class Client:
             self.local.session.headers.update(self.headers)
         return self.local.session
 
-    def get(self, url, *, params=None, data=None, stream=False):
+    def get(self, url, *, params=None, data=None, stream=False, follow_redirects=True):
         current = url
         for _ in range(6):
             if not public_url(current):
@@ -130,7 +182,8 @@ class Client:
             response = self.session().request("POST" if data is not None else "GET", current,
                                             data=data, params=params, timeout=(8, 35),
                                             stream=stream, allow_redirects=False)
-            if response.status_code in (301, 302, 303, 307, 308) and response.headers.get("Location"):
+            if (follow_redirects and response.status_code in (301, 302, 303, 307, 308)
+                    and response.headers.get("Location")):
                 current = urljoin(response.url, response.headers["Location"])
                 response.close()
                 data, params = None, None
@@ -277,7 +330,7 @@ def sec_items(client, company, since):
                     found.append(candidate("⑥", f"SEC 6-K {filed}", url, "SEC", filed, period))
                 if form in ("S-1", "F-1", "424B4") and "⑨" in company["required_types"]:
                     found.append(candidate("⑨", f"SEC {form} {filed}", url, "SEC", filed, period))
-                if form == "8-K" and "2.02" in item_codes and "①" in company["required_types"]:
+                if form == "8-K" and "2.02" in item_codes and "①" in company["required_types"] and company["name"] != "微软":
                     try:
                         index = client.json(folder + "index.json")
                         attachments = [x["name"] for x in index["directory"]["item"] if re.search(r"ex[-_]?99|exhibit[-_]?99", x["name"], re.I) and x["name"].lower().endswith((".htm", ".html", ".pdf"))]
@@ -857,9 +910,11 @@ class Monitor:
         else:
             response = self.client.get(item.get("download_url", item["url"]), stream=True)
             ext = Path(urlparse(response.url).path).suffix.lower()
-            if ext not in (".pdf", ".html", ".htm", ".txt", ".zip", ".xml"):
+            if ext not in (".pdf", ".html", ".htm", ".txt", ".zip", ".xml", ".pptx", ".docx", ".xlsx"):
                 content_type = response.headers.get("Content-Type", "").lower()
-                ext = ".pdf" if "pdf" in content_type else ".zip" if "zip" in content_type else ".html" if "html" in content_type else ".bin"
+                ext = (".pdf" if "pdf" in content_type else ".pptx" if "presentationml" in content_type
+                       else ".docx" if "wordprocessingml" in content_type else ".xlsx" if "spreadsheetml" in content_type
+                       else ".zip" if "zip" in content_type else ".html" if "html" in content_type else ".bin")
             parts, size = [], 0
             for part in response.iter_content(65536):
                 size += len(part)
@@ -868,21 +923,27 @@ class Monitor:
                 parts.append(part)
             body = b"".join(parts)
             response.close()
-            if body.startswith(b"PK"):
-                ext = ".zip"
+            if ext in (".pptx", ".docx", ".xlsx"):
+                expected = {".pptx": "ppt/presentation.xml", ".docx": "word/document.xml",
+                            ".xlsx": "xl/workbook.xml"}[ext]
+                try:
+                    with zipfile.ZipFile(BytesIO(body)) as package:
+                        if expected not in package.namelist() or "[Content_Types].xml" not in package.namelist():
+                            raise RuntimeError("Office URL returned an unexpected package")
+                except zipfile.BadZipFile as exc:
+                    raise RuntimeError("Office URL did not return an Office file") from exc
             if ext == ".pdf" and not body.startswith(b"%PDF-"):
                 raise RuntimeError("PDF URL did not return PDF data")
             if ext == ".zip" and not body.startswith(b"PK"):
                 raise RuntimeError("ZIP URL did not return ZIP data")
+            if item.get("expected_ext") and ext != item["expected_ext"]:
+                raise RuntimeError("download did not match the expected file type")
         digest = hashlib.sha256(body).hexdigest()
-        folder = DATA / "files" / safe_name(company.get("sec_symbol") or company["name"])
-        folder.mkdir(parents=True, exist_ok=True)
-        filename = safe_name(item["period"]) + "_" + item["type"] + "_" + digest[:12] + ext
-        path = folder / filename
-        temp = folder / (filename + ".part")
+        path = output_path(company, item, ext, digest)
+        temp = path.with_name(path.name + ".part")
         temp.write_bytes(body)
         os.replace(temp, path)
-        safe_item = {k: v for k, v in item.items() if k not in ("inline_json", "download_url")}
+        safe_item = {k: v for k, v in item.items() if k not in ("inline_json", "download_url", "expected_ext")}
         self.store.add(company, safe_item, path, digest, len(body))
         return "saved"
 
@@ -893,9 +954,10 @@ class Monitor:
                        cninfo_items(self.client, company, since), hkex_items(self.client, company, since),
                        kioxia_items(self.client, company, since), mops_monthly_items(self.client, company, since),
                        nanya_items(self.client, company, since), q4_items(self.client, company, since),
-                        ir_items(self.client, company, since),
+                         ([], []) if company["name"] == "微软" else ir_items(self.client, company, since),
+                         microsoft_items(self.client, company, since),
                         amd_newsroom_items(self.client, company, since),
-                        discover_official_site(self.client, company, since),
+                         ([], []) if company["name"] == "微软" else discover_official_site(self.client, company, since),
                        twse_items(self.client, company)]
             found, issues = [], []
             for items, errors in batches:
@@ -904,7 +966,8 @@ class Monitor:
             if company["name"] == "AMD":
                 found = filter_amd_period(found, since)
             missing = set(company["required_types"]) - {x["type"] for x in found}
-            rendered, browser_issues = rendered_ir_items(company, since, missing)
+            rendered, browser_issues = (([], []) if company["name"] == "微软"
+                                        else rendered_ir_items(company, since, missing))
             found.extend(rendered)
             if company["name"] == "AMD":
                 found = filter_amd_period(found, since)
@@ -937,9 +1000,16 @@ class Monitor:
             return {"company": company["name"], "since": since, "status": status,
                     "counts": counts, "issues": issues, "download_errors": failures[:20]}
 
-    def scan_all(self):
+    def scan_all(self, since_latest=False):
+        def scan_one(company):
+            if not since_latest:
+                return self.scan(company)
+            latest = self.store.latest(company)
+            since = (max(cutoff_date(), DATE(latest) - dt.timedelta(days=30)).isoformat()
+                     if latest and valid_date(latest) else cutoff_date().isoformat())
+            return self.scan(company, since)
         with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
-            return list(pool.map(self.scan, CONFIG))
+            return list(pool.map(scan_one, CONFIG))
 
 
 def find_company(value):
@@ -957,7 +1027,7 @@ def serve(monitor, host, port):
             monitor.store.meta("initial_scan_completed", iso_utc())
         while True:
             time.sleep(6 * 3600)
-            monitor.scan_all()
+            monitor.scan_all(since_latest=True)
     threading.Thread(target=scheduler, daemon=True).start()
 
     class Handler(BaseHTTPRequestHandler):
